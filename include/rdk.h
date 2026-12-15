@@ -1,18 +1,18 @@
 /**
- * @file libdragon.h
+ * @file rdk.h
  * @author Jennifer Taylor <dragonminded@dragonminded.com>
  * @author Giovanni Bajo <giovannibajo@gmail.com>
- * @brief Main include file for programs seeking to link against libdragon
+ * @brief Main include file for programs seeking to link against RDK
  * @ingroup libdragon
  */
-#ifndef __LIBDRAGON_LIBDRAGON_H
-#define __LIBDRAGON_LIBDRAGON_H
+#ifndef __RDK_RDK_H
+#define __RDK_RDK_H
 
 /**
  * @defgroup libdragon libdragon
  * @brief Low level runtime for homebrew development on the N64 platform.
  *
- * libdragon handles the hardware interfaces to the various systems in the N64.
+ * The Reality Development Kit (RDK) handles the hardware interfaces to the various systems in the N64.
  * The audio interface is handled by the @ref audio.  The controller interface,
  * controller peripheral interface and EEPROM interface are handled by the
  * @ref controller.  The display interface and RDP rasterizer are handled by
