@@ -1,4 +1,4 @@
-#include <libdragon.h>
+#include <rdk.h>
 #include "bg_test.h"
 
 BGTest::BGTest()

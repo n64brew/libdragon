@@ -5,7 +5,7 @@
  */
 
 #include <string.h>
-#include <libdragon.h>
+#include <rdk.h>
 
 const char *format_joypad_style(joypad_style_t style)
 {

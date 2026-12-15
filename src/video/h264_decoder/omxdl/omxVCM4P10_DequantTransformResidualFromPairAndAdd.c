@@ -22,7 +22,7 @@
 #include "armVC.h"
 
 #ifdef H264BSD_N64
-#include <libdragon.h>
+#include <rdk.h>
 #include "../../fastcache.h"
 #include "../../rsph264_internal.h"
 #include "../h264bsd_macroblock_layer.h"

@@ -1,7 +1,7 @@
 #ifndef CUBE_H
 #define CUBE_H
 
-#include <libdragon.h>
+#include <rdk.h>
 #include <GL/gl.h>
 #include "vertex.h"
 

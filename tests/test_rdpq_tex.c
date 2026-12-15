@@ -1,4 +1,4 @@
-#include <libdragon.h>
+#include <rdk.h>
 
 static inline void surface_set_pixel(surface_t *surf, int x, int y, uint32_t value)
 {

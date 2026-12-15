@@ -5,7 +5,7 @@
  */
 
 #include <string.h>
-#include <libdragon.h>
+#include <rdk.h>
 
 #define HISTOGRAM_WIDTH 60
 

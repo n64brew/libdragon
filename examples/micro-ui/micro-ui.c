@@ -3,7 +3,7 @@
  * For necessary implementation steps, look at the "Step X/5" comments in this file.
  */
 
-#include "libdragon.h"
+#include "rdk.h"
 #include <GL/gl.h>
 #include <GL/glu.h>
 #include <GL/gl_integration.h>

@@ -1,4 +1,4 @@
-#include <libdragon.h>
+#include <rdk.h>
 
 typedef enum {
     FMT_RAW   = 0,

@@ -1,4 +1,4 @@
-#include <libdragon.h>
+#include <rdk.h>
 #include "scene.h"
 
 static void *scene_ovl;

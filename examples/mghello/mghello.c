@@ -1,4 +1,4 @@
-#include <libdragon.h>
+#include <rdk.h>
 
 typedef struct {
     int16_t pos[3];

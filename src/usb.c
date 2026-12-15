@@ -10,7 +10,7 @@ https://github.com/buu342/N64-UNFLoader
 #ifndef LIBDRAGON
     #include <ultra64.h>
 #else
-    #include <libdragon.h>
+    #include <rdk.h>
 #endif
 #include <string.h>
 

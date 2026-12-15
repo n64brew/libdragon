@@ -9,7 +9,7 @@
  * are disabled for this example in its Makefile. */
 
 #include <string.h>
-#include <libdragon.h>
+#include <rdk.h>
 
 const char *format_accessory_type(int accessory_type)
 {

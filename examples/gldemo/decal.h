@@ -1,7 +1,7 @@
 #ifndef DECAL_H
 #define DECAL_H
 
-#include <libdragon.h>
+#include <rdk.h>
 #include <GL/gl.h>
 
 void draw_quad()

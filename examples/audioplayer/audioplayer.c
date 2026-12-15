@@ -1,4 +1,4 @@
-#include <libdragon.h>
+#include <rdk.h>
 #include <stdio.h>
 
 // We need to show lots of internal details of the module which are not

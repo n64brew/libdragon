@@ -1,6 +1,6 @@
 #include <GL/gl.h>
 #include <GL/gl_integration.h>
-#include <libdragon.h>
+#include <rdk.h>
 #include <model64.h>
 
 // Limits to avoid dynamic allocation

@@ -3,7 +3,7 @@
 #include <string.h>
 #include <stdint.h>
 #include <time.h>
-#include <libdragon.h>
+#include <rdk.h>
 
 char* format_type(joypad_accessory_type_t accessory)
 {

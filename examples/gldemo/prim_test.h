@@ -1,7 +1,7 @@
 #ifndef PRIM_TEST_H
 #define PRIM_TEST_H
 
-#include <libdragon.h>
+#include <rdk.h>
 #include <GL/gl.h>
 
 void points()

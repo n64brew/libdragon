@@ -4,7 +4,7 @@
 #include <stdint.h>
 #include <stdio.h>
 #include <string.h>
-#include <libdragon.h>
+#include <rdk.h>
 
 // Buffer to save pak content for CopyToRAM/CopyFromRAM operation
 #define MAX_BANKS 62

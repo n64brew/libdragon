@@ -4,7 +4,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <malloc.h>
-#include <libdragon.h>
+#include <rdk.h>
 #include <sys/stat.h>
 
 #define MAX_LIST            20

@@ -1,4 +1,4 @@
-#include <libdragon.h>
+#include <rdk.h>
 #include <math.h>
 #include "background.h"
 

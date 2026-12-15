@@ -1,4 +1,4 @@
-#include <libdragon.h>
+#include <rdk.h>
 
 //Typedef for symbol
 typedef void (*print_func)(int time);

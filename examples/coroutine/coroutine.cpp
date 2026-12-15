@@ -1,4 +1,4 @@
-#include <libdragon.h>
+#include <rdk.h>
 #include "coroutine.h"
 
 void worker(void* arg) {

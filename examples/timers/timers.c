@@ -2,7 +2,7 @@
 #include <malloc.h>
 #include <string.h>
 #include <stdint.h>
-#include <libdragon.h>
+#include <rdk.h>
 
 static volatile double t1 = 0.0; // increment every ms
 static volatile double t2 = 0.0; // increment every .5 sec

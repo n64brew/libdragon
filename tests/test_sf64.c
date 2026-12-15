@@ -8,7 +8,7 @@
  * synthesizer through step 5 (pitch, matching, envelopes, polyphony, layers,
  * note identity, voice stealing, and the SF2 gain model).
  */
-#include <libdragon.h>
+#include <rdk.h>
 #include <math.h>
 #include <stdio.h>
 #include <string.h>
