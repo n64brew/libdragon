@@ -14,7 +14,7 @@
 </p>
 
 > [!TIP]
-> Coming back here after a while? libdragon has been rehomed and renamed. See the [ChangeLog](https://github.com/n64brew/realitydevkit/wiki/Preview-branch--Changelog) for details on recent changes.
+> Coming back here after a while? libdragon has been rehomed and renamed. See the [ChangeLog](https://github.com/n64brew/realitydevkit/wiki/Stable-branch--Changelog) for details on recent changes.
 
 Reality Development Kit (RDK) aims to provide a complete Nintendo 64 development experience, combining modern development tools, high-level libraries, and low-level access to the hardware.
 
@@ -93,7 +93,7 @@ Coroutines • <a href="https://github.com/n64brew/realitydevkit/wiki/DSO-%28dyn
 
 <h3>🛠️&nbsp; Toolchain &amp; Asset Pipeline</h3>
 
-<a href="https://github.com/n64brew/realitydevkit/wiki/Installing-libdragon">GCC 16</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Installing-libdragon">Docker</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Mksprite">PNG</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Mkfont">TTF/OTF</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/OpenGL-on-N64">glTF</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Audioconv64">Audio conversion</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Videoconv64">Video conversion</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Compression">Compression</a>
+<a href="https://github.com/n64brew/realitydevkit/wiki/Installing-Reality-Dev-Kit">GCC 16</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Installing-Reality-Dev-Kit">Docker</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Mksprite">PNG</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Mkfont">TTF/OTF</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/OpenGL-on-N64">glTF</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Audioconv64">Audio conversion</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Videoconv64">Video conversion</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Compression">Compression</a>
 
 </td>
 <td width="33%" valign="top">
@@ -111,7 +111,7 @@ CPU profiler • <a href="https://n64brew.github.io/realitydevkit/ref/rdpq__debu
 
 To get started with RDK, you need to [download and install the toolchain](https://github.com/n64brew/realitydevkit/releases/tag/toolchain-continuous-prerelease).
 
-Make sure to read the [full installation instructions](https://github.com/n64brew/realitydevkit/wiki/Installing-libdragon) which also explain the system requirements.
+Make sure to read the [full installation instructions](https://github.com/n64brew/realitydevkit/wiki/Installing-Reality-Dev-Kit) which also explain the system requirements.
 
 ## Getting started: how to run a ROM
 
