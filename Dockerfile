@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-# V0 - Use this comment to force a re-build without changing the contents
+# V1 - Use this comment to force a re-build without changing the contents
 
 ARG BASE_IMAGE=ubuntu:22.04
 
