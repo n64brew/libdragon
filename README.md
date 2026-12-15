@@ -26,7 +26,7 @@ Reality Development Kit (RDK) aims to provide a complete Nintendo 64 development
 
 <h3>🎨&nbsp; Graphics &amp; 3D</h3>
 
-<a href="https://libdragon.dev/ref/group__rdpq.html">RDPQ</a> • <a href="https://libdragon.dev/ref/group__rdpq.html">Sprites</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Mkfont">Text & Fonts</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Mkfont">TrueType</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/OpenGL-on-N64">OpenGL 1.1</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Magma-%5BWIP%5D">Magma 3D</a> •
+<a href="https://n64brew.github.io/realitydevkit/ref/group__rdpq.html">RDPQ</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__rdpq.html">Sprites</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Mkfont">Text & Fonts</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Mkfont">TrueType</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/OpenGL-on-N64">OpenGL 1.1</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Magma-%5BWIP%5D">Magma 3D</a> •
 glTF Models
 
 </td>
@@ -34,7 +34,7 @@ glTF Models
 
 <h3>🔊&nbsp; Audio &amp; Music</h3>
 
-<a href="https://libdragon.dev/ref/group__mixer.html">RSP Mixer</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Audio-playback">Streaming</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Audioconv64">VADPCM</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/ULC-Audio-Codec">ULC</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Opus-decompression">Opus</a> • <a href="https://libdragon.dev/ref/xm64_8h.html">XM modules</a> • <a href="https://libdragon.dev/ref/ym64_8h.html">YM modules</a> •
+<a href="https://n64brew.github.io/realitydevkit/ref/group__mixer.html">RSP Mixer</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Audio-playback">Streaming</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Audioconv64">VADPCM</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/ULC-Audio-Codec">ULC</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Opus-decompression">Opus</a> • <a href="https://n64brew.github.io/realitydevkit/ref/xm64_8h.html">XM modules</a> • <a href="https://n64brew.github.io/realitydevkit/ref/ym64_8h.html">YM modules</a> •
 MIDI + SF2
 
 </td>
@@ -54,15 +54,15 @@ Seeking • <a href="https://github.com/n64brew/realitydevkit/wiki/MPEG1-Player"
 
 <h3>🎮&nbsp; Input &amp; Peripherals</h3>
 
-<a href="https://libdragon.dev/ref/group__joypad.html">Joypads</a> • <a href="https://libdragon.dev/ref/group__joypad.html">GameCube controllers</a> • <a href="https://libdragon.dev/ref/group__joypad.html">Mouse</a> • <a href="https://libdragon.dev/ref/group__controllerpak.html">Controller Pak</a> • <a href="https://libdragon.dev/ref/group__joypad.html">Rumble Pak</a> • <a href="https://libdragon.dev/ref/group__joypad.html">Transfer Pak</a> • <a href="https://libdragon.dev/ref/group__joypad.html">Bio Sensor</a> • <a href="https://libdragon.dev/ref/group__rtc.html">RTC</a>
+<a href="https://n64brew.github.io/realitydevkit/ref/group__joypad.html">Joypads</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__joypad.html">GameCube controllers</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__joypad.html">Mouse</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__controllerpak.html">Controller Pak</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__joypad.html">Rumble Pak</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__joypad.html">Transfer Pak</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__joypad.html">Bio Sensor</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__rtc.html">RTC</a>
 
 </td>
 <td width="33%" valign="top">
 
 <h3>💾&nbsp; Storage &amp; Filesystems</h3>
 
-<a href="https://libdragon.dev/ref/group__dfs.html">DragonFS</a> • <a href="https://libdragon.dev/ref/group__dfs.html">C/POSIX API</a> •
-SD cards • <a href="https://libdragon.dev/ref/eeprom_8h.html">EEPROM</a> •
+<a href="https://n64brew.github.io/realitydevkit/ref/group__dfs.html">DragonFS</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__dfs.html">C/POSIX API</a> •
+SD cards • <a href="https://n64brew.github.io/realitydevkit/ref/eeprom_8h.html">EEPROM</a> •
 SRAM •
 FlashRAM •
 iQue NAND/BBFS
@@ -73,7 +73,7 @@ iQue NAND/BBFS
 <h3>🚀&nbsp; Runtime &amp; Boot</h3>
 
 64-bit ABI •
-C11 Runtime • <a href="https://libdragon.dev/ref/n64sys_8h.html">iQue support</a> •
+C11 Runtime • <a href="https://n64brew.github.io/realitydevkit/ref/n64sys_8h.html">iQue support</a> •
 Open-source IPL3 •
 Region free •
 Coroutines • <a href="https://github.com/n64brew/realitydevkit/wiki/DSO-%28dynamic-libraries%29">DSO/Overlays</a>
@@ -86,7 +86,7 @@ Coroutines • <a href="https://github.com/n64brew/realitydevkit/wiki/DSO-%28dyn
 
 <h3>⚙️&nbsp; Low-level Hardware</h3>
 
-<a href="https://libdragon.dev/ref/rspq_8h.html">RSP / RSPQ</a> • <a href="https://libdragon.dev/ref/group__rdpq.html">RDP / RDPQ</a> • <a href="https://libdragon.dev/ref/rsp_8h.html">Custom microcode</a> • <a href="https://libdragon.dev/ref/dma_8h.html">PI DMA queue</a> • <a href="https://libdragon.dev/ref/interrupt_8h.html">Interrupts</a> • <a href="https://libdragon.dev/ref/timer_8h.html">Timers</a> • <a href="https://libdragon.dev/ref/exception_8h.html">Exceptions</a>
+<a href="https://n64brew.github.io/realitydevkit/ref/rspq_8h.html">RSP / RSPQ</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__rdpq.html">RDP / RDPQ</a> • <a href="https://n64brew.github.io/realitydevkit/ref/rsp_8h.html">Custom microcode</a> • <a href="https://n64brew.github.io/realitydevkit/ref/dma_8h.html">PI DMA queue</a> • <a href="https://n64brew.github.io/realitydevkit/ref/interrupt_8h.html">Interrupts</a> • <a href="https://n64brew.github.io/realitydevkit/ref/timer_8h.html">Timers</a> • <a href="https://n64brew.github.io/realitydevkit/ref/exception_8h.html">Exceptions</a>
 
 </td>
 <td width="33%" valign="top">
@@ -100,8 +100,8 @@ Coroutines • <a href="https://github.com/n64brew/realitydevkit/wiki/DSO-%28dyn
 
 <h3>🐛&nbsp; Debugging &amp; Profiling</h3>
 
-<a href="https://libdragon.dev/ref/group__debug.html">Crash screen</a> • <a href="https://libdragon.dev/ref/group__backtrace.html">Symbolized backtraces</a> • <a href="https://libdragon.dev/ref/group__debug.html">Assertions</a> • <a href="https://libdragon.dev/ref/debug_8h.html">USB logging</a> •
-CPU profiler • <a href="https://libdragon.dev/ref/rdpq__debug_8h.html">RDP validation</a> • <a href="https://libdragon.dev/ref/rsp_8h.html">RSP crash diagnostics</a>
+<a href="https://n64brew.github.io/realitydevkit/ref/group__debug.html">Crash screen</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__backtrace.html">Symbolized backtraces</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__debug.html">Assertions</a> • <a href="https://n64brew.github.io/realitydevkit/ref/debug_8h.html">USB logging</a> •
+CPU profiler • <a href="https://n64brew.github.io/realitydevkit/ref/rdpq__debug_8h.html">RDP validation</a> • <a href="https://n64brew.github.io/realitydevkit/ref/rsp_8h.html">RSP crash diagnostics</a>
 
 </td>
 </tr>
@@ -163,7 +163,7 @@ promise. Each API is either **stable** or **preview**:
    features start their life, before they are stabilized.
 
 Preview APIs are documented as such (look for the "Preview API" note in the
-[documentation](https://libdragon.dev/ref/index.html)), and they are locked by
+[documentation](https://n64brew.github.io/realitydevkit/ref/index.html)), and they are locked by
 default: using one is a compile time error that names the API you tried to use.
 To unlock them, set `LIBDRAGON_PREVIEW` in your Makefile, *before* including
 `n64.mk`:
@@ -201,7 +201,7 @@ have to check the relevant header files yourself to see what has changed.
 
 ## Resources
 
- * [API reference](https://libdragon.dev/ref/topics.html)
+ * [API reference](https://n64brew.github.io/realitydevkit/ref/topics.html)
  * [Examples](https://github.com/n64brew/realitydevkit/tree/main/examples)
  * [ROM Metadata Viewer](https://n64brew.github.io/realitydevkit/static/metadata.html)
  * [Wiki](https://github.com/n64brew/realitydevkit/wiki) (contains tutorials
