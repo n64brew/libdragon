@@ -204,4 +204,8 @@ void test_backtrace_analyze(TestContext *ctx)
     ASSERT_EQUAL_UNSIGNED(func.stack_size, 0, "invalid stack size");
     ASSERT_EQUAL_UNSIGNED(func.ra_offset, 0, "invalid RA offset");
     ASSERT_EQUAL_UNSIGNED(func.fp_offset, 0, "invalid FP offset");
+
+    extern uint32_t test_bt_6_start[];
+    ret = __bt_analyze_func(&func, test_bt_6_start, 0, false);
+    ASSERT(!ret, "backtrace should stop at thread GP initialization");
 }

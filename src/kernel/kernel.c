@@ -92,7 +92,14 @@ void __kthread_boot(void)
 {
 	// Initialize GP register. This is the same as done in the entrypoint
 	// and is also used by the backtrace code as marker to stop walking.
-	asm volatile ("la $gp, _gp");
+	// Build _gp in a temporary register and move it atomically into $gp:
+	// "la $gp, _gp" expands to lui+addiu, and an interrupt taken between
+	// them would run the interrupt handler with a half-initialized $gp.
+	asm volatile (
+		"la $t0, _gp\n"
+		"move $gp, $t0"
+		::: "t0"
+	);
 	int res = th_cur->user_entry(th_cur->user_data);
 	if (DEBUG_KERNEL) debugf("thread end: %s[%p] res=%d\n", th_cur->name, th_cur, res);
 	kthread_exit(res);

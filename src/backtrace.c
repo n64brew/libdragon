@@ -87,6 +87,7 @@
 #define MIPS_OP_SD_RA_SP(op)   (((op) & 0xFFFF0000) == 0xFFBF0000)   ///< Matches: sd $ra, imm($sp)
 #define MIPS_OP_SD_FP_SP(op)   (((op) & 0xFFFF0000) == 0xFFBE0000)   ///< Matches: sd $fp, imm($sp)
 #define MIPS_OP_LUI_GP(op)     (((op) & 0xFFFF0000) == 0x3C1C0000)   ///< Matches: lui $gp, imm
+#define MIPS_OP_MOVE_GP_T0(op) ((op) == 0x0100E025)                  ///< Matches: move $gp, $t0
 #define MIPS_OP_NOP(op)        ((op) == 0x00000000)                  ///< Matches: nop
 #define MIPS_OP_MOVE_FP_SP(op) ((op) == 0x03A0F025)                  ///< Matches: move $fp, $sp
 
@@ -220,8 +221,8 @@ bool __bt_analyze_func(bt_func_t *func, uint32_t *ptr, uint32_t func_start, bool
             func->stack_size = 0;
         } else if (MIPS_OP_SD_FP_SP(op)) {
             func->fp_offset = (int16_t)(op & 0xFFFF) + 4; // +4 = load low 32 bit of FP
-        } else if (MIPS_OP_LUI_GP(op)) {
-            // Loading gp is commonly done in _start, so it's useless to go back more
+        } else if (MIPS_OP_LUI_GP(op) || MIPS_OP_MOVE_GP_T0(op)) {
+            // GP initialization in _start and __kthread_boot marks the end of the stack.
             return false;
         } else if (MIPS_OP_MOVE_FP_SP(op)) {
             // This function uses the frame pointer. Uses that as base of the stack.

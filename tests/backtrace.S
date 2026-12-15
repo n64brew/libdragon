@@ -145,3 +145,14 @@ test_bt_5:
     .globl test_bt_5_start
 test_bt_5_start:
     mfhi    t0
+
+    # BT6: the atomic GP initialization used at the root of a thread
+test_bt_6:
+    addiu   sp,sp,-40
+    sd      ra,32(sp)
+    lui     t0,0x801b
+    addiu   t0,t0,0x1234
+    move    gp,t0
+    .globl  test_bt_6_start
+test_bt_6_start:
+    nop
