@@ -81,15 +81,15 @@ expect_warning() {
     fi
 }
 
-# A stable project must keep building even though libdragon.h also declares
+# A stable project must keep building even though rdk.h also declares
 # preview APIs.
-expect stable compiles "including libdragon.h" '
+expect stable compiles "including rdk.h" '
 #include <rdk.h>
 '
-expect preview compiles "including libdragon.h" '
+expect preview compiles "including rdk.h" '
 #include <rdk.h>
 '
-expect warning compiles "including libdragon.h" '
+expect warning compiles "including rdk.h" '
 #include <rdk.h>
 '
 
@@ -106,7 +106,7 @@ for header in GL/gl.h GL/glu.h GL/gl_integration.h; do
 "
 done
 
-# Single entry points reached through libdragon.h are locked one at a time.
+# Single entry points reached through rdk.h are locked one at a time.
 expect stable rejected "calling a preview function" '
 #include <rdk.h>
 float f(void) { return model64_anim_get_length(0, "anim"); }

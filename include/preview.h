@@ -27,7 +27,7 @@
  *   few headers that the user is expected to include explicitly (eg: GL/gl.h).
  * * #LIBDRAGON_PREVIEW_API locks a function.
  * * #LIBDRAGON_PREVIEW_SYM locks non-function
- *   declarations. Most headers are pulled in by libdragon.h, so they must stay
+ *   declarations. Most headers are pulled in by rdk.h, so they must stay
  *   includable even in stable projects.
  *
  * @note libdragon itself is always built with preview enabled, so a single
@@ -62,7 +62,7 @@
  *
  * Put this at the top of a header to make its inclusion an error (or a warning
  * in warning mode). Only use it for headers that are not reachable from
- * libdragon.h, otherwise every stable project would fail to build. Mark single
+ * rdk.h, otherwise every stable project would fail to build. Mark single
  * entry points with #LIBDRAGON_PREVIEW_API or #LIBDRAGON_PREVIEW_SYM instead.
  */
 
