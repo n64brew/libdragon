@@ -92,8 +92,8 @@ $(function(){ initResizable(false); });
 <p align="center"></p>
 <p><b>A modern open-source SDK for Nintendo 64 development.</b> </p>
 <p align="center"></p>
-<p><a href="https://github.com/n64brew/realitydevkit/actions/workflows/build-toolchain-library-and-roms.yml"><img src="https://github.com/n64brew/realitydevkit/actions/workflows/build-toolchain-library-and-roms.yml/badge.svg?branch=trunk" alt="Build" style="pointer-events: none;" class="inline"/> </a> </p>
-<dl class="section remark"><dt>Remarks</dt><dd>Coming back here after a while? Check the <a href="https://github.com/n64brew/realitydevkit/wiki/Stable-branch--Changelog">ChangeLog</a> of our stable branch, or the <a href="https://github.com/n64brew/realitydevkit/wiki/Preview-branch">Preview branch</a>.</dd></dl>
+<p><a href="https://github.com/n64brew/realitydevkit/actions/workflows/build-toolchain-library-and-roms.yml"><img src="https://github.com/n64brew/realitydevkit/actions/workflows/build-toolchain-library-and-roms.yml/badge.svg?branch=main" alt="Build" style="pointer-events: none;" class="inline"/> </a> </p>
+<dl class="section remark"><dt>Remarks</dt><dd>Coming back here after a while? libdragon has been rehomed and renamed. See the <a href="https://github.com/n64brew/realitydevkit/wiki/Preview-branch--Changelog">ChangeLog</a> for details on recent changes.</dd></dl>
 <p>Reality Development Kit (RDK) aims to provide a complete Nintendo 64 development experience, combining modern development tools, high-level libraries, and low-level access to the hardware.</p>
 <h2><a class="anchor" id="autotoc_md0"></a>
 Features at a glance</h2>
@@ -102,12 +102,12 @@ Features at a glance</h2>
 <td width="33%" valign="top"><p class="starttd"></p>
 <h3>🎨&#160; Graphics &amp; 3D</h3>
 <p class="intertd"></p>
-<p class="intertd"><a href="https://libdragon.dev/ref/group__rdpq.html">RDPQ</a> • <a href="https://libdragon.dev/ref/group__rdpq.html">Sprites</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Mkfont">Text &amp; Fonts</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Mkfont">TrueType</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/OpenGL-on-N64">OpenGL 1.1</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Magma-%5BWIP%5D">Magma 3D</a> • glTF Models</p>
+<p class="intertd"><a href="https://n64brew.github.io/realitydevkit/ref/group__rdpq.html">RDPQ</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__rdpq.html">Sprites</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Mkfont">Text &amp; Fonts</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Mkfont">TrueType</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/OpenGL-on-N64">OpenGL 1.1</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Magma-%5BWIP%5D">Magma 3D</a> • glTF Models</p>
 <p class="endtd"></p>
 </td><td width="33%" valign="top"><p class="starttd"></p>
 <h3>🔊&#160; Audio &amp; Music</h3>
 <p class="intertd"></p>
-<p class="intertd"><a href="https://libdragon.dev/ref/group__mixer.html">RSP Mixer</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Audio-playback">Streaming</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Audioconv64">VADPCM</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/ULC-Audio-Codec">ULC</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Opus-decompression">Opus</a> • <a href="https://libdragon.dev/ref/xm64_8h.html">XM modules</a> • <a href="https://libdragon.dev/ref/ym64_8h.html">YM modules</a> • MIDI + SF2</p>
+<p class="intertd"><a href="https://n64brew.github.io/realitydevkit/ref/group__mixer.html">RSP Mixer</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Audio-playback">Streaming</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Audioconv64">VADPCM</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/ULC-Audio-Codec">ULC</a> • <a href="https://github.com/n64brew/realitydevkit/wiki/Opus-decompression">Opus</a> • <a href="https://n64brew.github.io/realitydevkit/ref/xm64_8h.html">XM modules</a> • <a href="https://n64brew.github.io/realitydevkit/ref/ym64_8h.html">YM modules</a> • MIDI + SF2</p>
 <p class="endtd"></p>
 </td><td width="33%" valign="top"><p class="starttd"></p>
 <h3>🎬&#160; Video</h3>
@@ -120,17 +120,17 @@ Features at a glance</h2>
 <td width="33%" valign="top"><p class="starttd"></p>
 <h3>🎮&#160; Input &amp; Peripherals</h3>
 <p class="intertd"></p>
-<p class="intertd"><a href="https://libdragon.dev/ref/group__joypad.html">Joypads</a> • <a href="https://libdragon.dev/ref/group__joypad.html">GameCube controllers</a> • <a href="https://libdragon.dev/ref/group__joypad.html">Mouse</a> • <a href="https://libdragon.dev/ref/group__controllerpak.html">Controller Pak</a> • <a href="https://libdragon.dev/ref/group__joypad.html">Rumble Pak</a> • <a href="https://libdragon.dev/ref/group__joypad.html">Transfer Pak</a> • <a href="https://libdragon.dev/ref/group__joypad.html">Bio Sensor</a> • <a href="https://libdragon.dev/ref/group__rtc.html">RTC</a></p>
+<p class="intertd"><a href="https://n64brew.github.io/realitydevkit/ref/group__joypad.html">Joypads</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__joypad.html">GameCube controllers</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__joypad.html">Mouse</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__controllerpak.html">Controller Pak</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__joypad.html">Rumble Pak</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__joypad.html">Transfer Pak</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__joypad.html">Bio Sensor</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__rtc.html">RTC</a></p>
 <p class="endtd"></p>
 </td><td width="33%" valign="top"><p class="starttd"></p>
 <h3>💾&#160; Storage &amp; Filesystems</h3>
 <p class="intertd"></p>
-<p class="intertd"><a href="https://libdragon.dev/ref/group__dfs.html">DragonFS</a> • <a href="https://libdragon.dev/ref/group__dfs.html">C/POSIX API</a> • SD cards • <a href="https://libdragon.dev/ref/eeprom_8h.html">EEPROM</a> • SRAM • FlashRAM • iQue NAND/BBFS</p>
+<p class="intertd"><a href="https://n64brew.github.io/realitydevkit/ref/group__dfs.html">DragonFS</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__dfs.html">C/POSIX API</a> • SD cards • <a href="https://n64brew.github.io/realitydevkit/ref/eeprom_8h.html">EEPROM</a> • SRAM • FlashRAM • iQue NAND/BBFS</p>
 <p class="endtd"></p>
 </td><td width="33%" valign="top"><p class="starttd"></p>
 <h3>🚀&#160; Runtime &amp; Boot</h3>
 <p class="intertd"></p>
-<p class="intertd">64-bit ABI • C11 Runtime • <a href="https://libdragon.dev/ref/n64sys_8h.html">iQue support</a> • Open-source IPL3 • Region free • Coroutines • <a href="https://github.com/n64brew/realitydevkit/wiki/DSO-%28dynamic-libraries%29">DSO/Overlays</a></p>
+<p class="intertd">64-bit ABI • C11 Runtime • <a href="https://n64brew.github.io/realitydevkit/ref/n64sys_8h.html">iQue support</a> • Open-source IPL3 • Region free • Coroutines • <a href="https://github.com/n64brew/realitydevkit/wiki/DSO-%28dynamic-libraries%29">DSO/Overlays</a></p>
 <p class="intertd"></p>
 <p class="endtd"></p>
 </td></tr>
@@ -138,7 +138,7 @@ Features at a glance</h2>
 <td width="33%" valign="top"><p class="starttd"></p>
 <h3>⚙️&#160; Low-level Hardware</h3>
 <p class="intertd"></p>
-<p class="intertd"><a href="https://libdragon.dev/ref/rspq_8h.html">RSP / RSPQ</a> • <a href="https://libdragon.dev/ref/group__rdpq.html">RDP / RDPQ</a> • <a href="https://libdragon.dev/ref/rsp_8h.html">Custom microcode</a> • <a href="https://libdragon.dev/ref/dma_8h.html">PI DMA queue</a> • <a href="https://libdragon.dev/ref/interrupt_8h.html">Interrupts</a> • <a href="https://libdragon.dev/ref/timer_8h.html">Timers</a> • <a href="https://libdragon.dev/ref/exception_8h.html">Exceptions</a></p>
+<p class="intertd"><a href="https://n64brew.github.io/realitydevkit/ref/rspq_8h.html">RSP / RSPQ</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__rdpq.html">RDP / RDPQ</a> • <a href="https://n64brew.github.io/realitydevkit/ref/rsp_8h.html">Custom microcode</a> • <a href="https://n64brew.github.io/realitydevkit/ref/dma_8h.html">PI DMA queue</a> • <a href="https://n64brew.github.io/realitydevkit/ref/interrupt_8h.html">Interrupts</a> • <a href="https://n64brew.github.io/realitydevkit/ref/timer_8h.html">Timers</a> • <a href="https://n64brew.github.io/realitydevkit/ref/exception_8h.html">Exceptions</a></p>
 <p class="endtd"></p>
 </td><td width="33%" valign="top"><p class="starttd"></p>
 <h3>🛠️&#160; Toolchain &amp; Asset Pipeline</h3>
@@ -148,7 +148,7 @@ Features at a glance</h2>
 </td><td width="33%" valign="top"><p class="starttd"></p>
 <h3>🐛&#160; Debugging &amp; Profiling</h3>
 <p class="intertd"></p>
-<p class="intertd"><a href="https://libdragon.dev/ref/group__debug.html">Crash screen</a> • <a href="https://libdragon.dev/ref/group__backtrace.html">Symbolized backtraces</a> • <a href="https://libdragon.dev/ref/group__debug.html">Assertions</a> • <a href="https://libdragon.dev/ref/debug_8h.html">USB logging</a> • CPU profiler • <a href="https://libdragon.dev/ref/rdpq__debug_8h.html">RDP validation</a> • <a href="https://libdragon.dev/ref/rsp_8h.html">RSP crash diagnostics</a></p>
+<p class="intertd"><a href="https://n64brew.github.io/realitydevkit/ref/group__debug.html">Crash screen</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__backtrace.html">Symbolized backtraces</a> • <a href="https://n64brew.github.io/realitydevkit/ref/group__debug.html">Assertions</a> • <a href="https://n64brew.github.io/realitydevkit/ref/debug_8h.html">USB logging</a> • CPU profiler • <a href="https://n64brew.github.io/realitydevkit/ref/rdpq__debug_8h.html">RDP validation</a> • <a href="https://n64brew.github.io/realitydevkit/ref/rsp_8h.html">RSP crash diagnostics</a></p>
 <p class="endtd"></p>
 </td></tr>
 </table>
@@ -178,7 +178,7 @@ RDK stable vs preview</h2>
 <li>A <b>stable</b> API will not break backward compatibility. We will never change it in a way that impedes existing applications from compiling and working against a newer RDK version. We feel this is important because otherwise we would fragment the homebrew ecosystem too much, and we would leave a trail of RDK-based applications that can't be compiled anymore.</li>
 <li>A <b>preview</b> API is still being developed, evolved and battle-tested. It can change or be removed at any time, without notice and without a deprecation period (though we try to avoid <em>gratuitous</em> breakage). This is where most new features start their life, before they are stabilized.</li>
 </ul>
-<p>Preview APIs are documented as such (look for the "Preview API" note in the <a href="https://libdragon.dev/ref/index.html">documentation</a>), and they are locked by default: using one is a compile time error that names the API you tried to use. To unlock them, set <code>LIBDRAGON_PREVIEW</code> in your Makefile, <em>before</em> including <code>n64.mk</code>:</p>
+<p>Preview APIs are documented as such (look for the "Preview API" note in the <a href="https://n64brew.github.io/realitydevkit/ref/index.html">documentation</a>), and they are locked by default: using one is a compile time error that names the API you tried to use. To unlock them, set <code>LIBDRAGON_PREVIEW</code> in your Makefile, <em>before</em> including <code>n64.mk</code>:</p>
 <div class="fragment"><div class="line">LIBDRAGON_PREVIEW = 1          # allow preview APIs, but warn on each use</div>
 <div class="line"># LIBDRAGON_PREVIEW = 2        # fully unlock preview APIs (no diagnostics)</div>
 <div class="line">include $(N64_INST)/include/n64.mk</div>
@@ -193,9 +193,9 @@ Upgrading RDK</h2>
 <h2><a class="anchor" id="autotoc_md7"></a>
 Resources</h2>
 <ul>
-<li><a href="https://libdragon.dev/ref/topics.html">API reference</a></li>
-<li><a href="https://github.com/n64brew/realitydevkit/tree/trunk/examples">Examples</a></li>
-<li><a href="https://dragonminded.github.io/libdragon/static/metadata.html">ROM Metadata Viewer</a></li>
+<li><a href="https://n64brew.github.io/realitydevkit/ref/topics.html">API reference</a></li>
+<li><a href="https://github.com/n64brew/realitydevkit/tree/main/examples">Examples</a></li>
+<li><a href="https://n64brew.github.io/realitydevkit/static/metadata.html">ROM Metadata Viewer</a></li>
 <li><a href="https://github.com/n64brew/realitydevkit/wiki">Wiki</a> (contains tutorials and troubleshooting guides)</li>
 <li><a href="https://discord.gg/WqFgNWf">Discord n64brew</a> </li>
 </ul>
@@ -204,7 +204,7 @@ Resources</h2>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Dec 15 2026 20:28:27 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Tue Dec 15 2026 23:00:26 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>
