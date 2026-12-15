@@ -1,7 +1,5 @@
 <h1>
-  <p align="center">
-    Reality Development Kit
-  </p>
+  Reality Development Kit
 </h1>
 
 <p align="center">
