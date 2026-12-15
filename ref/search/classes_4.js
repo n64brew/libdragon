@@ -2,5 +2,19 @@ var searchData=
 [
   ['channel_5flimit_5ft_0',['channel_limit_t',['../mixer_8c.html#structchannel__limit__t',1,'']]],
   ['color_5ft_1',['color_t',['../group__graphics.html#structcolor__t',1,'']]],
-  ['colorcombiner_5ft_2',['colorcombiner_t',['../rdpq__debug_8c.html#structcolorcombiner__t',1,'']]]
+  ['colorcombiner_5ft_2',['colorcombiner_t',['../rdpq__debug_8c.html#structcolorcombiner__t',1,'']]],
+  ['cookie_5fcmp_5ft_3',['cookie_cmp_t',['../asset_8c.html#structcookie__cmp__t',1,'']]],
+  ['cookie_5fnone_5ft_4',['cookie_none_t',['../asset_8c.html#structcookie__none__t',1,'']]],
+  ['coroutine_5ft_5',['coroutine_t',['../coroutine_8c.html#structcoroutine__t',1,'']]],
+  ['cpakfs_5ffat_5fentry_5ft_6',['cpakfs_fat_entry_t',['../cpakfs__internal_8h.html#structcpakfs__fat__entry__t',1,'']]],
+  ['cpakfs_5fid_5ft_7',['cpakfs_id_t',['../cpakfs__internal_8h.html#unioncpakfs__id__t',1,'']]],
+  ['cpakfs_5fid_5ft_2e_5f_5funnamed10_5f_5f_8',['cpakfs_id_t.__unnamed10__',['../cpakfs__internal_8h.html#structcpakfs__id__t_8____unnamed10____',1,'']]],
+  ['cpakfs_5fnote_5ft_9',['cpakfs_note_t',['../cpakfs__internal_8h.html#unioncpakfs__note__t',1,'']]],
+  ['cpakfs_5fnote_5ft_2e_5f_5funnamed12_5f_5f_10',['cpakfs_note_t.__unnamed12__',['../cpakfs__internal_8h.html#structcpakfs__note__t_8____unnamed12____',1,'']]],
+  ['cpakfs_5fopenfile_5ft_11',['cpakfs_openfile_t',['../cpakfs_8c.html#structcpakfs__openfile__t',1,'']]],
+  ['cpakfs_5fpath_5ft_12',['cpakfs_path_t',['../cpakfs_8h.html#structcpakfs__path__t',1,'']]],
+  ['cpakfs_5fstats_5ft_13',['cpakfs_stats_t',['../cpakfs_8h.html#structcpakfs__stats__t',1,'']]],
+  ['cpakfs_5fstats_5ft_2enotes_14',['cpakfs_stats_t.notes',['../cpakfs_8h.html#structcpakfs__stats__t_8notes',1,'']]],
+  ['cpakfs_5fstats_5ft_2epages_15',['cpakfs_stats_t.pages',['../cpakfs_8h.html#structcpakfs__stats__t_8pages',1,'']]],
+  ['cpakfs_5ft_16',['cpakfs_t',['../cpakfs_8c.html#structcpakfs__t',1,'']]]
 ];

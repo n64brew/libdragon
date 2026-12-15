@@ -1,9 +1,14 @@
 var searchData=
 [
-  ['walk_5fchdir_0',['WALK_CHDIR',['../dragonfs_8c.html#a99fb83031ce9923c84392b4e92f956b5aa30e5e88c091325c9384d853412526f7',1,'dragonfs.c']]],
-  ['walk_5fopen_1',['WALK_OPEN',['../dragonfs_8c.html#a99fb83031ce9923c84392b4e92f956b5a15241e0f0717e074c00737e79e411351',1,'dragonfs.c']]],
-  ['wrap_5fchar_2',['WRAP_CHAR',['../rdpq__text_8h.html#a542bfca9ffeb221d87298435f2ab8fe3a4ab7afd4fa5335435a7f8be5e386a673',1,'rdpq_text.h']]],
-  ['wrap_5fellipses_3',['WRAP_ELLIPSES',['../rdpq__text_8h.html#a542bfca9ffeb221d87298435f2ab8fe3a2bb7983d32861033d3481c17e31394a2',1,'rdpq_text.h']]],
-  ['wrap_5fnone_4',['WRAP_NONE',['../rdpq__text_8h.html#a542bfca9ffeb221d87298435f2ab8fe3aca1a448e74f2566b9cf72dcbd454d537',1,'rdpq_text.h']]],
-  ['wrap_5fword_5',['WRAP_WORD',['../rdpq__text_8h.html#a542bfca9ffeb221d87298435f2ab8fe3a6d3446f805d529764962d7b653188f24',1,'rdpq_text.h']]]
+  ['sf64_5fmode_5fgm1_0',['SF64_MODE_GM1',['../sf64__synth_8h.html#af4d80ef4405da4fcef92bea0d1d90963acec9bcf186e269ec86fdec09df96ea47',1,'sf64_synth.h']]],
+  ['sf64_5fmode_5fnative_1',['SF64_MODE_NATIVE',['../sf64__synth_8h.html#af4d80ef4405da4fcef92bea0d1d90963aa634508f609083125324f2a8e5499880',1,'sf64_synth.h']]],
+  ['sf64_5fvoice_5fattack_2',['SF64_VOICE_ATTACK',['../sf64__synth__internal_8h.html#a3b2394ec3821f19be03f72ff98c52453ac8dce01aa0364da930cfa629ae4d34c5',1,'sf64_synth_internal.h']]],
+  ['sf64_5fvoice_5fdecay_3',['SF64_VOICE_DECAY',['../sf64__synth__internal_8h.html#a3b2394ec3821f19be03f72ff98c52453a70212a3ad923850f486e7f746346a950',1,'sf64_synth_internal.h']]],
+  ['sf64_5fvoice_5fdelay_4',['SF64_VOICE_DELAY',['../sf64__synth__internal_8h.html#a3b2394ec3821f19be03f72ff98c52453a1910e0b3487674dc2b3b5863c5611b83',1,'sf64_synth_internal.h']]],
+  ['sf64_5fvoice_5fhold_5',['SF64_VOICE_HOLD',['../sf64__synth__internal_8h.html#a3b2394ec3821f19be03f72ff98c52453aa476818d2e6c48780440cce92b914a3b',1,'sf64_synth_internal.h']]],
+  ['sf64_5fvoice_5foff_6',['SF64_VOICE_OFF',['../sf64__synth__internal_8h.html#a3b2394ec3821f19be03f72ff98c52453aeebe9278916da13a8e9e73138a86fc12',1,'sf64_synth_internal.h']]],
+  ['sf64_5fvoice_5frelease_7',['SF64_VOICE_RELEASE',['../sf64__synth__internal_8h.html#a3b2394ec3821f19be03f72ff98c52453af33043fe6f21b7eda5f773c3474a4456',1,'sf64_synth_internal.h']]],
+  ['sf64_5fvoice_5fsustain_8',['SF64_VOICE_SUSTAIN',['../sf64__synth__internal_8h.html#a3b2394ec3821f19be03f72ff98c52453aa4f8437731a8c2bc1a2e45214f9d50a7',1,'sf64_synth_internal.h']]],
+  ['sgb_5fenhanced_9',['SGB_ENHANCED',['../tpak_8h.html#a65a36b9bf504ca51cd9b616a61fe75afa89d9f2399cee9f63c7c2b0225a9c4c11',1,'tpak.h']]],
+  ['sgb_5fnot_5fenhanced_10',['SGB_NOT_ENHANCED',['../tpak_8h.html#a65a36b9bf504ca51cd9b616a61fe75afa9fd96c7c94db63ead48d322e86395e9f',1,'tpak.h']]]
 ];

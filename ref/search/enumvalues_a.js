@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['sgb_5fenhanced_0',['SGB_ENHANCED',['../tpak_8h.html#a65a36b9bf504ca51cd9b616a61fe75afa89d9f2399cee9f63c7c2b0225a9c4c11',1,'tpak.h']]],
-  ['sgb_5fnot_5fenhanced_1',['SGB_NOT_ENHANCED',['../tpak_8h.html#a65a36b9bf504ca51cd9b616a61fe75afa9fd96c7c94db63ead48d322e86395e9f',1,'tpak.h']]]
+  ['nand_5fmmap_5fencrypted_0',['NAND_MMAP_ENCRYPTED',['../nand_8h.html#aa7594ca952e4f4bfcfab6b76982099d3a06cd4c034e6c396e5f238c8602cf8401',1,'nand.h']]]
 ];

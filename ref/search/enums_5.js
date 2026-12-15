@@ -1,14 +1,8 @@
 var searchData=
 [
-  ['joybus_5faccessory_5fio_5fstatus_5ft_0',['joybus_accessory_io_status_t',['../group__joybus.html#ga4aa970f937fe45430c4490663a67910e',1,'joybus_accessory.h']]],
-  ['joypad_5f2d_5ft_1',['joypad_2d_t',['../group__joypad.html#ga70c14d54ed83d8ea6ca691f09015f93f',1,'joypad.h']]],
-  ['joypad_5f8way_5ft_2',['joypad_8way_t',['../group__joypad.html#gaeda394451b9f1f9748f4fb57a0c1cca5',1,'joypad.h']]],
-  ['joypad_5faccessory_5ferror_5ft_3',['joypad_accessory_error_t',['../group__joypad.html#ga0b64bfb89fc2195628b65eb3ece31c70',1,'joypad_accessory.h']]],
-  ['joypad_5faccessory_5fstate_5ft_4',['joypad_accessory_state_t',['../group__joypad.html#ga0245d3cd70ee2e64c85a9b07ed35d392',1,'joypad_accessory.h']]],
-  ['joypad_5faccessory_5ftype_5ft_5',['joypad_accessory_type_t',['../group__joypad.html#ga9c09e519d92917bcc942a634ec6f5fda',1,'joypad.h']]],
-  ['joypad_5faccessory_5fxfer_5ft_6',['joypad_accessory_xfer_t',['../group__joypad.html#ga01fa3481cede49666c59b74003274524',1,'joypad_accessory.h']]],
-  ['joypad_5faxis_5ft_7',['joypad_axis_t',['../group__joypad.html#ga1b717104ff1cd29dbc8a44433cb46eb3',1,'joypad.h']]],
-  ['joypad_5fport_5ft_8',['joypad_port_t',['../group__joypad.html#gaf1f491d1f9849be157cb4a50705c8dcb',1,'joypad.h']]],
-  ['joypad_5frumble_5fmethod_5ft_9',['joypad_rumble_method_t',['../group__joypad.html#ga5ab433686bfefb61bb6fe0b5075a0fc1',1,'joypad_internal.h']]],
-  ['joypad_5fstyle_5ft_10',['joypad_style_t',['../group__joypad.html#gaf3c3835017a51c287ed32933832ef144',1,'joypad.h']]]
+  ['filter_5foptions_5ft_0',['filter_options_t',['../group__display.html#ga44577780f71aa45486b189f27499e7a1',1,'display.h']]],
+  ['flush_5ft_1',['flush_t',['../group__rdp.html#gad599802089c5bf7cab2f8ad6dd55a707',1,'rdp.h']]],
+  ['fnmatch_5fresult_5ft_2',['fnmatch_result_t',['../dir_8c.html#ac70fd950d2eec32369d0f2fb31971a1c',1,'dir.c']]],
+  ['fonttype_5ft_3',['fonttype_t',['../rdpq__font__internal_8h.html#ac7374b7f491db4a1d0690541b84dc6dd',1,'rdpq_font_internal.h']]],
+  ['fsck_5fmode_5f_4',['fsck_mode_',['../cpakfs__fsck_8c.html#a91e000c31788a1d48110891f23083f6f',1,'cpakfs_fsck.c']]]
 ];

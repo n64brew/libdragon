@@ -1,9 +1,9 @@
 var searchData=
 [
-  ['y_0',['y',['../group__joypad.html#a4ebcd5efb573dae914a65548e03557da',1,'joypad_buttons_t::y'],['../group__joybus__commands.html#a415290769594460e2e485922904f345d',1,'joybus_cmd_gcn_controller_read_port_t.recv::y'],['../group__joybus__commands.html#a415290769594460e2e485922904f345d',1,'joybus_cmd_gcn_controller_read_long_port_t.recv::y'],['../group__controller.html#a415290769594460e2e485922904f345d',1,'_SI_condat.__unnamed42__.__unnamed46__::y'],['../rdpq__paragraph_8h.html#a415290769594460e2e485922904f345d',1,'rdpq_paragraph_char_t.__unnamed61__.__unnamed63__::y']]],
-  ['y0_1',['y0',['../rdpq__font_8h.html#a371db970c7d95f2319c6282f1f95772c',1,'rdpq_font_gmetrics_t::y0'],['../rdpq__paragraph_8h.html#a7c72eef5fa6f30fe744d4ef41e90d8ad',1,'rdpq_paragraph_t::y0'],['../rdpq__paragraph_8h.html#af05e43947edbff3f8b97071dd807598b',1,'rdpq_paragraph_t.bbox::y0']]],
-  ['y1_2',['y1',['../rdpq__font_8h.html#aea7e50900bc14806d10b85344c2b31ab',1,'rdpq_font_gmetrics_t::y1'],['../rdpq__debug_8c.html#a29361885c98c7f19165aa53829149ae4',1,'.clip::y1'],['../rdpq__paragraph_8h.html#a29361885c98c7f19165aa53829149ae4',1,'rdpq_paragraph_t.bbox::y1']]],
-  ['year_3',['year',['../group__rtc.html#a812da29fb4a23cf0e138f530283c7bb8',1,'rtc_time_t']]],
-  ['yoff_4',['yoff',['../rdpq__font__internal_8h.html#af2ff352275d19067a8031d32b2cc82c5',1,'glyph_t']]],
-  ['yoff2_5',['yoff2',['../rdpq__font__internal_8h.html#ae52b452531b5882aad9ac5f618172135',1,'glyph_t']]]
+  ['x_0',['x',['../group__joypad.html#aea393db8b946bcf20eeca62502b1c121',1,'joypad_buttons_t::x'],['../magma__types_8h.html#a53c7c28b6e034614c083932663e0635c',1,'mg_viewport_t::x'],['../group__joybus__commands.html#a9dd4e461268c8034f5c8564e155c67a6',1,'joybus_cmd_gcn_controller_read_port_t.recv::x'],['../group__joybus__commands.html#a9dd4e461268c8034f5c8564e155c67a6',1,'joybus_cmd_gcn_controller_read_long_port_t.recv::x'],['../group__controller.html#a9dd4e461268c8034f5c8564e155c67a6',1,'_SI_condat.__unnamed52__.__unnamed56__::x'],['../rdpq__paragraph_8h.html#a9dd4e461268c8034f5c8564e155c67a6',1,'rdpq_paragraph_char_t.__unnamed83__.__unnamed85__::x']]],
+  ['x0_1',['x0',['../rdpq__font_8h.html#a1ad9ace35aa6ff903d3e7c1c5349ac6b',1,'rdpq_font_gmetrics_t::x0'],['../rdpq__paragraph_8h.html#ae50eb7598b580311bab8f39bb8f4815b',1,'rdpq_paragraph_t.bbox::x0'],['../vi_8h.html#ae50eb7598b580311bab8f39bb8f4815b',1,'vi_timing_preset_t.display::x0']]],
+  ['x1_2',['x1',['../rdpq__font_8h.html#afdce7a81218d7d763f98e5cd81b38cfb',1,'rdpq_font_gmetrics_t::x1'],['../rdpq__paragraph_8h.html#a6dbf9ac2da09ee1d3debf5a51873ec6d',1,'rdpq_paragraph_t.bbox::x1']]],
+  ['xadvance_3',['xadvance',['../rdpq__font__internal_8h.html#a5d9542081f328107faadaa171a93bc30',1,'glyph_t::xadvance'],['../rdpq__font_8h.html#a15878e576399456c86c784a2a94734a3',1,'rdpq_font_gmetrics_t::xadvance']]],
+  ['xoff_4',['xoff',['../rdpq__font__internal_8h.html#ad33ab5deab017ee7e68f1f80f13abe60',1,'glyph_t']]],
+  ['xoff2_5',['xoff2',['../rdpq__font__internal_8h.html#a4bc8ea2878cb8c822bcaced9fe277749',1,'glyph_t']]]
 ];

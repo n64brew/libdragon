@@ -1,10 +1,26 @@
 var searchData=
 [
-  ['x_0',['x',['../group__joypad.html#aea393db8b946bcf20eeca62502b1c121',1,'joypad_buttons_t::x'],['../group__joybus__commands.html#a9dd4e461268c8034f5c8564e155c67a6',1,'joybus_cmd_gcn_controller_read_port_t.recv::x'],['../group__joybus__commands.html#a9dd4e461268c8034f5c8564e155c67a6',1,'joybus_cmd_gcn_controller_read_long_port_t.recv::x'],['../group__controller.html#a9dd4e461268c8034f5c8564e155c67a6',1,'_SI_condat.__unnamed42__.__unnamed46__::x'],['../rdpq__paragraph_8h.html#a9dd4e461268c8034f5c8564e155c67a6',1,'rdpq_paragraph_char_t.__unnamed61__.__unnamed63__::x']]],
-  ['x0_1',['x0',['../rdpq__font_8h.html#a1ad9ace35aa6ff903d3e7c1c5349ac6b',1,'rdpq_font_gmetrics_t::x0'],['../rdpq__paragraph_8h.html#ae50eb7598b580311bab8f39bb8f4815b',1,'rdpq_paragraph_t.bbox::x0']]],
-  ['x1_2',['x1',['../rdpq__font_8h.html#afdce7a81218d7d763f98e5cd81b38cfb',1,'rdpq_font_gmetrics_t::x1'],['../rdpq__paragraph_8h.html#a6dbf9ac2da09ee1d3debf5a51873ec6d',1,'rdpq_paragraph_t.bbox::x1']]],
-  ['xadvance_3',['xadvance',['../rdpq__font__internal_8h.html#a5d9542081f328107faadaa171a93bc30',1,'glyph_t::xadvance'],['../rdpq__font_8h.html#a15878e576399456c86c784a2a94734a3',1,'rdpq_font_gmetrics_t::xadvance']]],
-  ['xhead_4',['xhead',['../wav64__opus_8c.html#af478873a4568a3e13ec6c119822d610c',1,'wav64_opus_state']]],
-  ['xoff_5',['xoff',['../rdpq__font__internal_8h.html#ad33ab5deab017ee7e68f1f80f13abe60',1,'glyph_t']]],
-  ['xoff2_6',['xoff2',['../rdpq__font__internal_8h.html#a4bc8ea2878cb8c822bcaced9fe277749',1,'glyph_t']]]
+  ['w_0',['w',['../fgeom_8h.html#af1290186a5d0b1ceab27f4e77c0c5d68',1,'fm_vec4_t.__unnamed74__::w'],['../fgeom_8h.html#af1290186a5d0b1ceab27f4e77c0c5d68',1,'fm_quat_t.__unnamed76__::w']]],
+  ['waiting_1',['waiting',['../group__kernel.html#a25137a2e1dd033a0b3695e193d36964e',1,'kcond_t']]],
+  ['wakeup_5fticks_2',['wakeup_ticks',['../coroutine_8c.html#a6614b356c92fdc32220791c6633eb9ed',1,'coroutine_t']]],
+  ['wav64_5foffset_3',['wav64_offset',['../sf64__internal_8h.html#a996959ac019beb46376455a193c21afc',1,'sf64_sample_t']]],
+  ['wav64_5fsize_4',['wav64_size',['../sf64__internal_8h.html#a0068e0ed214c906bcb42fcc5e775cb4f',1,'sf64_sample_t']]],
+  ['wave_5',['wave',['../mixer_8c.html#a4f43330fd2a3aa260abd63c45849e60b',1,'mixer_channel_t::wave'],['../samplebuffer_8h.html#ad7559dff5a5d40a60a1bb66dd9a13414',1,'samplebuffer_t::wave'],['../wav64_8h.html#a4201df70d0e73f29e11d22666cc0b0bd',1,'wav64_t::wave'],['../ym64_8h.html#a7a66bebab0cec3b2b39b25b2728a1116',1,'ym64player_t::wave']]],
+  ['wave_5fuuid_6',['wave_uuid',['../mixer_8c.html#a5ec81622b65010d672af3fc704fff6fc',1,'mixer_channel_t']]],
+  ['waves_7',['waves',['../sf64__internal_8h.html#a1a9bf91fd07c95908c6cbfa0c74dd4ff',1,'sf64_bank_t']]],
+  ['ways_8',['ways',['../minishrinkler_8c.html#a7bcb2cf09c6ed386bf5f973632c28582',1,'shr_work_buffer_t']]],
+  ['wend_9',['wend',['../rdpq__internal_8h.html#ac8a666ee0e841824dc4ade0bae5dcfe7',1,'rdpq_block_state_t']]],
+  ['width_10',['width',['../group__rdp.html#adff334763a74e03368d0e936afea52fd',1,'sprite_cache::width'],['../sprite__internal_8h.html#af6a092a603357d342d6b240d300aeb02',1,'sprite_ext_t::sprite_lod_s::width'],['../group__display.html#a19f266d9fac3a424655d72ef8311da01',1,'resolution_t::width'],['../magma__types_8h.html#ac19cf1c50d212dfd4dc3589769cea06d',1,'mg_viewport_t::width'],['../rdpq__tex_8h.html#a8b0afbc46916c4b868ed221566007c2f',1,'rdpq_blitparms_t::width'],['../rdpq__text_8h.html#af291644c47bef640b6b9c1c56dd68cf4',1,'rdpq_textparms_t::width'],['../group__lowlevel.html#a7cbd8d998467d09f233c554a61aea742',1,'VI_regs_t::width'],['../sprite_8h.html#a8d0f5ca9dc069850fc604107eb0f085d',1,'sprite_t::width'],['../surface_8h.html#a4da37c9b386a4740ef024d3eb33bd090',1,'surface_t::width'],['../video_8h.html#a2a22b65a51cc5c324bf85f9c1b707f3e',1,'video_info_t::width'],['../vi_8h.html#aeaae26a6fb20ed3ef54fb23bfa0b1fcc',1,'vi_timing_preset_t.display::width']]],
+  ['widx_11',['widx',['../samplebuffer_8h.html#acddf24dc95038f2a3c91119d224cb0b4',1,'samplebuffer_t']]],
+  ['window_5fbits_12',['window_bits',['../minishrinkler_8c.html#a566b14e250c8e1fa475c7c8caa972eff',1,'shr_work_buffer_t']]],
+  ['window_5fmask_13',['window_mask',['../minishrinkler_8c.html#adf9123ec59174e101a5a8edce433087a',1,'shr_work_buffer_t']]],
+  ['window_5fsize_14',['window_size',['../minishrinkler_8c.html#afe21df25c5cde80f851c6c609da12602',1,'shr_work_buffer_t']]],
+  ['wnext_15',['wnext',['../samplebuffer_8h.html#aba83de716010d8ba758a9be365af0fa4',1,'samplebuffer_t']]],
+  ['world_5fmtx_16',['world_mtx',['../model64__internal_8h.html#a9357cf07be6a93130ccf0c2e43485866',1,'node_transform_state_t']]],
+  ['wpos_17',['wpos',['../samplebuffer_8h.html#a73e969a4d788679d42b3abae10258ada',1,'samplebuffer_t']]],
+  ['wptr_18',['wptr',['../rdpq__internal_8h.html#a24531af975b9a59f55b24893f0040923',1,'rdpq_block_state_t']]],
+  ['wrap_19',['wrap',['../rdpq__text_8h.html#af96898fd314f585221710b89e0bde795',1,'rdpq_textparms_t']]],
+  ['write_20',['write',['../group__system.html#a283b797a834091ca6c45c5ac9c5a940e',1,'filesystem_t']]],
+  ['write_5flength_21',['write_length',['../group__lowlevel.html#a49dc82d881cae5f21cd7d7f2c0d68466',1,'PI_regs_t']]],
+  ['wv_5fread_22',['wv_read',['../samplebuffer_8h.html#a9bc76559025664618f3fcc8c3abde8e5',1,'samplebuffer_t']]]
 ];
