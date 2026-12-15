@@ -8,13 +8,13 @@
 
 <p align="center">
   <a href="https://github.com/n64brew/realitydevkit/actions/workflows/build-toolchain-library-and-roms.yml">
-    <img src="https://github.com/n64brew/realitydevkit/actions/workflows/build-toolchain-library-and-roms.yml/badge.svg?branch=trunk"
+    <img src="https://github.com/n64brew/realitydevkit/actions/workflows/build-toolchain-library-and-roms.yml/badge.svg?branch=main"
          alt="Build">
   </a>
 </p>
 
 > [!TIP]
-> Coming back here after a while? Check the [ChangeLog](https://github.com/n64brew/realitydevkit/wiki/Stable-branch--Changelog) of our stable branch, or the [Preview branch](https://github.com/n64brew/realitydevkit/wiki/Preview-branch).
+> Coming back here after a while? libdragon has been rehomed and renamed. See the [ChangeLog](https://github.com/n64brew/realitydevkit/wiki/Preview-branch--Changelog) for details on recent changes.
 
 Reality Development Kit (RDK) aims to provide a complete Nintendo 64 development experience, combining modern development tools, high-level libraries, and low-level access to the hardware.
 
@@ -202,8 +202,8 @@ have to check the relevant header files yourself to see what has changed.
 ## Resources
 
  * [API reference](https://libdragon.dev/ref/topics.html)
- * [Examples](https://github.com/n64brew/realitydevkit/tree/trunk/examples)
- * [ROM Metadata Viewer](https://dragonminded.github.io/libdragon/static/metadata.html)
+ * [Examples](https://github.com/n64brew/realitydevkit/tree/main/examples)
+ * [ROM Metadata Viewer](https://n64brew.github.io/realitydevkit/static/metadata.html)
  * [Wiki](https://github.com/n64brew/realitydevkit/wiki) (contains tutorials
    and troubleshooting guides)
  * [Discord n64brew](https://discord.gg/WqFgNWf)
