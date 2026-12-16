@@ -30,6 +30,7 @@ RUN --mount=target=/var/lib/apt/lists,type=cache,sharing=locked \
         git \
         libmpc-dev \
         libmpfr-dev \
+        libtinfo-dev \
         make \
         texinfo \
         wget \
