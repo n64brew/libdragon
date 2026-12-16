@@ -5,8 +5,8 @@
  * @brief Asset Subsystem
  * @ingroup asset
  */
-#ifndef __LIBDRAGON_ASSET_H
-#define __LIBDRAGON_ASSET_H
+#ifndef __RDK_ASSET_H
+#define __RDK_ASSET_H
 
 
 /**

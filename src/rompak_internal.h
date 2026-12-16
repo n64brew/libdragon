@@ -5,8 +5,8 @@
  * @ingroup rompak
  */
 
-#ifndef __LIBDRAGON_ROM_INTERNAL_H
-#define __LIBDRAGON_ROM_INTERNAL_H
+#ifndef __RDK_ROM_INTERNAL_H
+#define __RDK_ROM_INTERNAL_H
 
 #include <stdint.h>
 #include <stddef.h>

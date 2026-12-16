@@ -4,8 +4,8 @@
  * @brief 2D Graphics
  * @ingroup graphics
  */
-#ifndef __LIBDRAGON_SPRITE_H
-#define __LIBDRAGON_SPRITE_H
+#ifndef __RDK_SPRITE_H
+#define __RDK_SPRITE_H
 
 
 #include <stdint.h>

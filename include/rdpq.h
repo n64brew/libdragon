@@ -142,8 +142,8 @@
  * 
  */
 
-#ifndef __LIBDRAGON_RDPQ_H
-#define __LIBDRAGON_RDPQ_H
+#ifndef __RDK_RDPQ_H
+#define __RDK_RDPQ_H
 
 
 #include <stdint.h>

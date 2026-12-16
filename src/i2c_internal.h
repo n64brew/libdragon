@@ -2,8 +2,8 @@
  * @file i2c_internal.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef LIBDRAGON_I2C_INTERNAL_H
-#define LIBDRAGON_I2C_INTERNAL_H
+#ifndef RDK_I2C_INTERNAL_H
+#define RDK_I2C_INTERNAL_H
 
 #include <stdint.h>
 #include <stdbool.h>

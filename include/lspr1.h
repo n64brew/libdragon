@@ -20,8 +20,8 @@
  * Internally, the format is based on BC1 / DXT1 block compression, and is
  * decoded using the RSP to accelerate the process.
  */
-#ifndef __LIBDRAGON_LSPR1_H
-#define __LIBDRAGON_LSPR1_H
+#ifndef __RDK_LSPR1_H
+#define __RDK_LSPR1_H
 
 #include "preview.h"
 

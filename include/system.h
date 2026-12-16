@@ -5,8 +5,8 @@
  * @brief newlib Interface Hooks
  * @ingroup system
  */
-#ifndef __LIBDRAGON_SYSTEM_H
-#define __LIBDRAGON_SYSTEM_H
+#ifndef __RDK_SYSTEM_H
+#define __RDK_SYSTEM_H
 
 /** 
  * @defgroup system newlib Interface Hooks

@@ -4,8 +4,8 @@
  * @brief Debugging Support (C++)
  */
 
-#ifndef __LIBDRAGON_DEBUGCPP_H
-#define __LIBDRAGON_DEBUGCPP_H
+#ifndef __RDK_DEBUGCPP_H
+#define __RDK_DEBUGCPP_H
 
 #if defined(__cplusplus) && !defined(NDEBUG)
     // We need to run some initialization code only in case libdragon is compiled from

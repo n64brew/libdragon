@@ -10,8 +10,8 @@
  * an application or so on.
  */
 
-#ifndef LIBDRAGON_BB_SKC_H
-#define LIBDRAGON_BB_SKC_H
+#ifndef RDK_BB_SKC_H
+#define RDK_BB_SKC_H
 
 #include <stdint.h>
 #include "preview.h"

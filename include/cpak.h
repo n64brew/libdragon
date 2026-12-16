@@ -13,8 +13,8 @@
  * pak as files in a filesystem.
  */
 
-#ifndef LIBDRAGON_CPAK_H
-#define LIBDRAGON_CPAK_H
+#ifndef RDK_CPAK_H
+#define RDK_CPAK_H
 
 #include "preview.h"
 #include "joypad.h"

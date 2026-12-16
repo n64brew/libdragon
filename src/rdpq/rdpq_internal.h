@@ -5,8 +5,8 @@
  * @ingroup rdpq
  */
 
-#ifndef __LIBDRAGON_RDPQ_INTERNAL_H
-#define __LIBDRAGON_RDPQ_INTERNAL_H
+#ifndef __RDK_RDPQ_INTERNAL_H
+#define __RDK_RDPQ_INTERNAL_H
 
 #include "pputils.h"
 #include "rspq.h"

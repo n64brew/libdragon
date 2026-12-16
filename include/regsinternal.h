@@ -4,8 +4,8 @@
  * @brief Register definitions for various hardware in the N64
  * @ingroup lowlevel
  */
-#ifndef __LIBDRAGON_REGSINTERNAL_H
-#define __LIBDRAGON_REGSINTERNAL_H
+#ifndef __RDK_REGSINTERNAL_H
+#define __RDK_REGSINTERNAL_H
 
 #include <stdint.h>
 

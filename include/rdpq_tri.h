@@ -6,8 +6,8 @@
  * 
  */
 
-#ifndef LIBDRAGON_RDPQ_TRI_H
-#define LIBDRAGON_RDPQ_TRI_H
+#ifndef RDK_RDPQ_TRI_H
+#define RDK_RDPQ_TRI_H
 
 #include "rdpq.h"
 

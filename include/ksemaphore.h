@@ -6,8 +6,8 @@
  * 
  */
 
-#ifndef LIBDRAGON_KERNEL_KSEMAPHORE_H
-#define LIBDRAGON_KERNEL_KSEMAPHORE_H
+#ifndef RDK_KERNEL_KSEMAPHORE_H
+#define RDK_KERNEL_KSEMAPHORE_H
 
 #include <stdint.h>
 #include "preview.h"

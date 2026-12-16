@@ -18,8 +18,8 @@
  *   - only pointers from this allocator may be passed to scratch_free/realloc;
  */
 
- #ifndef LIBDRAGON_SCRATCH_H
- #define LIBDRAGON_SCRATCH_H
+ #ifndef RDK_SCRATCH_H
+ #define RDK_SCRATCH_H
  
  #include <stddef.h>
  #include <stdbool.h>
@@ -228,4 +228,4 @@ void scratch_get_stats(scratch_stats_t *stats);
  }
  #endif
  
- #endif /* LIBDRAGON_SCRATCH_H */
+ #endif /* RDK_SCRATCH_H */

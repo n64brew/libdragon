@@ -5,8 +5,8 @@
  * @brief MI register definitions
  */
 
-#ifndef __LIBDRAGON_MI_H
-#define __LIBDRAGON_MI_H
+#ifndef __RDK_MI_H
+#define __RDK_MI_H
 
 #include <stdint.h>
 

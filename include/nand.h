@@ -32,8 +32,8 @@
  * the #sys_bbplayer function, that will return true when running on iQue.
  * 
  */
-#ifndef LIBDRAGON_BB_NAND_H
-#define LIBDRAGON_BB_NAND_H
+#ifndef RDK_BB_NAND_H
+#define RDK_BB_NAND_H
 
 #include <stdint.h>
 #include <stdbool.h>

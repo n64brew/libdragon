@@ -5,8 +5,8 @@
  * @brief Timer Subsystem
  * @ingroup timer
  */
-#ifndef __LIBDRAGON_TIMER_H
-#define __LIBDRAGON_TIMER_H
+#ifndef __RDK_TIMER_H
+#define __RDK_TIMER_H
 
 #include <stdint.h>
 #include "n64sys.h"

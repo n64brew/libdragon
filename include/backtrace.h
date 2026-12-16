@@ -26,8 +26,8 @@
  * @{
  */
 
-#ifndef __LIBDRAGON_BACKTRACE_H
-#define __LIBDRAGON_BACKTRACE_H
+#ifndef __RDK_BACKTRACE_H
+#define __RDK_BACKTRACE_H
 
 #include <stdbool.h>
 #include <stdio.h>

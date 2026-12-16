@@ -3,8 +3,8 @@
  * @author Liam Coleman <gamemasterplc@gmail.com>
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef LIBDRAGON_KERNEL_TLS_H
-#define LIBDRAGON_KERNEL_TLS_H
+#ifndef RDK_KERNEL_TLS_H
+#define RDK_KERNEL_TLS_H
 
 #ifndef __ASSEMBLER__
 /** @brief Assembly macro for thread-local storage access */

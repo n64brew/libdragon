@@ -56,8 +56,8 @@
  * 
  */
 
-#ifndef __LIBDRAGON_FMATH_H
-#define __LIBDRAGON_FMATH_H
+#ifndef __RDK_FMATH_H
+#define __RDK_FMATH_H
 
 
 #include <math.h>

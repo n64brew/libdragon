@@ -4,8 +4,8 @@
  * @ingroup fastmath
  */
 
-#ifndef LIBDRAGON_FGEOM2D_H
-#define LIBDRAGON_FGEOM2D_H
+#ifndef RDK_FGEOM2D_H
+#define RDK_FGEOM2D_H
 
 #include <math.h>
 #include <stdbool.h>

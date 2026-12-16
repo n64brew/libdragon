@@ -3,8 +3,8 @@
  * @author Dennis Heinze <dennisjp.heinze@gmail.com>
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef __LIBDRAGON_RDPQ_CONSTANTS_H
-#define __LIBDRAGON_RDPQ_CONSTANTS_H
+#ifndef __RDK_RDPQ_CONSTANTS_H
+#define __RDK_RDPQ_CONSTANTS_H
 
 /** @brief RDPQ address table size */
 #define RDPQ_ADDRESS_TABLE_SIZE 16

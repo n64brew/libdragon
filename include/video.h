@@ -62,8 +62,8 @@
  *          API to play a video file with minimal code.
  */
 
-#ifndef LIBDRAGON_VIDEO_H
-#define LIBDRAGON_VIDEO_H
+#ifndef RDK_VIDEO_H
+#define RDK_VIDEO_H
 
 #include "preview.h"
 #include "yuv.h"

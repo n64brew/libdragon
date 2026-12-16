@@ -5,8 +5,8 @@
  * @ingroup flashram
  */
 
-#ifndef LIBDRAGON_FLASHRAM_H
-#define LIBDRAGON_FLASHRAM_H
+#ifndef RDK_FLASHRAM_H
+#define RDK_FLASHRAM_H
 
 #include "dma.h"
 #include <stddef.h>

@@ -8,8 +8,8 @@
  * SRAM-like byte-range interface (#flashram_read / #flashram_write).
  */
 
-#ifndef LIBDRAGON_FLASHRAM_INTERNAL_H
-#define LIBDRAGON_FLASHRAM_INTERNAL_H
+#ifndef RDK_FLASHRAM_INTERNAL_H
+#define RDK_FLASHRAM_INTERNAL_H
 
 #include "flashram.h"
 #include <stdbool.h>

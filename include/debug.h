@@ -4,8 +4,8 @@
  * @brief Debugging Support
  */
 
-#ifndef __LIBDRAGON_DEBUG_H
-#define __LIBDRAGON_DEBUG_H
+#ifndef __RDK_DEBUG_H
+#define __RDK_DEBUG_H
 
 #include <stdbool.h>
 #include <stdio.h>

@@ -3,8 +3,8 @@
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @brief RSP-accelerated H.264 video player
  */
-#ifndef LIBDRAGON_H264_H
-#define LIBDRAGON_H264_H
+#ifndef RDK_H264_H
+#define RDK_H264_H
 
 #include "video.h"
 

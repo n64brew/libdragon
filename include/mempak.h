@@ -17,8 +17,8 @@
  * first using #delete_mempak_entry.  Code should be careful to check how many blocks
  * are free before writing using #get_mempak_free_space.
  */
-#ifndef __LIBDRAGON_MEMPAK_H
-#define __LIBDRAGON_MEMPAK_H
+#ifndef __RDK_MEMPAK_H
+#define __RDK_MEMPAK_H
 
 /**
  * @defgroup controllerpak Controller Pak Filesystem Routines

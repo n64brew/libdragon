@@ -7,8 +7,8 @@
  * @ingroup eeprom
  */
 
-#ifndef __LIBDRAGON_EEPROM_H
-#define __LIBDRAGON_EEPROM_H
+#ifndef __RDK_EEPROM_H
+#define __RDK_EEPROM_H
 
 
 /**

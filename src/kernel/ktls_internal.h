@@ -2,8 +2,8 @@
  * @file ktls_internal.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef LIBDRAGON_KERNEL_TLS_INTERNAL_H
-#define LIBDRAGON_KERNEL_TLS_INTERNAL_H
+#ifndef RDK_KERNEL_TLS_INTERNAL_H
+#define RDK_KERNEL_TLS_INTERNAL_H
 
 /* TLS Linker symbols */
 /** @brief TLS Base Linker Symbol */

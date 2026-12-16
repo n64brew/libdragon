@@ -66,8 +66,8 @@
  * carry application-specific data or parameters for custom shaders and
  * rendering techniques.
  */
-#ifndef LIBDRAGON_RDPQ_MAT_H
-#define LIBDRAGON_RDPQ_MAT_H
+#ifndef RDK_RDPQ_MAT_H
+#define RDK_RDPQ_MAT_H
 
 #include <stdint.h>
 #include <stdbool.h>

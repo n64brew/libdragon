@@ -43,8 +43,8 @@
  * @see EIA-608 specs: https://www.govinfo.gov/content/pkg/CFR-2007-title47-vol1/pdf/CFR-2007-title47-vol1-sec15-119.pdf
  */
 
-#ifndef LIBDRAGON_EIA608_H
-#define LIBDRAGON_EIA608_H
+#ifndef RDK_EIA608_H
+#define RDK_EIA608_H
 
 #include <stdint.h>
 #include <stdbool.h>

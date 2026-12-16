@@ -4,8 +4,8 @@
  * @brief Real-Time Clock Subsystem
  * @ingroup rtc
  */
-#ifndef __LIBDRAGON_RTC_H
-#define __LIBDRAGON_RTC_H
+#ifndef __RDK_RTC_H
+#define __RDK_RTC_H
 
 
 #include <stdbool.h>

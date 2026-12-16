@@ -155,8 +155,8 @@
  * 
  */
 
-#ifndef __LIBDRAGON_RSP_H
-#define __LIBDRAGON_RSP_H
+#ifndef __RDK_RSP_H
+#define __RDK_RSP_H
 
 #include <stdbool.h>
 #include <stdint.h>

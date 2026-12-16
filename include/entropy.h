@@ -29,8 +29,8 @@
  *      int random_stage = rand() % NUM_STAGES;
  * \endcode
  */
-#ifndef LIBDRAGON_ENTROPY_H
-#define LIBDRAGON_ENTROPY_H
+#ifndef RDK_ENTROPY_H
+#define RDK_ENTROPY_H
 
 #include <stdint.h>
 #include <stddef.h>

@@ -5,8 +5,8 @@
  * @ingroup libdragon
  */
 
-#ifndef __LIBDRAGON_N64TYPES_H
-#define __LIBDRAGON_N64TYPES_H
+#ifndef __RDK_N64TYPES_H
+#define __RDK_N64TYPES_H
 
 #include <stdint.h>
 #include <stdalign.h>

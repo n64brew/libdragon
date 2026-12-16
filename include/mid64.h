@@ -11,8 +11,8 @@
  * Use #mid64player_play / #mid64player_stop for mixer-driven playback, or
  * #mid64player_decode_next to walk the stream offline (tests and tooling).
  */
-#ifndef LIBDRAGON_MID64_H
-#define LIBDRAGON_MID64_H
+#ifndef RDK_MID64_H
+#define RDK_MID64_H
 
 #include <stdbool.h>
 #include <stdint.h>

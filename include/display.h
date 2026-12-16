@@ -47,8 +47,8 @@
  * the TV refresh rate. For instance, you can call "display_set_fps_limit(45)"
  * and it will work as expected, as smooth as possible.
  */
-#ifndef __LIBDRAGON_DISPLAY_H
-#define __LIBDRAGON_DISPLAY_H
+#ifndef __RDK_DISPLAY_H
+#define __RDK_DISPLAY_H
 
 
 #include <stdbool.h>

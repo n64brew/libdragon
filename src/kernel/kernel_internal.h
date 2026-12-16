@@ -4,8 +4,8 @@
  * @brief Internal Kernel Definitions
  * @ingroup kernel
  */
-#ifndef __LIBDRAGON_KERNEL_INTERNAL_H
-#define __LIBDRAGON_KERNEL_INTERNAL_H
+#ifndef __RDK_KERNEL_INTERNAL_H
+#define __RDK_KERNEL_INTERNAL_H
 
 #include "kernel.h"
 #ifdef __NEWLIB__

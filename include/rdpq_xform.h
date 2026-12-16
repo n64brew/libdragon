@@ -6,8 +6,8 @@
  * This file contains functions for 2D transformations and transformed primitives.
  */
 
-#ifndef LIBDRAGON_RDPQ_XFORM_H
-#define LIBDRAGON_RDPQ_XFORM_H
+#ifndef RDK_RDPQ_XFORM_H
+#define RDK_RDPQ_XFORM_H
 
 #include <stdint.h>
 #include "preview.h"

@@ -5,8 +5,8 @@
  * @ingroup mixer
  */
 
-#ifndef __LIBDRAGON_SAMPLEBUFFER_H
-#define __LIBDRAGON_SAMPLEBUFFER_H
+#ifndef __RDK_SAMPLEBUFFER_H
+#define __RDK_SAMPLEBUFFER_H
 
 
 #include <stdint.h>
@@ -335,4 +335,4 @@ void samplebuffer_close(samplebuffer_t *buf);
 }
 #endif
 
-#endif /* __LIBDRAGON_SAMPLEBUFFER_H */
+#endif /* __RDK_SAMPLEBUFFER_H */

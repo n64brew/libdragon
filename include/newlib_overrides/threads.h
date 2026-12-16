@@ -3,8 +3,8 @@
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @brief Newlib override for threads.h, for C11 thread implementation.
  */
-#ifndef LIBDRAGON_KERNEL_CTHREADS_H
-#define LIBDRAGON_KERNEL_CTHREADS_H
+#ifndef RDK_KERNEL_CTHREADS_H
+#define RDK_KERNEL_CTHREADS_H
 
 #include <time.h>
 #include "n64sys.h"

@@ -2,8 +2,8 @@
  * @file bb_rtc.h
  * @author Christopher Bonhage <me@christopherbonhage.com>
  */
-#ifndef LIBDRAGON_BB_RTC_H
-#define LIBDRAGON_BB_RTC_H
+#ifndef RDK_BB_RTC_H
+#define RDK_BB_RTC_H
 
 #include <stdbool.h>
 #include <sys/types.h>
@@ -61,4 +61,4 @@ int bb_rtc_set_time( time_t new_time );
 }
 #endif
 
-#endif // LIBDRAGON_BB_RTC_H
+#endif // RDK_BB_RTC_H

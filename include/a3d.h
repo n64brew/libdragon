@@ -4,8 +4,8 @@
  * @brief Analogue3D support
  */
 
- #ifndef LIBDRAGON_A3D_H
- #define LIBDRAGON_A3D_H
+ #ifndef RDK_A3D_H
+ #define RDK_A3D_H
 
  #include <stdbool.h>
  #include "preview.h"

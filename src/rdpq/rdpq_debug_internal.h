@@ -2,8 +2,8 @@
  * @file rdpq_debug_internal.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef LIBDRAGON_RDPQ_DEBUG_INTERNAL_H
-#define LIBDRAGON_RDPQ_DEBUG_INTERNAL_H
+#ifndef RDK_RDPQ_DEBUG_INTERNAL_H
+#define RDK_RDPQ_DEBUG_INTERNAL_H
 
 #include <stdio.h>
 #include <stdint.h>
@@ -72,4 +72,4 @@ extern int __rdpq_debug_log_flags;
  */
 #define RDPQ_VALIDATE_DETACH_ADDR    0x00800000
 
-#endif /* LIBDRAGON_RDPQ_DEBUG_INTERNAL_H */
+#endif /* RDK_RDPQ_DEBUG_INTERNAL_H */

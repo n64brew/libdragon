@@ -3,8 +3,8 @@
  * @author Dennis Heinze <dennisjp.heinze@gmail.com>
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef LIBDRAGON_RDPQ_SPRITE_INTERNAL_H
-#define LIBDRAGON_RDPQ_SPRITE_INTERNAL_H
+#ifndef RDK_RDPQ_SPRITE_INTERNAL_H
+#define RDK_RDPQ_SPRITE_INTERNAL_H
 
 #include "rdpq.h"
 

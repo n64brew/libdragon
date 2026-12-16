@@ -8,8 +8,8 @@
 
     For more information, please refer to <http://unlicense.org/>
 */
-#ifndef LIBDRAGON_TOOLS_ROMPAK_H
-#define LIBDRAGON_TOOLS_ROMPAK_H
+#ifndef RDK_TOOLS_ROMPAK_H
+#define RDK_TOOLS_ROMPAK_H
 
 #include "polyfill.h"
 #include <stdint.h>

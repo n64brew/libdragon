@@ -3,8 +3,8 @@
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @brief RSP-accelerated MPEG video player
  */
-#ifndef LIBDRAGON_MPEG2_H
-#define LIBDRAGON_MPEG2_H
+#ifndef RDK_MPEG2_H
+#define RDK_MPEG2_H
 
 #include "video.h"
 

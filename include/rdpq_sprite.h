@@ -10,8 +10,8 @@
  * functionality such as optimized sprites, mipmapping, palette configuration, etc.
  */
 
-#ifndef LIBDRAGON_RDPQ_SPRITE_H
-#define LIBDRAGON_RDPQ_SPRITE_H
+#ifndef RDK_RDPQ_SPRITE_H
+#define RDK_RDPQ_SPRITE_H
 
 #include <stdint.h>
 

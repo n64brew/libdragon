@@ -45,8 +45,8 @@
  *       stable project.
  */
 
-#ifndef __LIBDRAGON_PREVIEW_H
-#define __LIBDRAGON_PREVIEW_H
+#ifndef __RDK_PREVIEW_H
+#define __RDK_PREVIEW_H
 
 /**
  * @def LIBDRAGON_HAVE_PREVIEW
@@ -106,19 +106,19 @@
  */
 
 /// @cond
-#define __LIBDRAGON_PREVIEW_PRAGMA_RAW(x) _Pragma(#x)
+#define __RDK_PREVIEW_PRAGMA_RAW(x) _Pragma(#x)
 // Extra indirection level, so that macros in the argument are expanded before
 // being stringified into the pragma.
-#define __LIBDRAGON_PREVIEW_PRAGMA(x) __LIBDRAGON_PREVIEW_PRAGMA_RAW(x)
+#define __RDK_PREVIEW_PRAGMA(x) __RDK_PREVIEW_PRAGMA_RAW(x)
 
 // Diagnostic message shown when a preview API is used by mistake
-#define __LIBDRAGON_PREVIEW_MSG "libdragon preview API: set LIBDRAGON_PREVIEW=1 (or 2) in your Makefile (before including n64.mk) to use it"
-#define __LIBDRAGON_PREVIEW_MSG_WARN "libdragon preview API: set LIBDRAGON_PREVIEW=2 in your Makefile (before including n64.mk) to silence this"
+#define __RDK_PREVIEW_MSG "libdragon preview API: set LIBDRAGON_PREVIEW=1 (or 2) in your Makefile (before including n64.mk) to use it"
+#define __RDK_PREVIEW_MSG_WARN "libdragon preview API: set LIBDRAGON_PREVIEW=2 in your Makefile (before including n64.mk) to silence this"
 /// @endcond
 
-// __LIBDRAGON_INTERNAL_BUILD is only defined while building libdragon itself,
+// __RDK_INTERNAL_BUILD is only defined while building libdragon itself,
 // it allows use of preview APIs so that libdragon can be built at all.
-#if defined(__LIBDRAGON_INTERNAL_BUILD)
+#if defined(__RDK_INTERNAL_BUILD)
 #define LIBDRAGON_HAVE_PREVIEW 1
 #define LIBDRAGON_PREVIEW_HEADER
 #define LIBDRAGON_PREVIEW_API
@@ -130,19 +130,19 @@
 // Installed headers live on the compiler's system include path, where GCC
 // normally suppresses diagnostics — temporarily enable -Wsystem-headers so the
 // warning still fires. __LINE__ keeps the names unique across gated headers.
-#define __LIBDRAGON_PREVIEW_HEADER_PASTE2(a, b) a##b
-#define __LIBDRAGON_PREVIEW_HEADER_PASTE(a, b) __LIBDRAGON_PREVIEW_HEADER_PASTE2(a, b)
-#define __LIBDRAGON_PREVIEW_HEADER_IMPL(uniq) \
+#define __RDK_PREVIEW_HEADER_PASTE2(a, b) a##b
+#define __RDK_PREVIEW_HEADER_PASTE(a, b) __RDK_PREVIEW_HEADER_PASTE2(a, b)
+#define __RDK_PREVIEW_HEADER_IMPL(uniq) \
     _Pragma("GCC diagnostic push") \
     _Pragma("GCC diagnostic warning \"-Wsystem-headers\"") \
-    typedef int __attribute__((deprecated(__LIBDRAGON_PREVIEW_MSG_WARN))) \
-        __LIBDRAGON_PREVIEW_HEADER_PASTE(__libdragon_ph_t, uniq); \
-    static __LIBDRAGON_PREVIEW_HEADER_PASTE(__libdragon_ph_t, uniq) \
-        __LIBDRAGON_PREVIEW_HEADER_PASTE(__libdragon_ph_v, uniq) __attribute__((unused)); \
+    typedef int __attribute__((deprecated(__RDK_PREVIEW_MSG_WARN))) \
+        __RDK_PREVIEW_HEADER_PASTE(__libdragon_ph_t, uniq); \
+    static __RDK_PREVIEW_HEADER_PASTE(__libdragon_ph_t, uniq) \
+        __RDK_PREVIEW_HEADER_PASTE(__libdragon_ph_v, uniq) __attribute__((unused)); \
     _Pragma("GCC diagnostic pop")
-#define LIBDRAGON_PREVIEW_HEADER __LIBDRAGON_PREVIEW_HEADER_IMPL(__LINE__)
-#define LIBDRAGON_PREVIEW_API __attribute__((deprecated(__LIBDRAGON_PREVIEW_MSG_WARN)))
-#define LIBDRAGON_PREVIEW_SYM __attribute__((deprecated(__LIBDRAGON_PREVIEW_MSG_WARN)))
+#define LIBDRAGON_PREVIEW_HEADER __RDK_PREVIEW_HEADER_IMPL(__LINE__)
+#define LIBDRAGON_PREVIEW_API __attribute__((deprecated(__RDK_PREVIEW_MSG_WARN)))
+#define LIBDRAGON_PREVIEW_SYM __attribute__((deprecated(__RDK_PREVIEW_MSG_WARN)))
 #elif defined(LIBDRAGON_PREVIEW) && (LIBDRAGON_PREVIEW) != 0
 #define LIBDRAGON_HAVE_PREVIEW 1
 #define LIBDRAGON_PREVIEW_HEADER
@@ -150,9 +150,9 @@
 #define LIBDRAGON_PREVIEW_SYM
 #else
 #define LIBDRAGON_HAVE_PREVIEW 0
-#define LIBDRAGON_PREVIEW_HEADER __LIBDRAGON_PREVIEW_PRAGMA(GCC error __LIBDRAGON_PREVIEW_MSG)
-#define LIBDRAGON_PREVIEW_API __attribute__((error(__LIBDRAGON_PREVIEW_MSG), deprecated(__LIBDRAGON_PREVIEW_MSG)))
-#define LIBDRAGON_PREVIEW_SYM __attribute__((unavailable(__LIBDRAGON_PREVIEW_MSG)))
+#define LIBDRAGON_PREVIEW_HEADER __RDK_PREVIEW_PRAGMA(GCC error __RDK_PREVIEW_MSG)
+#define LIBDRAGON_PREVIEW_API __attribute__((error(__RDK_PREVIEW_MSG), deprecated(__RDK_PREVIEW_MSG)))
+#define LIBDRAGON_PREVIEW_SYM __attribute__((unavailable(__RDK_PREVIEW_MSG)))
 #endif
 
 #endif

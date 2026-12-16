@@ -5,8 +5,8 @@
  * @ingroup rdpq
  */
 
-#ifndef LIBDRAGON_RDPQ_FONT_H
-#define LIBDRAGON_RDPQ_FONT_H
+#ifndef RDK_RDPQ_FONT_H
+#define RDK_RDPQ_FONT_H
 
 #include "graphics.h"
 #include "debug.h"

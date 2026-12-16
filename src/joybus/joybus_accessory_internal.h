@@ -5,8 +5,8 @@
  * @ingroup joybus
  */
 
-#ifndef __LIBDRAGON_JOYBUS_ACCESSORY_INTERNAL_H
-#define __LIBDRAGON_JOYBUS_ACCESSORY_INTERNAL_H
+#ifndef __RDK_JOYBUS_ACCESSORY_INTERNAL_H
+#define __RDK_JOYBUS_ACCESSORY_INTERNAL_H
 
 #include <stdint.h>
 

@@ -30,8 +30,8 @@
  *
  */
 
-#ifndef LIBDRAGON_PIFILE_H
-#define LIBDRAGON_PIFILE_H
+#ifndef RDK_PIFILE_H
+#define RDK_PIFILE_H
 
 #include "preview.h"
 #include "n64types.h"

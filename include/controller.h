@@ -5,8 +5,8 @@
  * @brief Controller Subsystem
  * @ingroup controller
  */
-#ifndef __LIBDRAGON_CONTROLLER_H
-#define __LIBDRAGON_CONTROLLER_H
+#ifndef __RDK_CONTROLLER_H
+#define __RDK_CONTROLLER_H
 
 #include <stdint.h>
 

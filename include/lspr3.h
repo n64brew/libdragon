@@ -24,8 +24,8 @@
  * 1-bit alpha channel. The alpha channel is stored lossless alongside the
  * H.264 bitstream, and reconstructed at load-time.
  */
-#ifndef __LIBDRAGON_LSPR3_H
-#define __LIBDRAGON_LSPR3_H
+#ifndef __RDK_LSPR3_H
+#define __RDK_LSPR3_H
 
 #include "preview.h"
 

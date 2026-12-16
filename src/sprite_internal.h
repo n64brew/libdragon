@@ -3,8 +3,8 @@
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @author Christopher Bonhage <christopher.bonhage@meeq.tech>
  */
-#ifndef __LIBDRAGON_SPRITE_INTERNAL_H
-#define __LIBDRAGON_SPRITE_INTERNAL_H
+#ifndef __RDK_SPRITE_INTERNAL_H
+#define __RDK_SPRITE_INTERNAL_H
 
 #include <stdbool.h>
 #include <surface.h>

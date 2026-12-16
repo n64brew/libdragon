@@ -5,8 +5,8 @@
  * @brief EEPROM Filesystem
  * @ingroup eeprom
  */
-#ifndef __LIBDRAGON_EEPROMFS_H
-#define __LIBDRAGON_EEPROMFS_H
+#ifndef __RDK_EEPROMFS_H
+#define __RDK_EEPROMFS_H
 
 
 #include <stddef.h>

@@ -3,8 +3,8 @@
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @author Liam Coleman <gamemasterplc@gmail.com>
  */
-#ifndef __LIBDRAGON_ASSET_INTERNAL_H
-#define __LIBDRAGON_ASSET_INTERNAL_H
+#ifndef __RDK_ASSET_INTERNAL_H
+#define __RDK_ASSET_INTERNAL_H
 
 #include <stdint.h>
 #include <stdbool.h>

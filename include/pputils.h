@@ -13,8 +13,8 @@
  * They are not documented via doxygen because they are not part of the
  * libdragon public API, though they might be used in header files.
  */
-#ifndef __LIBDRAGON_PPUTILS_H
-#define __LIBDRAGON_PPUTILS_H
+#ifndef __RDK_PPUTILS_H
+#define __RDK_PPUTILS_H
 
 /// @cond
 

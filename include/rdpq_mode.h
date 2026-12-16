@@ -90,8 +90,8 @@
  * the mode API.
  * 
  */
-#ifndef LIBDRAGON_RDPQ_MODE_H
-#define LIBDRAGON_RDPQ_MODE_H
+#ifndef RDK_RDPQ_MODE_H
+#define RDK_RDPQ_MODE_H
 
 #include "preview.h"
 #include "rdpq.h"

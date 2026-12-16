@@ -4,8 +4,8 @@
  * @brief ioctl Implementation
  * @ingroup system
  */
-#ifndef __LIBDRAGON_IOCTL_H
-#define __LIBDRAGON_IOCTL_H
+#ifndef __RDK_IOCTL_H
+#define __RDK_IOCTL_H
 
 /** 
  * @brief Generate an ioctl Command Code

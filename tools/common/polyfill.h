@@ -8,8 +8,8 @@
 
     For more information, please refer to <http://unlicense.org/>
 */
-#ifndef LIBDRAGON_TOOLS_POLYFILL_H
-#define LIBDRAGON_TOOLS_POLYFILL_H
+#ifndef RDK_TOOLS_POLYFILL_H
+#define RDK_TOOLS_POLYFILL_H
 
 #ifdef __MINGW32__
 

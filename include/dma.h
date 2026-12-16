@@ -5,8 +5,8 @@
  * @brief DMA Controller
  * @ingroup dma
  */
-#ifndef __LIBDRAGON_DMA_H
-#define __LIBDRAGON_DMA_H
+#ifndef __RDK_DMA_H
+#define __RDK_DMA_H
 
 
 #include <stdbool.h>

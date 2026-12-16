@@ -6,8 +6,8 @@
  * @brief RDP: Hardware Display Interface
  * @ingroup rdp
  */
-#ifndef __LIBDRAGON_RDP_H
-#define __LIBDRAGON_RDP_H
+#ifndef __RDK_RDP_H
+#define __RDK_RDP_H
 
 #include "display.h"
 #include "rdpq.h"

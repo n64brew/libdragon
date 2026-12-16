@@ -153,8 +153,8 @@
  * vblank. But missing that possibility, the synchronization must be performed
  * explicitly via #vi_wait_vblank.
  */
-#ifndef __LIBDRAGON_VI_H
-#define __LIBDRAGON_VI_H
+#ifndef __RDK_VI_H
+#define __RDK_VI_H
 
 
 #include <stdint.h>

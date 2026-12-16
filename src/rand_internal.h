@@ -11,8 +11,8 @@
  * rand() to happen under their control. If libdragon itself started calling
  * rand() without the user knowing, it would break determinism.
  */
-#ifndef LIBDRAGON_RAND_INTERNAL_H
-#define LIBDRAGON_RAND_INTERNAL_H
+#ifndef RDK_RAND_INTERNAL_H
+#define RDK_RAND_INTERNAL_H
 
 #include <stddef.h>
 #include <stdint.h>
@@ -52,4 +52,4 @@ inline float    __randf32(void) { return (float)__rand32() * (1.0f / 4294967296.
         __rand32() % (n) : \
         ((uint64_t)__rand32() * (n)) >> 32)
 
-#endif // LIBDRAGON_RAND_INTERNAL_H
+#endif // RDK_RAND_INTERNAL_H

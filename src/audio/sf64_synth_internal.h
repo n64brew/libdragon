@@ -7,8 +7,8 @@
  * Shared by the MIDI control plane (sf64_midi.c) and the voice engine
  * (sf64_synth.c). Not part of the public API.
  */
-#ifndef LIBDRAGON_SF64_SYNTH_INTERNAL_H
-#define LIBDRAGON_SF64_SYNTH_INTERNAL_H
+#ifndef RDK_SF64_SYNTH_INTERNAL_H
+#define RDK_SF64_SYNTH_INTERNAL_H
 
 #include "sf64_synth.h"
 #include "sf64_internal.h"

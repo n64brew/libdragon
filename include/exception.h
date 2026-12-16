@@ -6,8 +6,8 @@
  * @brief Exception Handler
  * @ingroup exceptions
  */
-#ifndef __LIBDRAGON_EXCEPTION_H
-#define __LIBDRAGON_EXCEPTION_H
+#ifndef __RDK_EXCEPTION_H
+#define __RDK_EXCEPTION_H
 
 #include <stdint.h>
 #include <stdbool.h>

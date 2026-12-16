@@ -5,8 +5,8 @@
  * @author gamemasterplc <gamemasterplc@gmail.com>
  * @preview
  */
-#ifndef __LIBDRAGON_MODEL64_H
-#define __LIBDRAGON_MODEL64_H
+#ifndef __RDK_MODEL64_H
+#define __RDK_MODEL64_H
 
 
 #include <stdint.h>

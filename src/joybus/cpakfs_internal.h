@@ -3,8 +3,8 @@
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @brief Internal Controller Pak Filesystem Routines
  */
-#ifndef LIBDRAGON_CPAKFS_INTERNAL_H
-#define LIBDRAGON_CPAKFS_INTERNAL_H
+#ifndef RDK_CPAKFS_INTERNAL_H
+#define RDK_CPAKFS_INTERNAL_H
 
 #include "joypad.h"
 #include "joypad_accessory_internal.h"

@@ -1,8 +1,8 @@
 /**
  * @file rdpq_xform_internal.h
  */
-#ifndef LIBDRAGON_RDPQ_XFORM_INTERNAL_H
-#define LIBDRAGON_RDPQ_XFORM_INTERNAL_H
+#ifndef RDK_RDPQ_XFORM_INTERNAL_H
+#define RDK_RDPQ_XFORM_INTERNAL_H
 
 #include "rdpq.h"
 

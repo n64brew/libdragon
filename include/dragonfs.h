@@ -5,8 +5,8 @@
  * @brief DragonFS
  * @ingroup dfs
  */
-#ifndef __LIBDRAGON_DRAGONFS_H
-#define __LIBDRAGON_DRAGONFS_H
+#ifndef __RDK_DRAGONFS_H
+#define __RDK_DRAGONFS_H
 
 /**
  * @defgroup dfs DragonFS

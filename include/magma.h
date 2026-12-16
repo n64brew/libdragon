@@ -116,8 +116,8 @@
  * The "mghello" example demonstrates the above steps in a minimal fashion. A more complicated example can be found in "mgdemo".
  */
 
-#ifndef __LIBDRAGON_MAGMA_H
-#define __LIBDRAGON_MAGMA_H
+#ifndef __RDK_MAGMA_H
+#define __RDK_MAGMA_H
 
 
 #include <stdbool.h>

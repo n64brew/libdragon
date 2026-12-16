@@ -11,8 +11,8 @@
  * restores it on exit, preventing double accounting (eg: IRQ time inside a
  * busy-wait loop is not counted twice).
  */
-#ifndef LIBDRAGON_ACCOUNTING_INTERNAL_H
-#define LIBDRAGON_ACCOUNTING_INTERNAL_H
+#ifndef RDK_ACCOUNTING_INTERNAL_H
+#define RDK_ACCOUNTING_INTERNAL_H
 
 #include <stdint.h>
 

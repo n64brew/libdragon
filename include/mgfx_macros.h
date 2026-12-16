@@ -5,8 +5,8 @@
  * @ingroup magma
  */
 
-#ifndef __LIBDRAGON_MGFX_MACROS_H
-#define __LIBDRAGON_MGFX_MACROS_H
+#ifndef __RDK_MGFX_MACROS_H
+#define __RDK_MGFX_MACROS_H
 
 #include "mgfx_constants.h"
 

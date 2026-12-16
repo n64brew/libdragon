@@ -111,8 +111,8 @@
  *    on filesystems that don't implement certain features (e.g., some file
  *    operations if the filesystem doesn't support them).
  */
-#ifndef LIBDRAGON_CPAKFS_H
-#define LIBDRAGON_CPAKFS_H
+#ifndef RDK_CPAKFS_H
+#define RDK_CPAKFS_H
 
 #include <stdint.h>
 #include <stdbool.h>

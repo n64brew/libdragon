@@ -12,8 +12,8 @@
  * #mid64player_decode_next, @p now is the absolute MIDI tick instead.
  * Optional callbacks may be NULL.
  */
-#ifndef LIBDRAGON_MIDI_TARGET_H
-#define LIBDRAGON_MIDI_TARGET_H
+#ifndef RDK_MIDI_TARGET_H
+#define RDK_MIDI_TARGET_H
 
 #include <stdint.h>
 

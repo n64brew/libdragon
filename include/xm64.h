@@ -34,8 +34,8 @@
  *     memory allocations even within the mixer.
  */
 
-#ifndef __LIBDRAGON_AUDIO_XM64_H
-#define __LIBDRAGON_AUDIO_XM64_H
+#ifndef __RDK_AUDIO_XM64_H
+#define __RDK_AUDIO_XM64_H
 
 
 #include <stdio.h>

@@ -2,8 +2,8 @@
  * @file yuv_internal.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef __LIBDRAGON_YUV_INTERNAL_H
-#define __LIBDRAGON_YUV_INTERNAL_H
+#ifndef __RDK_YUV_INTERNAL_H
+#define __RDK_YUV_INTERNAL_H
 
 #define ASSERT_INVALID_INPUT_Y   0x0001
 #define ASSERT_INVALID_INPUT_CB  0x0002

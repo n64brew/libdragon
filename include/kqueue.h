@@ -2,8 +2,8 @@
  * @file kqueue.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef LIBDRAGON_KERNEL_KQUEUE_H
-#define LIBDRAGON_KERNEL_KQUEUE_H
+#ifndef RDK_KERNEL_KQUEUE_H
+#define RDK_KERNEL_KQUEUE_H
 
 #include <stdbool.h>
 #include <stdint.h>

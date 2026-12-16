@@ -2,8 +2,8 @@
  * @file rdpq_tex_internal.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef LIBDRAGON_RDPQ_TEX_INTERNAL_H
-#define LIBDRAGON_RDPQ_TEX_INTERNAL_H
+#ifndef RDK_RDPQ_TEX_INTERNAL_H
+#define RDK_RDPQ_TEX_INTERNAL_H
 
 /**
  * @brief Helper function to draw a large surface that doesn't fit in TMEM.

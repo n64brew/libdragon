@@ -4,8 +4,8 @@
  * @brief Support for opus-compressed WAV64 files
  */
 
-#ifndef LIBDRAGON_AUDIO_WAV64_OPUS_INTERNAL_H
-#define LIBDRAGON_AUDIO_WAV64_OPUS_INTERNAL_H
+#ifndef RDK_AUDIO_WAV64_OPUS_INTERNAL_H
+#define RDK_AUDIO_WAV64_OPUS_INTERNAL_H
 
 #include <stdint.h>
 #include <stdio.h>

@@ -5,8 +5,8 @@
  * @ingroup bio_sensor
  */
 
-#ifndef LIBDRAGON_BIO_SENSOR_H
-#define LIBDRAGON_BIO_SENSOR_H
+#ifndef RDK_BIO_SENSOR_H
+#define RDK_BIO_SENSOR_H
 
 #include <stdbool.h>
 
@@ -132,4 +132,4 @@ int bio_sensor_get_bpm(joypad_port_t port);
 
 /** @} */ /* bio_sensor */
 
-#endif /* LIBDRAGON_BIO_SENSOR_H */
+#endif /* RDK_BIO_SENSOR_H */

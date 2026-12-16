@@ -5,8 +5,8 @@
  * @ingroup joybus_commands
  */
 
-#ifndef __LIBDRAGON_JOYBUS_COMMANDS_H
-#define __LIBDRAGON_JOYBUS_COMMANDS_H
+#ifndef __RDK_JOYBUS_COMMANDS_H
+#define __RDK_JOYBUS_COMMANDS_H
 
 #include <assert.h>
 #include <stdbool.h>

@@ -21,8 +21,8 @@
  * will then be able to access via standard C file operations.
  */
 
-#ifndef LIBDRAGON_FAT_H
-#define LIBDRAGON_FAT_H
+#ifndef RDK_FAT_H
+#define RDK_FAT_H
 
 #include <stdint.h>
 #include "preview.h"

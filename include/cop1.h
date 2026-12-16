@@ -13,8 +13,8 @@
  * @{
  */
 
-#ifndef __LIBDRAGON_COP1_H
-#define __LIBDRAGON_COP1_H
+#ifndef __RDK_COP1_H
+#define __RDK_COP1_H
 
 /* COP1 Control/Status bits definition. Please refer to MIPS R4300 manual. */
 #define C1_FLAG_INEXACT_OP          0x00000004         ///< Flag recording inexact operation

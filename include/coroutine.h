@@ -5,8 +5,8 @@
  * @ingroup lowlevel
  */
 
-#ifndef LIBDRAGON_COROUTINE_H
-#define LIBDRAGON_COROUTINE_H
+#ifndef RDK_COROUTINE_H
+#define RDK_COROUTINE_H
 
 #include "preview.h"
 #include "ucontext.h"

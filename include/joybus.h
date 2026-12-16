@@ -4,8 +4,8 @@
  * @brief Joybus Subsystem
  * @ingroup joybus
  */
-#ifndef __LIBDRAGON_JOYBUS_H
-#define __LIBDRAGON_JOYBUS_H
+#ifndef __RDK_JOYBUS_H
+#define __RDK_JOYBUS_H
 
 
 #include <assert.h>

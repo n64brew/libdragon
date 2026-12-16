@@ -6,8 +6,8 @@
  * @ingroup lowlevel
  */
 
-#ifndef LIBDRAGON_UCONTEXT_H
-#define LIBDRAGON_UCONTEXT_H
+#ifndef RDK_UCONTEXT_H
+#define RDK_UCONTEXT_H
 
 #include <stddef.h>
 #include <stdint.h>

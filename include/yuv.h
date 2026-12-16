@@ -5,8 +5,8 @@
  * @ingroup video
  */
 
-#ifndef __LIBDRAGON_YUV_H
-#define __LIBDRAGON_YUV_H
+#ifndef __RDK_YUV_H
+#define __RDK_YUV_H
 
 
 /**

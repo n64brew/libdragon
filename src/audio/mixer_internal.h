@@ -2,8 +2,8 @@
  * @file mixer_internal.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef LIBDRAGON_MIXER_INTERNAL_H
-#define LIBDRAGON_MIXER_INTERNAL_H
+#ifndef RDK_MIXER_INTERNAL_H
+#define RDK_MIXER_INTERNAL_H
 
 #include <stdint.h>
 #include <stdbool.h>

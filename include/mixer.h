@@ -5,8 +5,8 @@
  * @ingroup mixer
  */
 
-#ifndef __LIBDRAGON_MIXER_H
-#define __LIBDRAGON_MIXER_H
+#ifndef __RDK_MIXER_H
+#define __RDK_MIXER_H
 
 
 #include <stdint.h>
@@ -1041,4 +1041,4 @@ typedef enum {
 }
 #endif
 
-#endif /* __LIBDRAGON_MIXER_H */
+#endif /* __RDK_MIXER_H */

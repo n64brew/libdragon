@@ -5,8 +5,8 @@
  * @ingroup rtc
  */
 
-#ifndef __LIBDRAGON_JOYBUS_RTC_H
-#define __LIBDRAGON_JOYBUS_RTC_H
+#ifndef __RDK_JOYBUS_RTC_H
+#define __RDK_JOYBUS_RTC_H
 
 #include <stdbool.h>
 #include <stdint.h>

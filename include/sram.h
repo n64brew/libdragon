@@ -9,8 +9,8 @@
  *
  */
 
-#ifndef LIBDRAGON_SRAM_H
-#define LIBDRAGON_SRAM_H
+#ifndef RDK_SRAM_H
+#define RDK_SRAM_H
 
 #include <stddef.h>
 #include <stdbool.h>

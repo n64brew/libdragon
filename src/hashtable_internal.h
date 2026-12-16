@@ -10,8 +10,8 @@
  * When inserting an existing key, the reference count is incremented.
  * Removing decrements the reference count, and the key is deleted when it reaches zero.
  */
-#ifndef LIBDRAGON_HASHTABLE_INTERNAL_H
-#define LIBDRAGON_HASHTABLE_INTERNAL_H
+#ifndef RDK_HASHTABLE_INTERNAL_H
+#define RDK_HASHTABLE_INTERNAL_H
 
 #include <stddef.h>
 #include <stdint.h>
@@ -124,4 +124,4 @@ void hashtable_clear(hashtable_t *h);
 }
 #endif
 
-#endif /* LIBDRAGON_HASHTABLE_INTERNAL_H */
+#endif /* RDK_HASHTABLE_INTERNAL_H */

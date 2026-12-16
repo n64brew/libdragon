@@ -4,8 +4,8 @@
  * @brief PixelFX integration routines
  * @ingroup pixelfx
  */
-#ifndef __LIBDRAGON_PIXELFX_H
-#define __LIBDRAGON_PIXELFX_H
+#ifndef __RDK_PIXELFX_H
+#define __RDK_PIXELFX_H
 
 #include <stdint.h>
 

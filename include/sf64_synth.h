@@ -13,8 +13,8 @@
  * The bank is borrowed and must outlive the synthesizer. For MID64 playback,
  * use #sf64_synth_midi_target.
  */
-#ifndef LIBDRAGON_SF64_SYNTH_H
-#define LIBDRAGON_SF64_SYNTH_H
+#ifndef RDK_SF64_SYNTH_H
+#define RDK_SF64_SYNTH_H
 
 #include <stdbool.h>
 #include <stdint.h>

@@ -11,8 +11,8 @@
  * this is the easiest way to do it.
  */
 
-#ifndef LIBDRAGON_VIDEO_FMV_H
-#define LIBDRAGON_VIDEO_FMV_H
+#ifndef RDK_VIDEO_FMV_H
+#define RDK_VIDEO_FMV_H
 
 #include <stdbool.h>
 #include "preview.h"

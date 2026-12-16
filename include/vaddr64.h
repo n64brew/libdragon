@@ -19,8 +19,8 @@
  * defined in n64types.h.
  */
 
-#ifndef LIBDRAGON_VADDR64_H
-#define LIBDRAGON_VADDR64_H
+#ifndef RDK_VADDR64_H
+#define RDK_VADDR64_H
 
 #include <stdint.h>
 #include "preview.h"
@@ -174,4 +174,4 @@ inline void sys_vaddr_write64(vaddr64_t vaddr, uint64_t value) {
 }
 #endif
 
-#endif // LIBDRAGON_VADDR64_H
+#endif // RDK_VADDR64_H

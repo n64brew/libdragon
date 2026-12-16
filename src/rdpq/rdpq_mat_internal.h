@@ -4,8 +4,8 @@
  * @brief RDP Command queue: material system
  * @ingroup rdpq
  */
-#ifndef LIBDRAGON_RDPQ_MAT_INTERNAL_H
-#define LIBDRAGON_RDPQ_MAT_INTERNAL_H
+#ifndef RDK_RDPQ_MAT_INTERNAL_H
+#define RDK_RDPQ_MAT_INTERNAL_H
 
 #include <stdint.h>
 

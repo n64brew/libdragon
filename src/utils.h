@@ -3,8 +3,8 @@
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @brief Misc utilities functions and macros
  */
-#ifndef __LIBDRAGON_UTILS_H
-#define __LIBDRAGON_UTILS_H
+#ifndef __RDK_UTILS_H
+#define __RDK_UTILS_H
 
 #include <string.h>  // memcpy
 #include <stdint.h>

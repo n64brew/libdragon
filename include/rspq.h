@@ -183,8 +183,8 @@
  * 
  */
 
-#ifndef __LIBDRAGON_RSPQ_H
-#define __LIBDRAGON_RSPQ_H
+#ifndef __RDK_RSPQ_H
+#define __RDK_RSPQ_H
 
 
 #include <stdint.h>

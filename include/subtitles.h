@@ -22,8 +22,8 @@
  *   including foreground and background color and opacity.
  *
  */
-#ifndef LIBDRAGON_SUBTITLES_H
-#define LIBDRAGON_SUBTITLES_H
+#ifndef RDK_SUBTITLES_H
+#define RDK_SUBTITLES_H
 
 #include <stdint.h>
 #include <stdbool.h>

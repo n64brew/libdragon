@@ -8,8 +8,8 @@
 
     For more information, please refer to <http://unlicense.org/>
 */
-#ifndef LIBDRAGON_TOOLS_UTILS_H
-#define LIBDRAGON_TOOLS_UTILS_H
+#ifndef RDK_TOOLS_UTILS_H
+#define RDK_TOOLS_UTILS_H
 
 #include "polyfill.h"
 #include "../../src/utils.h"

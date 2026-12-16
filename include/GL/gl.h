@@ -4,8 +4,8 @@
  * @author Dennis Heinze <dennisjp.heinze@gmail.com>
  * @preview
  */
-#ifndef __LIBDRAGON_GL_H
-#define __LIBDRAGON_GL_H
+#ifndef __RDK_GL_H
+#define __RDK_GL_H
 
 
 #include <stdint.h>

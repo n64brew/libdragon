@@ -3,8 +3,8 @@
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @author Christopher Bonhage <me@christopherbonhage.com>
  */
-#ifndef LIBDRAGON_DD_H
-#define LIBDRAGON_DD_H
+#ifndef RDK_DD_H
+#define RDK_DD_H
 
 #include <stdint.h>
 #include <stdbool.h>
@@ -104,5 +104,5 @@ inline bool sys_dd(void) {
 }
 #endif
 
-#endif // LIBDRAGON_DD_H
+#endif // RDK_DD_H
 

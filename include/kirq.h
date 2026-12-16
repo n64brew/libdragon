@@ -17,8 +17,8 @@
  * won't be able to yield).
  */
 
-#ifndef LIBDRAGON_KERNEL_KIRQ_H
-#define LIBDRAGON_KERNEL_KIRQ_H
+#ifndef RDK_KERNEL_KIRQ_H
+#define RDK_KERNEL_KIRQ_H
 
 #include <stdint.h>
 #include "preview.h"

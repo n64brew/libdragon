@@ -5,8 +5,8 @@
  * @ingroup mixer
  */
 
-#ifndef __LIBDRAGON_WAV64_H
-#define __LIBDRAGON_WAV64_H
+#ifndef __RDK_WAV64_H
+#define __RDK_WAV64_H
 
 
 #include "preview.h"

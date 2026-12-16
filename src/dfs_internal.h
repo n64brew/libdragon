@@ -6,8 +6,8 @@
  * @brief Internal DFS Definitions
  * @ingroup dfs
  */
-#ifndef __LIBDRAGON_DFSINTERNAL_H
-#define __LIBDRAGON_DFSINTERNAL_H
+#ifndef __RDK_DFSINTERNAL_H
+#define __RDK_DFSINTERNAL_H
 
 /**
  * @addtogroup dfs

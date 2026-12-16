@@ -9,8 +9,8 @@
  * rendering or pacing; it only decides what the caller should do (render next,
  * skip next, or seek and render).
  */
-#ifndef LIBDRAGON_VIDEO_SYNC_H
-#define LIBDRAGON_VIDEO_SYNC_H
+#ifndef RDK_VIDEO_SYNC_H
+#define RDK_VIDEO_SYNC_H
 
 #include <stdbool.h>
 

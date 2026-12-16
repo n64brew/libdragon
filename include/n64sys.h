@@ -5,8 +5,8 @@
  * @brief N64 System Interface
  * @ingroup n64sys
  */
-#ifndef __LIBDRAGON_N64SYS_H
-#define __LIBDRAGON_N64SYS_H
+#ifndef __RDK_N64SYS_H
+#define __RDK_N64SYS_H
 
 
 #include <stdint.h>

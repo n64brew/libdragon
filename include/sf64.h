@@ -8,8 +8,8 @@
  * (`.sf2`) file. Load a bank with #sf64_load and free it with #sf64_close.
  * Playback is performed by #sf64_synth_t (see sf64_synth.h).
  */
-#ifndef LIBDRAGON_SF64_H
-#define LIBDRAGON_SF64_H
+#ifndef RDK_SF64_H
+#define RDK_SF64_H
 
 #include "preview.h"
 #ifdef __cplusplus

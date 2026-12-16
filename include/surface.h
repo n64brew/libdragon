@@ -51,8 +51,8 @@
  * on them.
  */
 
-#ifndef __LIBDRAGON_SURFACE_H
-#define __LIBDRAGON_SURFACE_H
+#ifndef __RDK_SURFACE_H
+#define __RDK_SURFACE_H
 
 #include <stdint.h>
 #include <stddef.h>

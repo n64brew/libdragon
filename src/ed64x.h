@@ -6,8 +6,8 @@
  * @ingroup peripherals
  */
 
-#ifndef __LIBDRAGON_ED64X_H
-#define __LIBDRAGON_ED64X_H
+#ifndef __RDK_ED64X_H
+#define __RDK_ED64X_H
 
 #include <stdbool.h>
 #include <stdint.h>

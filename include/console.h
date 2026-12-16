@@ -6,8 +6,8 @@
  * @ingroup console
  */
 
-#ifndef __LIBDRAGON_CONSOLE_H
-#define __LIBDRAGON_CONSOLE_H
+#ifndef __RDK_CONSOLE_H
+#define __RDK_CONSOLE_H
 
 #include <stdbool.h>
 #include "display.h"

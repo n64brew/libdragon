@@ -6,8 +6,8 @@
  * @brief Audio Subsystem
  * @ingroup audio
  */
-#ifndef __LIBDRAGON_AUDIO_H
-#define __LIBDRAGON_AUDIO_H
+#ifndef __RDK_AUDIO_H
+#define __RDK_AUDIO_H
 
 
 #include <stdbool.h>

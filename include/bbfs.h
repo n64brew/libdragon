@@ -139,8 +139,8 @@
  * in system.c, such as ENOMEM, EPERM, ENFILE, and ENOSYS.
  */
 
-#ifndef LIBDRAGON_BBFS_H
-#define LIBDRAGON_BBFS_H
+#ifndef RDK_BBFS_H
+#define RDK_BBFS_H
 
 #include <stdint.h>
 #include <stdbool.h>

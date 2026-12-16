@@ -2,8 +2,8 @@
  * @file rspq_profile.h
  * @author Dennis Heinze <dennisjp.heinze@gmail.com>
  */
-#ifndef __LIBDRAGON_RSPQ_PROFILE_H
-#define __LIBDRAGON_RSPQ_PROFILE_H
+#ifndef __RDK_RSPQ_PROFILE_H
+#define __RDK_RSPQ_PROFILE_H
 
 #include <stdint.h>
 #include "rspq_constants.h"

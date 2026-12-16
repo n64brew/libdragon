@@ -6,8 +6,8 @@
  *
  * See tools/audioconv64/conv_mid64.cpp for the encoder.
  */
-#ifndef LIBDRAGON_MID64_INTERNAL_H
-#define LIBDRAGON_MID64_INTERNAL_H
+#ifndef RDK_MID64_INTERNAL_H
+#define RDK_MID64_INTERNAL_H
 
 #include <stdint.h>
 

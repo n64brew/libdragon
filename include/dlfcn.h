@@ -4,8 +4,8 @@
  * @brief Dynamic linker subsystem
  * @ingroup dl
  */
-#ifndef __LIBDRAGON_DLFCN_H
-#define __LIBDRAGON_DLFCN_H
+#ifndef __RDK_DLFCN_H
+#define __RDK_DLFCN_H
 
 /** @brief Flag for compatibility */
 #define RTLD_LAZY 0x0

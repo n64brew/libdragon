@@ -11,8 +11,8 @@
  * 
  */
 
-#ifndef LIBDRAGON_EMUX_H
-#define LIBDRAGON_EMUX_H
+#ifndef RDK_EMUX_H
+#define RDK_EMUX_H
 
 ///@cond
 #ifndef __ASSEMBLER__
@@ -455,4 +455,4 @@ inline void emux_exception_set_mask(uint64_t mask)
 
 #endif // __ASSEMBLER__
 
-#endif  // LIBDRAGON_EMUX_H
+#endif  // RDK_EMUX_H

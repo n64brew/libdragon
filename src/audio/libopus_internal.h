@@ -4,8 +4,8 @@
  * @brief C-level glue for RSP ucode for Opus decoding
  */
 
-#ifndef LIBDRAGON_AUDIO_LIBOPUS_INTERNAL_H
-#define LIBDRAGON_AUDIO_LIBOPUS_INTERNAL_H
+#ifndef RDK_AUDIO_LIBOPUS_INTERNAL_H
+#define RDK_AUDIO_LIBOPUS_INTERNAL_H
 
 ///@cond
 

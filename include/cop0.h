@@ -10,8 +10,8 @@
  * @{
  */
 
-#ifndef __LIBDRAGON_COP0_H
-#define __LIBDRAGON_COP0_H
+#ifndef __RDK_COP0_H
+#define __RDK_COP0_H
 
 #include <stdint.h>
 
