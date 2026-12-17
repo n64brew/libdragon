@@ -14,7 +14,7 @@ int main(void)
     timer_init();
 
     /* Read in the custom font */
-    sprite_t *custom_font = sprite_load("rom:/libdragon-font.sprite");
+    sprite_t *custom_font = sprite_load("rom:/rdk-font.sprite");
 
     static display_context_t disp = 0;
 
