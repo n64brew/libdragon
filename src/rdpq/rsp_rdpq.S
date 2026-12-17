@@ -82,7 +82,7 @@
     RSPQ_EndOverlayHeader
 
     .align 4
-    .ascii "Dragon RDP Queue"
+    .ascii " RDK RDP Queue  "
     .ascii "Rasky & Snacchus"
 
     # RDPQ Overlay state

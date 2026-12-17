@@ -173,7 +173,7 @@ VSTAGGER:
 	.half 0, 0, 0x4000, 0x4000, 0x8000, 0x8000, 0xC000, 0xC000
 
 	.align 4
-BANNER0:    .ascii "Dragon RSP Audio"
+BANNER0:    .ascii " RDK RSP Audio  "
 BANNER1:    .ascii " Coded by Rasky "
 
 	# ================================================================

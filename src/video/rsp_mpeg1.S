@@ -27,7 +27,7 @@
     RSPQ_EndOverlayHeader
 
     .align 4
-    .ascii "Dragon RSP MPEG1"
+    .ascii " RDK RSP MPEG1  "
     .ascii " Coded by Rasky "
 
     .align 4

@@ -16,7 +16,7 @@
 	RSPQ_EndOverlayHeader
 
 	.align 4
-	.ascii " Dragon RSP YUV "
+	.ascii "  RDK RSP YUV   "
 	.ascii " Coded by Rasky "
 
 	RSPQ_BeginSavedState

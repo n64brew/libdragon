@@ -312,7 +312,7 @@ RSPQ_POINTER_STACK:           .ds.l (RSPQ_MAX_BLOCK_NESTING_LEVEL+2)
 
     .align 4
 RSPQ_SCRATCH_MEM: # the following 32-bytes can be used by any overlay as temporary scratch-memory
-    .ascii "Dragon RSP Queue"
+    .ascii " RDK RSP Queue  "
     .ascii "Rasky & Snacchus"
 
     .align 3
