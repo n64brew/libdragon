@@ -2,7 +2,7 @@
     mkmodel: convert glTF 2.0 models into the model64 format for RDK
     Written by Dennis Heinze <dennisjp.heinze@gmail.com>
 
-    This tool is part of the RDK SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
 

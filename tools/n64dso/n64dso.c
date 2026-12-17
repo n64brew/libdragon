@@ -2,7 +2,7 @@
     n64dso: convert an ELF file into a DSO file
     Written by Liam Coleman  <gamemasterplc@gmail.com>
 
-    This tool is part of the RDK SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
 

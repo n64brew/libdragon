@@ -3,7 +3,7 @@
 	sized Nintendo64 binary.
 	Copyright (C) 2009  DragonMinded (dragonminded@dragonminded.com)
 
-    This tool is part of the RDK SDK.
+    This tool is part of the Reality Development Kit.
 
 	This program is free software; you can redistribute it and/or modify
 	it under the terms of the GNU General Public License as published by

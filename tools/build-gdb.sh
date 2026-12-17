@@ -1,6 +1,6 @@
 #! /bin/bash
 # N64 MIPS GDB toolchain build/install script for Unix distributions
-# (c) DragonMinded and libDragon Contributors.
+# (c) DragonMinded and RDK Contributors.
 # See the root folder for license information.
 
 # Bash strict mode http://redsymbol.net/articles/unofficial-bash-strict-mode/

@@ -2,7 +2,7 @@
     n64dso-extern: generate a symbol table from a DSO file
     Written by Liam Coleman <gamemaster@gamemaster.com>
 
-    This tool is part of the RDK SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
 

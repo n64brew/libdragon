@@ -2,7 +2,7 @@
     n64symdump: dump the full contents of a symbol table for an N64 ROM
     Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the RDK SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
     For more information, please refer to <http://unlicense.org/>

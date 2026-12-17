@@ -2,7 +2,7 @@
     conv_wav64: convert WAV files to WAV64 format
     Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the RDK SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
 

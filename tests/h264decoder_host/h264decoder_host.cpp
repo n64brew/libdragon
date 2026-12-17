@@ -2,7 +2,7 @@
     h264decoder_host: host H.264 decoder validation tool for RDK
     Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the RDK SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
     For more information, please refer to <http://unlicense.org/>
