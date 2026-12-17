@@ -33,13 +33,13 @@ extern bool dd_found;
 /** @brief Writes a 16-bit value to the 64DD ASIC
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void dd_write(uint32_t address, uint16_t value);
 
 /** @brief Reads a 16-bit value from the 64DD ASIC
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 uint16_t dd_read(uint32_t address);
 
 /** @brief 64DD command codes */
@@ -56,7 +56,7 @@ typedef enum {
 /** @brief Sends a command to the 64DD ASIC
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 uint16_t dd_command(dd_cmd_t cmd);
 
 /** @brief 64DD RTC minimum timestamp (1996-01-01 00:00:00) */
@@ -75,7 +75,7 @@ uint16_t dd_command(dd_cmd_t cmd);
  * @retval RTC_EBADCLOCK if the RTC is not operational
  * @retval RTC_EBADTIME if the RTC time is not representable
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int dd_rtc_get_time( time_t *out );
 
 /**
@@ -89,13 +89,13 @@ int dd_rtc_get_time( time_t *out );
  * @retval RTC_EBADCLOCK if the RTC is not operational
  * @retval RTC_EBADTIME if the RTC cannot represent the new time
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int dd_rtc_set_time( time_t new_time );
 
 /** @brief Checks if 64DD hardware is present
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline bool sys_dd(void) {
     return dd_found;
 }

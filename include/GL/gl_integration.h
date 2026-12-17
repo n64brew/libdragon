@@ -9,7 +9,7 @@
 #define __RDK_GL_INTEGRATION
 
 #include "preview.h"
-LIBDRAGON_PREVIEW_HEADER
+RDK_PREVIEW_HEADER
 
 #ifdef __cplusplus
 extern "C" {

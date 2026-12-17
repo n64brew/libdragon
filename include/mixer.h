@@ -137,7 +137,7 @@ typedef float (*mixer_ramp_fn_t)(float start, float end, float u);
  * @brief Linear ramp: `start + (end - start) * u`.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 float mixer_ramp_linear(float start, float end, float u);
 
 /**
@@ -148,7 +148,7 @@ float mixer_ramp_linear(float start, float end, float u);
  * If @p end is ≤ 0, fades toward silence over the duration (then snaps to 0
  * when the ramp completes). If @p start is ≤ 0, rises as `end * u`.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 float mixer_ramp_exp(float start, float end, float u);
 
 /**
@@ -201,7 +201,7 @@ void mixer_ch_set_vol(int ch, float lvol, float rvol);
  * @param[in]   rvol            Target right volume (range [-1..1])
  * @param[in]   duration        Length of the ramp, in output samples
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mixer_ch_set_vol_ramp(int ch, float lvol, float rvol, int duration);
 
 /**
@@ -215,7 +215,7 @@ void mixer_ch_set_vol_ramp(int ch, float lvol, float rvol, int duration);
  * @param[in]   ch              Channel index
  * @param[in]   gain            Target gain (range [0..1])
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mixer_ch_set_gain(int ch, float gain);
 
 /**
@@ -243,7 +243,7 @@ void mixer_ch_set_gain(int ch, float gain);
  * @param[in]   curve           Ramp curve (must not be NULL if duration > 0)
  * @param[in]   started_ago     Samples since the ramp's logical start (>= 0)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mixer_ch_set_gain_ramp(int ch, float gain, int duration,
 	mixer_ramp_fn_t curve, int started_ago);
 
@@ -304,14 +304,14 @@ void mixer_ch_set_vol_dolby(int ch, float fl, float fr,
  * @param[in]   ch              Channel index
  * @param[in]   enable          true to fold, false to restore stereo routing
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mixer_ch_set_force_mono(int ch, bool enable);
 
 /**
  * @brief Query the force-mono flag for a channel.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool mixer_ch_get_force_mono(int ch);
 
 /**
@@ -321,7 +321,7 @@ bool mixer_ch_get_force_mono(int ch);
  * Convenience wrapper for a global "Mono" output preference. Applies the
  * flag to all currently-allocated channels.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mixer_set_force_mono(bool enable);
 
 /**
@@ -389,7 +389,7 @@ void mixer_ch_set_freq(int ch, float frequency);
  * @param[in]   curve           Ramp curve (must not be NULL if duration > 0)
  * @param[in]   started_ago     Samples since the ramp's logical start (>= 0)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mixer_ch_set_freq_ramp(int ch, float frequency, int duration,
 	mixer_ramp_fn_t curve, int started_ago);
 
@@ -408,7 +408,7 @@ void mixer_ch_set_freq_ramp(int ch, float frequency, int duration,
  * @param[in]   ch              Channel index
  * @param[in]   enable          True to loop, false to play through to the end
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mixer_ch_set_loop(int ch, bool enable);
 
 /** 
@@ -451,7 +451,7 @@ bool mixer_ch_playing(int ch);
 /** @brief  Return the waveform being played on this channel, or NULL if none.
  * @preview
   */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 waveform_t* mixer_ch_playing_waveform(int ch);
 
 /**
@@ -467,7 +467,7 @@ waveform_t* mixer_ch_playing_waveform(int ch);
  * @param[in]   ch              Channel index
  * @param[in]   priority        Stealing priority
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mixer_ch_set_priority(int ch, int priority);
 
 /**
@@ -494,7 +494,7 @@ void mixer_ch_set_priority(int ch, int priority);
  * @param[out]  out             Buffer of at least @p count ints
  * @return                      Number of channels planned (0..@p count)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int mixer_ch_alloc(int first_ch, int num_ch, int count, bool stereo,
 	int priority, waveform_t *wave, int *out);
 
@@ -511,7 +511,7 @@ int mixer_ch_alloc(int first_ch, int num_ch, int count, bool stereo,
  * @param[in]   priority        Stealing priority for the new voice
  * @return                      Channel index, or -1 if none available
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int mixer_play(waveform_t *wave, int priority);
 
 /**
@@ -593,7 +593,7 @@ void mixer_ch_set_limits(int ch, int max_bits, float max_frequency, int max_buf_
  *                              
  * @see #mixer_unthrottle
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mixer_throttle(float num_samples);
 
 /**
@@ -608,7 +608,7 @@ void mixer_throttle(float num_samples);
  * 
  * @see #mixer_throttle
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mixer_unthrottle(void);
 
 /**
@@ -648,7 +648,7 @@ void mixer_poll(int16_t *out, int nsamples);
  * object) as many times as necessary. Not polling the audio subsystem often
  * enough will result in audio stutter. 
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mixer_try_play(void);
 
 /**
@@ -723,7 +723,7 @@ typedef void (*MixerSoftEvent)(void *ctx, int round_ns);
  * @param[in]   cb              Soft callback
  * @param[in]   ctx             Opaque pointer passed to @p cb
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mixer_add_soft_event(MixerSoftEvent cb, void *ctx);
 
 /**
@@ -733,7 +733,7 @@ void mixer_add_soft_event(MixerSoftEvent cb, void *ctx);
  * @param[in]   cb              Callback registered via #mixer_add_soft_event
  * @param[in]   ctx             Opaque pointer registered with the callback
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mixer_remove_soft_event(MixerSoftEvent cb, void *ctx);
 
 
@@ -873,7 +873,7 @@ typedef enum {
 	 *
 	 * Defaults to #WAVEFORM_FORMAT_PCM when zero-initialized.
 	 */
-	LIBDRAGON_PREVIEW_SYM
+	RDK_PREVIEW_SYM
 	uint8_t format;
 
 	/** @brief Desired playback frequency (in samples per second, aka Hz). */
@@ -915,7 +915,7 @@ typedef enum {
 	 * already playing, the playback will continue until the end of the 
 	 * waveform is reached (thus going through the post-loop tail).
 	 */
-	LIBDRAGON_PREVIEW_SYM
+	RDK_PREVIEW_SYM
 	int loop_end;
 
      /** 
@@ -925,7 +925,7 @@ typedef enum {
      * This might be useful to perform one-time initializations of the channel state.
      * See #WaveformStart for more information.
      */
-     LIBDRAGON_PREVIEW_SYM
+     RDK_PREVIEW_SYM
      WaveformStart start;
 
     /** 
@@ -952,7 +952,7 @@ typedef enum {
 	 * synchronously (CPU decoding, filesystem reads): fetching those early
 	 * would just move the same work around, and waste it on a seek.
 	 */
-	LIBDRAGON_PREVIEW_SYM
+	RDK_PREVIEW_SYM
 	bool async_read;
 
 	/**
@@ -971,7 +971,7 @@ typedef enum {
 	 * partial block (trimming the samples past the end of the waveform) is
 	 * where it has to be rounded, or the next append lands mid-word.
 	 */
-	LIBDRAGON_PREVIEW_SYM
+	RDK_PREVIEW_SYM
 	bool rsp_written;
 
 	/**
@@ -986,7 +986,7 @@ typedef enum {
 	 * Leave it 0 if the appends have no fixed size (or always fit the default
 	 * margin of #SAMPLEBUFFER_MARGIN_UNITS).
 	 */
-	LIBDRAGON_PREVIEW_SYM
+	RDK_PREVIEW_SYM
 	int append_units;
 
     /**
@@ -1001,7 +1001,7 @@ typedef enum {
       * of memory for the waveform, and make it available to the read
       * function via the "state" field of the #samplebuffer_t.
       */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
 	int state_size;
 
 	/**
@@ -1013,7 +1013,7 @@ typedef enum {
 	 * this waveform. #read is still invoked for seeking side-effects when
 	 * #state_size is non-zero (e.g. VADPCM predictor state).
 	 */
-	LIBDRAGON_PREVIEW_SYM
+	RDK_PREVIEW_SYM
 	const void *mem;
 
      ///@cond

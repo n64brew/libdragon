@@ -233,7 +233,7 @@ uint16_t* sprite_get_palette(sprite_t *sprite);
  * @param   sprite      The sprite to access
  * @return              Number of used palette colors
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int sprite_get_palette_used_colors(sprite_t *sprite);
 
 /**
@@ -292,7 +292,7 @@ bool sprite_fits_tmem(sprite_t *sprite);
  * @param sprite        The sprite to access
  * @return              True if the sprite is in SHQ format, false otherwise
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool sprite_is_shq(sprite_t *sprite);
 
 #ifdef __cplusplus

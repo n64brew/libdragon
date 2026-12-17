@@ -63,7 +63,7 @@ typedef struct ucontext_s {
  * @param argc number of arguments to pass into the initial entry
  * @param arg0 arguments for the initial entry
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void makecontext(ucontext_t *ctx, void (*entry)(void), int argc, uint32_t arg0);
 
 /**
@@ -72,7 +72,7 @@ void makecontext(ucontext_t *ctx, void (*entry)(void), int argc, uint32_t arg0);
  * @param old_ctx 
  * @param new_ctx 
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 extern void swapcontext(ucontext_t *old_ctx, const ucontext_t *new_ctx);
 
 #ifdef __cplusplus

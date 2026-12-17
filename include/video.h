@@ -141,7 +141,7 @@ typedef struct video_info_s {
  * 
  * @param codec         Video codec to register
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void video_register_codec(video_codec_t *codec);
 
 /**
@@ -155,7 +155,7 @@ void video_register_codec(video_codec_t *codec);
  * @param parms         Optional parameter block (can be NULL)
  * @return              Handle to the opened video
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 video_t* video_open(const char *fn, const video_parms_t *parms);
 
 /**
@@ -169,7 +169,7 @@ video_t* video_open(const char *fn, const video_parms_t *parms);
  * @param v                 Handle to the video
  * @return                  Information about the video
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 video_info_t video_get_info(video_t *v);
 
 /**
@@ -184,7 +184,7 @@ video_info_t video_get_info(video_t *v);
  * @return true         If a frame was successfully decoded
  * @return false        If the stream is finished
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool video_next_frame(video_t *v);
 
 /**
@@ -202,7 +202,7 @@ bool video_next_frame(video_t *v);
  * @see #yuv_blitter_new_fmv
  * @see #yuv_blitter_new
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 yuv_frame_t video_get_frame(video_t *v);
 
 /**
@@ -233,7 +233,7 @@ yuv_frame_t video_get_frame(video_t *v);
  * @return 1            Next frame is ready
  * @return -1           End of stream reached
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int video_poll(video_t *v);
 
 /**
@@ -242,7 +242,7 @@ int video_poll(video_t *v);
  * 
  * @param v             Handle to the video
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void video_rewind(video_t *v);
 
 /**
@@ -265,7 +265,7 @@ void video_rewind(video_t *v);
  * @return              Actual frame index seeked to, or -1 if the codec does not
  *                      support seeking (with or without the seektable).
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int video_seek(video_t *v, int frame_idx);
 
 /**
@@ -281,7 +281,7 @@ int video_seek(video_t *v, int frame_idx);
  * @return true         If the frame index is a seekpoint (keyframe)
  * @return false        Otherwise (including missing seektable)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool video_is_seekable(video_t *v, int frame_idx);
 
 /**
@@ -290,7 +290,7 @@ bool video_is_seekable(video_t *v, int frame_idx);
  * 
  * @param v             Handle to the video
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void video_close(video_t *v);
 
 #ifdef __cplusplus

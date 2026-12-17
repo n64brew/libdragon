@@ -98,7 +98,7 @@ typedef enum {
 /** @brief Get the string representation of an RTC error code.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 const char *rtc_error_str( int error );
 
 /** @brief Software RTC minimum timestamp (1970-01-01 00:00:00) */
@@ -130,7 +130,7 @@ typedef struct {
  *
  * Use #rtc_get_source to determine if a hardware RTC source was detected.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rtc_init_async( void );
 
 /**
@@ -160,14 +160,14 @@ void rtc_close( void );
  * @brief Check if the specified RTC source is usable by the subsystem.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool rtc_is_source_available( rtc_source_t source );
 
 /**
  * @brief Get the current source clock for the subsystem.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 rtc_source_t rtc_get_source( void );
 
 /**
@@ -183,7 +183,7 @@ rtc_source_t rtc_get_source( void );
  * @retval RTC_ENOCLOCK if the source is not available
  * @retval RTC_EBADCLOCK if the source is not operational
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int rtc_set_source( rtc_source_t source );
 
 /**
@@ -194,7 +194,7 @@ int rtc_set_source( rtc_source_t source );
  *
  * @return the supported timestamp range for the source
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 rtc_range_t rtc_get_source_supported_range( rtc_source_t source );
 
 /**
@@ -203,7 +203,7 @@ rtc_range_t rtc_get_source_supported_range( rtc_source_t source );
  *
  * @return the supported timestamp range for the current source clock
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 rtc_range_t rtc_get_supported_range( void );
 
 /**************************************

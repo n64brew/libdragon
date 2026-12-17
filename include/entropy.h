@@ -61,7 +61,7 @@ extern "C" {
  * @return              0 on success, -1 on failure. Currently, the function
  *                      never returns -1.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int getentropy(void *buf, size_t len);
 
 /**
@@ -76,7 +76,7 @@ int getentropy(void *buf, size_t len);
  * 
  * @return Unpredictable 64-bit random number
  */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  uint64_t getentropy64(void);
  
  /**
@@ -91,7 +91,7 @@ int getentropy(void *buf, size_t len);
  *
  * @return Unpredictable 32-bit random number
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 uint32_t getentropy32(void);
 
 #ifdef __cplusplus

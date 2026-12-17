@@ -24,7 +24,7 @@ extern "C" {
  *
  * @param mtx   Pointer to 3x3 matrix to load
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_mtx_load(fm_mat3_t *mtx);
 /**
  * @brief Multiply current transformation matrix by another 3x3 matrix.
@@ -32,7 +32,7 @@ void rdpq_xform_mtx_load(fm_mat3_t *mtx);
  *
  * @param mtx   Pointer to 3x3 matrix to multiply by
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_mtx_mult(fm_mat3_t *mtx);
 
 /**
@@ -41,7 +41,7 @@ void rdpq_xform_mtx_mult(fm_mat3_t *mtx);
  *
  * This clears any transformations that may have been applied.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_identity(void);
 /**
  * @brief Multiplies current transformation matrix by rotation matrix.
@@ -49,7 +49,7 @@ void rdpq_xform_identity(void);
  *
  * @param theta     Counterclockwise angle to rotate by in radians
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_rotate(float theta);
 /**
  * @brief Multiplies current transformation matrix by translation matrix.
@@ -58,7 +58,7 @@ void rdpq_xform_rotate(float theta);
  * @param x     X component of translation vector
  * @param y     Y component of translation vector
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_translate(float x, float y);
 /**
  * @brief Multiplies current transformation matrix by scaling matrix.
@@ -67,13 +67,13 @@ void rdpq_xform_translate(float x, float y);
  * @param x     Scaling factor along X axis
  * @param y     Scaling factor along Y axis
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_scale(float x, float y);
 /**
  * @brief Push current matrix to matrix stack.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_push(void);
 /**
  * @brief Pop from matrix stack.
@@ -81,7 +81,7 @@ void rdpq_xform_push(void);
  *
  * This replaces the current matrix with the matrix one below it on the stack.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_pop(void);
 
 /**
@@ -97,7 +97,7 @@ void rdpq_xform_pop(void);
  * @param scale_x   Scaling factor along X axis
  * @param scale_y   Scaling factor along Y axis
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_load_srt(float x, float y, float theta, float scale_x, float scale_y);
 /**
  * @brief Multiply current transformation matrix by a combined scale, rotation and translation matrix
@@ -111,7 +111,7 @@ void rdpq_xform_load_srt(float x, float y, float theta, float scale_x, float sca
  * @param scale_x   Scaling factor along X axis
  * @param scale_y   Scaling factor along Y axis
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_mult_srt(float x, float y, float theta, float scale_x, float scale_y);
 
 /**
@@ -127,7 +127,7 @@ void rdpq_xform_mult_srt(float x, float y, float theta, float scale_x, float sca
  * @param scale_x   Scaling factor along X axis
  * @param scale_y   Scaling factor along Y axis
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_load_rst(float x, float y, float theta, float scale_x, float scale_y);
 /**
  * @brief Multiply current transformation matrix by a combined rotation, scale and translation matrix
@@ -141,7 +141,7 @@ void rdpq_xform_load_rst(float x, float y, float theta, float scale_x, float sca
  * @param scale_x   Scaling factor along X axis
  * @param scale_y   Scaling factor along Y axis
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_mult_rst(float x, float y, float theta, float scale_x, float scale_y);
 
 /**
@@ -151,7 +151,7 @@ void rdpq_xform_mult_rst(float x, float y, float theta, float scale_x, float sca
  * This function works as a replacement for #rdpq_fill_rectangle in contexts
  * where a transformation should be applied.
 */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_fill_rectangle(float x0, float y0, float x1, float y1);
 
 /**
@@ -161,7 +161,7 @@ void rdpq_xform_fill_rectangle(float x0, float y0, float x1, float y1);
  * This function works as a replacement for #rdpq_texture_rectangle in contexts
  * where a transformation should be applied.
 */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_texture_rectangle(rdpq_tile_t tile, float x0, float y0, float x1, float y1, float s, float t);
 /**
  * @brief Draw a textured rectangle with the current transformation applied and scaling applied.
@@ -170,7 +170,7 @@ void rdpq_xform_texture_rectangle(rdpq_tile_t tile, float x0, float y0, float x1
  * This function works as a replacement for #rdpq_texture_rectangle_scaled in contexts
  * where a transformation should be applied.
 */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_texture_rectangle_scaled(rdpq_tile_t tile, float x0, float y0, float x1, float y1, float s0, float t0, float s1, float t1);
 /**
  * @brief Draw a triangle with the current transformation applied.
@@ -179,7 +179,7 @@ void rdpq_xform_texture_rectangle_scaled(rdpq_tile_t tile, float x0, float y0, f
  * This function works as a replacement for #rdpq_triangle in contexts
  * where a transformation should be applied.
 */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_xform_triangle(const rdpq_trifmt_t *fmt, const float *v1, const float *v2, const float *v3);
 
 #ifdef __cplusplus

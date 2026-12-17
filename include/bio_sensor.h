@@ -49,7 +49,7 @@ extern "C" {
  * Registers the VI interrupt handler for periodic sensor reads.
  * Uses reference counting to support multiple init/close pairs.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void bio_sensor_init(void);
 
 /**
@@ -61,7 +61,7 @@ void bio_sensor_init(void);
  * Decrements the reference count and unregisters the VI interrupt handler
  * when the count reaches zero.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void bio_sensor_close(void);
 
 /**
@@ -75,7 +75,7 @@ void bio_sensor_close(void);
  *
  * @param port The joypad port with the Bio Sensor accessory attached
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void bio_sensor_read_start(joypad_port_t port);
 
 /**
@@ -88,7 +88,7 @@ void bio_sensor_read_start(joypad_port_t port);
  *
  * @param port The joypad port to stop reading from
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void bio_sensor_read_stop(joypad_port_t port);
 
 /**
@@ -98,7 +98,7 @@ void bio_sensor_read_stop(joypad_port_t port);
  * @param port The joypad port to check
  * @return true if heartbeat monitoring is active, false if stopped
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool bio_sensor_get_active(joypad_port_t port);
 
 /**
@@ -108,7 +108,7 @@ bool bio_sensor_get_active(joypad_port_t port);
  * @param port The joypad port to check
  * @return true if the heart is currently beating (pulsing state), false otherwise
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool bio_sensor_get_pulsing(joypad_port_t port);
 
 /**
@@ -123,7 +123,7 @@ bool bio_sensor_get_pulsing(joypad_port_t port);
  * @param port The joypad port to read BPM from
  * @return Heart rate in beats per minute, or 0 if insufficient data
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int bio_sensor_get_bpm(joypad_port_t port);
 
 #ifdef __cplusplus

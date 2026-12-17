@@ -146,7 +146,7 @@ static inline float fm_floorf(float x) {
  * 
  * Optimized version using the MIPS round.w.s instruction.
  */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  static inline float fm_roundf(float x) {
     float yint, y;
     __asm ("round.w.s  %0,%1" : "=f"(yint) : "f"(x));
@@ -260,7 +260,7 @@ float fm_atan2f(float y, float x);
  * It is recommended to clamp x and do fm_exp(CLAMP(x, -85, 85))
  *
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 float fm_expf(float x);
 
 /**
@@ -274,14 +274,14 @@ float fm_expf(float x);
  *
  * No bounds check: overflows if @p x is outside roughly `(-126, 128)`.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 float fm_exp2f(float x);
 
 /**
  * @brief Linearly interpolate between two scalar values.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline float fm_lerp(float a, float b, float t)
 {
     return a + (b - a) * t;
@@ -296,7 +296,7 @@ inline float fm_lerp(float a, float b, float t)
  * @param t The interpolation factor
  * @return The interpolated angle.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 float fm_lerp_angle(float a, float b, float t);
 
 /**
@@ -306,7 +306,7 @@ float fm_lerp_angle(float a, float b, float t);
  * @param[in] angle An angle in radians.
  * @return The wrapped angle.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 float fm_wrap_angle(float angle);
 
 #ifdef LIBDRAGON_FAST_MATH

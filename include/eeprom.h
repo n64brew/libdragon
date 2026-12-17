@@ -211,7 +211,7 @@ void eeprom_write_bytes( const void * src, size_t start, size_t len );
  *
  * @return true if background flush is currently active, false otherwise.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool eeprom_is_busy(void);
 
 
@@ -229,7 +229,7 @@ bool eeprom_is_busy(void);
  *       long time, up to hundreds of milliseconds. Therefore it should be
  *       used only when there is no graphics or audio to process.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void eeprom_wait_idle(void);
 
 #ifdef __cplusplus

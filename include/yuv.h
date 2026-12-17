@@ -72,14 +72,14 @@ typedef struct rspq_block_s rspq_block_t;
  * @brief Initialize the YUV conversion library.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void yuv_init(void);
 
 /**
  * @brief Shutdown the YUV conversion library
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void yuv_close(void);
 
 /**
@@ -196,7 +196,7 @@ extern const yuv_colorspace_t YUV_BT709_FULL;
  * @see #YUV_BT709_FULL
  * 
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 yuv_colorspace_t yuv_new_colorspace(float Kr, float Kb, int y0, int yrange, int crange);
 
 
@@ -219,7 +219,7 @@ yuv_colorspace_t yuv_new_colorspace(float Kr, float Kb, int y0, int yrange, int 
  *
  * @return     The converted pixel in RGBA format (A is forced to 255).
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 color_t yuv_to_rgb(uint8_t y, uint8_t u, uint8_t v, const yuv_colorspace_t *cs);
 
 /** @brief A YUV frame, made of three distinct planes */
@@ -335,7 +335,7 @@ typedef struct yuv_blitter_s {
  * @see #yuv_blitter_new_fmv
  * @see #yuv_blitter_run
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 yuv_blitter_t yuv_blitter_new(int video_width, int video_height,
     float x0, float y0, const rdpq_blitparms_t *parms, const yuv_colorspace_t *cs);
 
@@ -366,7 +366,7 @@ yuv_blitter_t yuv_blitter_new(int video_width, int video_height,
  * @see #yuv_blitter_new
  * @see #yuv_blitter_run
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 yuv_blitter_t yuv_blitter_new_fmv(int video_width, int video_height,
     int screen_width, int screen_height, const yuv_fmv_parms_t *parms);
 
@@ -386,7 +386,7 @@ yuv_blitter_t yuv_blitter_new_fmv(int video_width, int video_height,
  * @param blitter 		Blitter created by #yuv_blitter_new_fmv or #yuv_blitter_new
  * @param frame         YUV frame to blit
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void yuv_blitter_run(yuv_blitter_t *blitter, yuv_frame_t *frame);
 
 /**
@@ -399,7 +399,7 @@ void yuv_blitter_run(yuv_blitter_t *blitter, yuv_frame_t *frame);
  * 
  * @param blitter 		Blitter to free
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void yuv_blitter_free(yuv_blitter_t *blitter);
 
 /**
@@ -430,7 +430,7 @@ void yuv_blitter_free(yuv_blitter_t *blitter);
  * @see #yuv_blitter_new
  * @see #yuv_blitter_new_fmv
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void yuv_tex_blit(yuv_frame_t *frame, float x0, float y0,
     const rdpq_blitparms_t *parms, const yuv_colorspace_t *cs);
 

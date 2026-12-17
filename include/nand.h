@@ -81,7 +81,7 @@ typedef enum {
  * @brief Initialize the library to access the NAND flash on the iQue Player
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void nand_init(void);
 
 /**
@@ -90,7 +90,7 @@ void nand_init(void);
  * 
  * @return      Size of the NAND in bytes (either 64 MiB or 128 MiB)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int nand_get_size(void);
 
 /**
@@ -123,7 +123,7 @@ int nand_get_size(void);
  * @return >=0      If OK (number of pages read)
  * @return -1       If at least one page had an unrecoverable ECC error
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int nand_read_pages(nand_addr_t addr, int npages, void *buffer, void *spare, bool ecc);
 
 /**
@@ -145,7 +145,7 @@ int nand_read_pages(nand_addr_t addr, int npages, void *buffer, void *spare, boo
  * @return >=0      If OK (number of pages written)
  * @return -1       If error during writing
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int nand_write_pages(nand_addr_t addr, int npages, const void *buffer, bool ecc);
 
 /**
@@ -159,7 +159,7 @@ int nand_write_pages(nand_addr_t addr, int npages, const void *buffer, bool ecc)
  * 
  * @return 0 if OK, -1 if error
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int nand_erase_block(nand_addr_t addr);
 
 /**
@@ -180,7 +180,7 @@ int nand_erase_block(nand_addr_t addr);
  * 
  * @return 0 if OK, -1 if error
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int nand_read_data(nand_addr_t addr, void *buffer, int len);
 
 /**
@@ -200,7 +200,7 @@ int nand_read_data(nand_addr_t addr, void *buffer, int len);
  * @see #nand_mmap
  * @see #nand_mmap_end
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void nand_mmap_begin(void);
 
 /**
@@ -237,7 +237,7 @@ void nand_mmap_begin(void);
  * @see #nand_mmap_begin
  * @see #nand_mmap_end
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int nand_mmap(uint32_t pi_address, int16_t *blocks, nand_mmap_flags_t flags);
 
 /**
@@ -252,7 +252,7 @@ int nand_mmap(uint32_t pi_address, int16_t *blocks, nand_mmap_flags_t flags);
  * This function must be called to finish the configuration. Notice that it
  * must be called even if #nand_mmap failed.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void nand_mmap_end(void);
 
 /**
@@ -273,7 +273,7 @@ void nand_mmap_end(void);
  * @param buf               Buffer containing the 1024-byte page
  * @param ecc               Buffer to store the 6-byte ECC code
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void nand_compute_page_ecc(const uint8_t *buf, uint8_t *ecc);
 
 

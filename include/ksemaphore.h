@@ -37,7 +37,7 @@ typedef struct {
  * @param[in] sem      Pointer to the semaphore structure
  * @param[in] value    Initial value of the semaphore
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void ksemaphore_init(ksemaphore_t *sem, int value);
 
 /**
@@ -49,7 +49,7 @@ void ksemaphore_init(ksemaphore_t *sem, int value);
  * 
  * @param[in] sem      Pointer to the semaphore structure
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void ksemaphore_destroy(ksemaphore_t *sem);
 
 /**
@@ -61,7 +61,7 @@ void ksemaphore_destroy(ksemaphore_t *sem);
  * 
  * @param sem       Pointer to the semaphore structure
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void ksemaphore_post(ksemaphore_t *sem);
 
 /**
@@ -73,7 +73,7 @@ void ksemaphore_post(ksemaphore_t *sem);
  *
  * @param sem       Pointer to the semaphore structure
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void ksemaphore_post_isr(ksemaphore_t *sem);
 
 /**
@@ -87,7 +87,7 @@ void ksemaphore_post_isr(ksemaphore_t *sem);
  * 
  * @param[in] sem      Pointer to the semaphore structure
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void ksemaphore_wait(ksemaphore_t *sem);
 
 /**
@@ -107,7 +107,7 @@ void ksemaphore_wait(ksemaphore_t *sem);
  * @return true     If the semaphore was successfully waited on
  * @return false    If the semaphore was not successfully waited on
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool ksemaphore_try_wait(ksemaphore_t *sem, uint32_t ticks);
 
 #ifdef __cplusplus

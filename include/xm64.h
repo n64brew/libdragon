@@ -199,7 +199,7 @@ void xm64player_close(xm64player_t *player);
  * @param dir 		Directory where the external samples are stored. This
  * 					can be on any filesystem, even different from XM64's one.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void xm64_set_extsampledir(const char *dir);
 
 #ifdef __cplusplus

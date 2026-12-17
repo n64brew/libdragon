@@ -49,7 +49,7 @@ typedef uint32_t sample_ptr_t;
  * The caller that allocates the memory of a samplebuffer has to add this on
  * top of the usable size it wants (see #samplebuffer_t::margin_units).
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline int samplebuffer_margin_units(int append_units)
 {
     return append_units > SAMPLEBUFFER_MARGIN_UNITS
@@ -110,7 +110,7 @@ typedef struct samplebuffer_s {
      * sized to #margin_units = MAX(#SAMPLEBUFFER_MARGIN_UNITS, this), so a
      * single append of that size is always contiguous.
      */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     int append_units;
 
     /**
@@ -118,7 +118,7 @@ typedef struct samplebuffer_s {
      * Size of the mirrored tail in units: MAX(#SAMPLEBUFFER_MARGIN_UNITS,
      * #append_units). Fixed for the life of a configuration.
      */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     int margin_units;
 
     /**
@@ -146,21 +146,21 @@ typedef struct samplebuffer_s {
      * @brief Pointer to the state of the waveform decoder.
      * @preview
      */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     void *state;
 
     /**
      * @brief Allocated state size
      * @preview
      */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     int state_size;
 
     /**
      * @preview
      * Waveform being played back on this sample buffer.
      */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     waveform_t *wave;
 
     /**
@@ -175,13 +175,13 @@ typedef struct samplebuffer_s {
      * Producers set it when issuing dma_read_async; consumers wait via
      * #samplebuffer_dma_wait before touching the bytes or freeing memory.
      */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     uint64_t dma_ticket;
 
     /**
      * @preview 
      * Total bytes allocated for the sample area (usable size + margin). */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     int capacity_bytes;
 
     /**
@@ -190,7 +190,7 @@ typedef struct samplebuffer_s {
      * A unit at relative offset `rel` from wpos lives at
      * `(head + rel) % size`. Advances when the oldest units are discarded.
      */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     int head;
 
     /**
@@ -199,7 +199,7 @@ typedef struct samplebuffer_s {
      * still need to be copied back to the start of the sample area. 0 means
      * nothing pending. Flushed by the next get/append/flush/undo.
      */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     int spill;
 } samplebuffer_t;
 
@@ -276,7 +276,7 @@ void* samplebuffer_get(samplebuffer_t *buf, int wpos, int *wlen);
  * what the buffer holds (a seek is coming, so anything fetched now would be
  * discarded), or if the samplebuffer has no room for it.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void samplebuffer_prefetch(samplebuffer_t *buf, int wpos, int wlen);
 
 /**
@@ -290,7 +290,7 @@ void samplebuffer_prefetch(samplebuffer_t *buf, int wpos, int wlen);
  * end of a waveform — has to round the part it keeps to this granularity, or
  * the next append lands mid-word. #samplebuffer_append checks it.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline int samplebuffer_align_units(const samplebuffer_t *buf)
 {
     int n = 1;
@@ -323,7 +323,7 @@ void samplebuffer_flush(samplebuffer_t *buf);
  * @preview
  * Wait for any in-flight async PI DMA into this buffer to complete.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void samplebuffer_dma_wait(samplebuffer_t *buf);
 
 /**

@@ -383,7 +383,7 @@ void rspq_overlay_register_static(rsp_ucode_t *overlay_ucode, uint32_t overlay_i
  *                              with overlay_source.
  * @param overlay_source        Overlay whose state will be shared.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rspq_overlay_share_state(rsp_ucode_t *overlay_dest, rsp_ucode_t *overlay_source);
 
 /**
@@ -758,7 +758,7 @@ rspq_syncpoint_t rspq_syncpoint_new(void);
  * @see #rspq_syncpoint_t
  * @see #rspq_syncpoint_new
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 rspq_syncpoint_t rspq_syncpoint_new_cb(void (*func)(void *), void *arg);
 
 /**
@@ -812,7 +812,7 @@ void rspq_syncpoint_wait(rspq_syncpoint_t sync_id);
  * 
  * @see #rdpq_call_deferred
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void rspq_call_deferred(void (*func)(void *), void *arg) {
     rspq_syncpoint_new_cb(func, arg);
     rspq_flush();
@@ -913,7 +913,7 @@ rspq_block_t* rspq_block_end(void);
  * @param ph the placeholder slot (RSPQ_BLOCK_PLACEHOLDER_0 - RSPQ_BLOCK_PLACEHOLDER_6)
  * @param ph_target block the placeholder should point to
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rspq_block_set_placeholder(
   rspq_block_t *ph,
   rspq_block_t *ph_target
@@ -970,7 +970,7 @@ void rspq_block_free(rspq_block_t *block);
  * #rspq_block_begin was called and before #rspq_block_end is called.
  * Use this function to determine whether a block is currently being recorded.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 static inline bool rspq_block_is_recording(void) {
     extern rspq_block_t *rspq_block;
     return rspq_block != NULL;
@@ -996,7 +996,7 @@ static inline bool rspq_block_is_recording(void) {
  * @param  cb   The callback function
  * @param  ctx  The context that will be passed to the callback
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rspq_block_atexit(void (*cb)(void*), void* ctx);
 
 /**
@@ -1008,7 +1008,7 @@ void rspq_block_atexit(void (*cb)(void*), void* ctx);
  *
  * @return A pointer to the newly created queue
  */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  rspq_queue_t* rspq_queue_create(void);
 
  /**
@@ -1024,7 +1024,7 @@ void rspq_block_atexit(void (*cb)(void*), void* ctx);
   * @param q         The queue to switch to, or NULL to switch back to default
   *                  command ring buffer.
   */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  void rspq_queue_switch(rspq_queue_t* q);
  
  /**
@@ -1037,7 +1037,7 @@ void rspq_block_atexit(void (*cb)(void*), void* ctx);
   *
   * @param q         The queue to execute
   */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  void rspq_queue_run(rspq_queue_t* q);
 
  /**
@@ -1054,7 +1054,7 @@ void rspq_block_atexit(void (*cb)(void*), void* ctx);
   *
   * @param q         The queue to clear
   */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  void rspq_queue_clear(rspq_queue_t* q);
  
  /**
@@ -1065,7 +1065,7 @@ void rspq_block_atexit(void (*cb)(void*), void* ctx);
   *
   * @param q Queue to destroy
   */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  void rspq_queue_destroy(rspq_queue_t* q);
  
 /**

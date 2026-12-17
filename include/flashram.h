@@ -116,7 +116,7 @@ typedef struct
  *                it is filled with the chip identity and layout.
  * @return true if FlashRAM is present, false otherwise.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool flashram_init(const pi_dom_timings_t* timings, flashram_info_t* info);
 
 /**
@@ -131,7 +131,7 @@ bool flashram_init(const pi_dom_timings_t* timings, flashram_info_t* info);
  * @param len    Number of bytes to read.
  * @return Number of bytes read (equal to @p len). Invalid arguments assert.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int flashram_read(void* dst, size_t offset, size_t len);
 
 /**
@@ -154,7 +154,7 @@ int flashram_read(void* dst, size_t offset, size_t len);
  * @return Number of bytes written, or a negative value if an erase/program fails
  *         on the hardware. Invalid arguments assert.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int flashram_write(const void* src, size_t offset, size_t len);
 
 #ifdef __cplusplus

@@ -240,7 +240,7 @@ typedef struct {
  *         usage
  * @return -1 on mount failure (errno will be set). Eg: corrupted FAT header
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int fat_mount(const char *prefix, const fat_disk_t* disk, int flags);
 
 /**
@@ -256,7 +256,7 @@ int fat_mount(const char *prefix, const fat_disk_t* disk, int flags);
  * @return 0 on success
  * @return -1 on failure (errno will be set)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int fat_unmount(int vol_id);
 
 #ifdef __cplusplus

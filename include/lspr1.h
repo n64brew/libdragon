@@ -40,7 +40,7 @@ extern "C" {
  * Refcounted; calling this increments the refcount and will require the
  * same number of #lspr1_close calls to fully unregister.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void lspr1_init(void);
 
 /**
@@ -51,7 +51,7 @@ void lspr1_init(void);
  * #sprite_load no longer recognizes BC1Q files and attempts to load them will
  * fail with an assertion.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void lspr1_close(void);
 
 #ifdef __cplusplus

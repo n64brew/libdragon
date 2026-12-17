@@ -322,7 +322,7 @@ uint64_t get_ticks(void);
  * @see #get_ticks
  * @see #get_system_ticks
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 uint64_t get_user_ticks(void);
 
 /**
@@ -338,7 +338,7 @@ uint64_t get_user_ticks(void);
  * @see #get_ticks
  * @see #get_user_ticks
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline uint64_t get_system_ticks(void) {
     extern uint64_t __acct_system_ticks;
     return __acct_system_ticks;
@@ -498,7 +498,7 @@ void inst_cache_hit_invalidate(volatile void *, unsigned long);
  * @param[in] length
  *            Length in bytes of the data pointed at by addr
  */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  void inst_cache_hit_fill(volatile void *, unsigned long);
  
  /**
@@ -564,11 +564,11 @@ void assert_memory_expanded(void);
 typedef struct {
     int total;          ///< Total heap size in bytes
     int used;           ///< Used heap size in bytes
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     int free;           ///< Free heap size in bytes @preview
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     int fragmented;     ///< Free bytes in malloc chunks that are not in the top chunk @preview
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     float fragmentation;///< Fragmentation factor, in range [0, 1] @preview
 } heap_stats_t;
 
@@ -644,7 +644,7 @@ void free_uncached(void *buf);
  *         NULL if the reallocation failed (in which case the old buffer is
  *         unchanged)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void *realloc_uncached(void *old_buf, size_t new_size);
 
 
@@ -698,7 +698,7 @@ reset_type_t sys_reset_type(void);
  * 
  * @return Address of the the ELF in PI space (ROM)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 pi_addr_t sys_elf_address(void);
 
 /**
@@ -724,7 +724,7 @@ typedef struct {
  * @param version               Pointer to the version structure to fill
  * @return true if the version information was successfully retrieved, false otherwise
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool sys_get_version(sys_version_t *version);
 
 /**
@@ -755,7 +755,7 @@ bool sys_get_version(sys_version_t *version);
  * @see #sys_hw_memset32
  * @see #sys_hw_memset64
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void* sys_hw_memset(void *ptr, uint8_t value, size_t len);
 
 /**
@@ -772,7 +772,7 @@ void* sys_hw_memset(void *ptr, uint8_t value, size_t len);
  * @param len           Length of the memory area in bytes
  * @return The same pointer passed to it
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void* sys_hw_memset16(void *ptr, uint16_t value, size_t len);
 
 /**
@@ -789,7 +789,7 @@ void* sys_hw_memset16(void *ptr, uint16_t value, size_t len);
  * @param len           Length of the memory area in bytes
  * @return The same pointer passed to it
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void* sys_hw_memset32(void *ptr, uint32_t value, size_t len);
 
 /**
@@ -806,7 +806,7 @@ void* sys_hw_memset32(void *ptr, uint32_t value, size_t len);
  * @param len           Length of the memory area in bytes
  * @return The same pointer passed to it
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void* sys_hw_memset64(void *ptr, uint64_t value, size_t len);
 
 /** @cond */

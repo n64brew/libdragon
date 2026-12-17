@@ -104,7 +104,7 @@ void audio_init(const int frequency, float latency);
  * @param[in] nsamples
  *            Granularity in stereo samples; must be a positive multiple of 16
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void audio_set_buffer_granularity(int nsamples);
 
 /**
@@ -181,7 +181,7 @@ int audio_get_buffer_length();
  * @return Number of buffers configured by #audio_init, or zero if the
  *         audio subsystem is not initialized
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int audio_get_num_buffers(void);
 
 /**
@@ -196,7 +196,7 @@ int audio_get_num_buffers(void);
  * @return Number of currently full buffers, or zero if the audio subsystem
  *         is not initialized
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int audio_get_queued_buffers(void);
 
 

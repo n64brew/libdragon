@@ -154,7 +154,7 @@ void *asset_load(const char *fn, int *sz);
  *                  asset is not compressed.
  * @return          Allocated buffer filled with the uncompressed asset content
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void* asset_loadf(FILE *f, int *sz);
 
 
@@ -203,7 +203,7 @@ void* asset_loadf(FILE *f, int *sz);
   *               In this case, *buf_size is changed to contain the minimum size
   *               that is required to load this asset.
   */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool asset_loadf_into(FILE *f, int *sz, void *buf, int *buf_size);
 
 /**

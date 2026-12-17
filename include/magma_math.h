@@ -22,7 +22,7 @@ extern "C" {
  * The resulting view space coordinate system is right handed, with positive X pointing right,
  * positive Y pointing up, and positive Z pointing towards the camera (out of the screen).
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mg_mat4_perspective(fm_mat4_t *out, float fovy, float aspect, float z_near, float z_far);
 
 /**
@@ -32,7 +32,7 @@ void mg_mat4_perspective(fm_mat4_t *out, float fovy, float aspect, float z_near,
  * The resulting view space coordinate system is right handed, with positive X pointing right,
  * positive Y pointing up, and positive Z pointing towards the camera (out of the screen).
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mg_mat4_ortho(fm_mat4_t *out, float l, float r, float b, float t, float n, float f);
 
 #ifdef __cplusplus

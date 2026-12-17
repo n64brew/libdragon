@@ -38,7 +38,7 @@ typedef struct kqueue_s kqueue_t;
  * 
  * @return A pointer to the queue structure created
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 kqueue_t *kqueue_new(int size);
 
 /**
@@ -50,7 +50,7 @@ kqueue_t *kqueue_new(int size);
  * 
  * @param[in] queue 	Pointer to the queue structure
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kqueue_destroy(kqueue_t *queue);
 
 /**
@@ -63,7 +63,7 @@ void kqueue_destroy(kqueue_t *queue);
  * @param[in] queue 	Pointer to the queue structure
  * @param[in] element 	Pointer to the element to add
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kqueue_put(kqueue_t *queue, void *element);
 
 /**
@@ -75,7 +75,7 @@ void kqueue_put(kqueue_t *queue, void *element);
  *
  * @return true if the element was added to the queue, false otherwise
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool kqueue_try_put_isr(kqueue_t *queue, void *element);
 
 /**
@@ -92,7 +92,7 @@ bool kqueue_try_put_isr(kqueue_t *queue, void *element);
  *
  * @return true if the element was added to the queue, false on timeout
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool kqueue_try_put(kqueue_t *queue, void *element, uint32_t ticks);
 
 /**
@@ -106,7 +106,7 @@ bool kqueue_try_put(kqueue_t *queue, void *element, uint32_t ticks);
  * 
  * @return Pointer to the element removed
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void *kqueue_get(kqueue_t *queue);
 
 /**
@@ -123,7 +123,7 @@ void *kqueue_get(kqueue_t *queue);
  *
  * @return true if the element was fetched from queue, false on timeout
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool kqueue_try_get(kqueue_t *queue, void **element, uint32_t ticks);
 
 /**
@@ -134,7 +134,7 @@ bool kqueue_try_get(kqueue_t *queue, void **element, uint32_t ticks);
  * 
  * @return The number of elements in the queue
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int kqueue_count(kqueue_t *queue);
 
 /**
@@ -145,7 +145,7 @@ int kqueue_count(kqueue_t *queue);
  * 
  * @return The size of the queue
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int kqueue_size(kqueue_t *queue);
 
 /**
@@ -156,7 +156,7 @@ int kqueue_size(kqueue_t *queue);
  * 
  * @return true if the queue is empty, false otherwise
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool kqueue_empty(kqueue_t *queue);
 
 /**
@@ -167,7 +167,7 @@ bool kqueue_empty(kqueue_t *queue);
  * 
  * @return true if the queue is full, false otherwise
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool kqueue_full(kqueue_t *queue);
 
 /**
@@ -178,7 +178,7 @@ bool kqueue_full(kqueue_t *queue);
  * 
  * @return Element at the head of the queue, or NULL if the queue is empty
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void *kqueue_peek(kqueue_t *queue);
 
 #ifdef __cplusplus

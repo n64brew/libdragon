@@ -44,7 +44,7 @@ extern "C" {
  * Refcounted; calling this increments the refcount and will require the
  * same number of #lspr3_close calls to fully unregister.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void lspr3_init(void);
 
 /**
@@ -55,7 +55,7 @@ void lspr3_init(void);
  * #sprite_load no longer recognizes H264I files and attempts to load them will
  * fail with an assertion.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void lspr3_close(void);
 
 #ifdef __cplusplus

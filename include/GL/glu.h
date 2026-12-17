@@ -8,7 +8,7 @@
 #define __RDK_GLU_H
 
 #include "preview.h"
-LIBDRAGON_PREVIEW_HEADER
+RDK_PREVIEW_HEADER
 
 #ifdef __cplusplus
 extern "C" {

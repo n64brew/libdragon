@@ -477,7 +477,7 @@ extern const vi_timing_preset_t VI_TIMING_PAL60;
  * 
  * To show a first image, call #vi_show.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_init(void);
 
 /** 
@@ -489,7 +489,7 @@ void vi_init(void);
  * 
  * After calling this function, also video interrupts will be disabled.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_close(void);
 
 /**
@@ -507,7 +507,7 @@ void vi_close(void);
  * * VI turned on, but display is forcibly blanked (see #vi_blank)
  * * VBlank interrupts are active
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_reset(void);
 
 /** 
@@ -534,7 +534,7 @@ void vi_reset(void);
  * @param reg               Register to read
  * @return                  Current value of the register (or pending value if any)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline uint32_t vi_read(volatile uint32_t *reg) {
     return __vi_cfg[reg - VI_REGISTERS];
 }
@@ -554,7 +554,7 @@ inline uint32_t vi_read(volatile uint32_t *reg) {
  * @see #vi_write
  * @see #vi_write_begin
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_write_masked(volatile uint32_t *reg, uint32_t wmask, uint32_t value);
 
 /**
@@ -576,7 +576,7 @@ void vi_write_masked(volatile uint32_t *reg, uint32_t wmask, uint32_t value);
  * @see #vi_write_begin
  * @see #vi_write_masked
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void vi_write(volatile uint32_t *reg, uint32_t value)
 {
     vi_write_masked(reg, 0xFFFFFFFF, value);
@@ -592,7 +592,7 @@ inline void vi_write(volatile uint32_t *reg, uint32_t value)
  * 
  * @see #vi_write_end
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_write_begin(void);
 
 /**
@@ -608,7 +608,7 @@ void vi_write_begin(void);
  * 
  * @see #vi_write_begin
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_write_end(void);
 
 /**
@@ -620,7 +620,7 @@ void vi_write_end(void);
  * 
  * If the VI is not active, this function will return immediately.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_wait_vblank(void);
 
 /**
@@ -630,7 +630,7 @@ void vi_wait_vblank(void);
  * @param verbose      Verbosity mode of dump
  *                     0=just hex values, 1=decoded values
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_debug_dump(int verbose);
 
 /**
@@ -653,7 +653,7 @@ void vi_debug_dump(int verbose);
  * @see #vi_set_origin
  * @see #vi_uninstall_vblank_handler
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_install_vblank_handler(void (*handler)(void *), void *arg);
 
 /**
@@ -669,7 +669,7 @@ void vi_install_vblank_handler(void (*handler)(void *), void *arg);
  * 
  * @see #vi_install_vblank_handler
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_uninstall_vblank_handler(void (*handler)(void *), void *arg);
 
 /**
@@ -688,7 +688,7 @@ void vi_uninstall_vblank_handler(void (*handler)(void *), void *arg);
  * @param reg           Register to stabilize
  * @param enable        Whether to enable or disable the stabilization
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_stabilize(volatile uint32_t *reg, bool enable);
 
 /**
@@ -708,7 +708,7 @@ void vi_stabilize(volatile uint32_t *reg, bool enable);
  * 
  * @param blank         Whether to enable or disable blanking mode
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_blank(bool blank);
 
 /**
@@ -728,7 +728,7 @@ void vi_blank(bool blank);
  * @param preset        Timing preset to apply
  * 
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_set_timing_preset(const vi_timing_preset_t *preset);
 
 /** @} */
@@ -753,7 +753,7 @@ void vi_set_timing_preset(const vi_timing_preset_t *preset);
  * 
  * @return Refresh rate in Hz (frames per second)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 float vi_get_refresh_rate(void);
 
 /**
@@ -788,7 +788,7 @@ float vi_get_refresh_rate(void);
  * @see #vi_set_output
  * @see #vi_move_output
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_get_output(int *x0, int *y0, int *x1, int *y1);
 
 /**
@@ -811,7 +811,7 @@ void vi_get_output(int *x0, int *y0, int *x1, int *y1);
  * @param[out] x1       Maximum X coordinate that can be used for output (exclusive)
  * @param[out] y1       Maximum Y coordinate that can be used for output (exclusive)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_get_output_bounds(int *x0, int *y0, int *x1, int *y1);
 
 /**
@@ -837,7 +837,7 @@ void vi_get_output_bounds(int *x0, int *y0, int *x1, int *y1);
  * @return                      Size of the borders in the output area, with
  *                              respect to the default output area.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 vi_borders_t vi_get_borders(void);
 
 /**
@@ -860,7 +860,7 @@ vi_borders_t vi_get_borders(void);
  * @param[out] field            Field number (0 or 1) in interlaced mode (undefined in progressive mode)
  * @return                      Current scanline (always an even number)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline int vi_get_scanline(int *field) {
     uint32_t v_current = *VI_V_CURRENT;
     if (field) *field = v_current & 1;
@@ -905,7 +905,7 @@ inline int vi_get_scanline(int *field) {
  * @see #vi_set_xscale
  * @see #vi_set_yscale
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_set_origin(void *buffer, int pixel_stride, int bpp);
 
 /**
@@ -914,7 +914,7 @@ void vi_set_origin(void *buffer, int pixel_stride, int bpp);
  * 
  * @return Bit depth of the current framebuffer (16 or 32), or 0 if VI is disabled
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int vi_get_bpp(void);
 
 /**
@@ -932,7 +932,7 @@ int vi_get_bpp(void);
  * 
  * @ßee #vi_set_xscale_factor
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_set_xscale(float fb_width);
 
 /**
@@ -945,7 +945,7 @@ void vi_set_xscale(float fb_width);
  *  
  * @param fb_height      Height of the framebuffer in pixels
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_set_yscale(float fb_height);
 
 /**
@@ -964,7 +964,7 @@ void vi_set_yscale(float fb_height);
  * 
  * @see #vi_set_xscale
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_set_xscale_factor(float xfactor);
 
 /**
@@ -978,7 +978,7 @@ void vi_set_xscale_factor(float xfactor);
  * 
  * @param yfactor        Horizontal scale factor to set
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_set_yscale_factor(float yfactor);
 
 /**
@@ -988,7 +988,7 @@ void vi_set_yscale_factor(float yfactor);
  * @param interlaced     If true, the VI will display the framebuffer in
  *                       interlaced mode.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_set_interlaced(bool interlaced);
 
 /** 
@@ -1000,7 +1000,7 @@ void vi_set_interlaced(bool interlaced);
  * 
  * @param aa_mode       AA mode to set
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_set_aa_mode(vi_aa_mode_t aa_mode);
 
 /**
@@ -1008,7 +1008,7 @@ void vi_set_aa_mode(vi_aa_mode_t aa_mode);
  * @preview
  * @return the current AA mode
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 vi_aa_mode_t vi_get_aa_mode(void);
 
 /**
@@ -1025,7 +1025,7 @@ vi_aa_mode_t vi_get_aa_mode(void);
  * 
  * @param divot         If true, the divot filter will be enabled
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_set_divot(bool divot);
 
 /**
@@ -1043,7 +1043,7 @@ void vi_set_divot(bool divot);
  * @note Dedithering is not compatible with all AA filters. In particular, it
  *       only works with #VI_AA_MODE_NONE and #VI_AA_MODE_RESAMPLE_FETCH_ALWAYS.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_set_dedither(bool dedither);
 
 /**
@@ -1051,7 +1051,7 @@ void vi_set_dedither(bool dedither);
  * @preview
  * @return true if dedithering is enabled
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool vi_get_dedither(void);
 
 /**
@@ -1074,7 +1074,7 @@ bool vi_get_dedither(void);
  * 
  * @param gamma         Gamma correction mode to set
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_set_gamma(vi_gamma_t gamma);
 
 /**
@@ -1094,7 +1094,7 @@ void vi_set_gamma(vi_gamma_t gamma);
  * @param x1        Horizontal end of the output area (exclusive)
  * @param y1        Vertical end of the output area (exclusive)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_set_output(int x0, int y0, int x1, int y1);
 
 /**
@@ -1121,7 +1121,7 @@ void vi_set_output(int x0, int y0, int x1, int y1);
  * @see #vi_get_output
  * @see #vi_scroll_output
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_move_output(int x, int y);
 
 /**
@@ -1140,7 +1140,7 @@ void vi_move_output(int x, int y);
  * @see #vi_move_output
  * @see #vi_get_output_bounds
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_scroll_output(int deltax, int deltay);
 
 /**
@@ -1166,7 +1166,7 @@ void vi_scroll_output(int deltax, int deltay);
  *                          like #VI_CRT_MARGIN to get a good CRT default.
  * @return                  The requested border settings
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 vi_borders_t vi_calc_borders(float aspect_ratio, float overscan_margin);
 
 /**
@@ -1178,7 +1178,7 @@ vi_borders_t vi_calc_borders(float aspect_ratio, float overscan_margin);
  *
  * @return The current display aspect ratio (e.g. 4.0f/3.0f, 16.0f/9.0f)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 float vi_get_aspect_ratio(void);
 
 /**
@@ -1192,7 +1192,7 @@ float vi_get_aspect_ratio(void);
  * 
  * @param b                 Size of the borders to apply
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_set_borders(vi_borders_t b);
 
 /**
@@ -1211,7 +1211,7 @@ void vi_set_borders(vi_borders_t b);
  * 
  * @param fb      Surface to show
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void vi_show(surface_t *fb);
 
 /** @} */

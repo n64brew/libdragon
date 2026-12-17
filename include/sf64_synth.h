@@ -48,7 +48,7 @@ typedef struct sf64_synth_s sf64_synth_t;
  * CC120 All Sound Off, CC121 Reset All Controllers, CC123 All Notes Off.
  * #midi_target_ops_t::system_reset handles GM1 System On.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 midi_target_t *sf64_synth_midi_target(sf64_synth_t *synth);
 
 /**
@@ -64,7 +64,7 @@ midi_target_t *sf64_synth_midi_target(sf64_synth_t *synth);
  * @param bank   Bank returned by #sf64_load
  * @return       New synthesizer
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 sf64_synth_t *sf64_synth_create(sf64_bank_t *bank);
 
 /**
@@ -77,7 +77,7 @@ sf64_synth_t *sf64_synth_create(sf64_bank_t *bank);
  * @param synth  Synthesizer
  * @param mode   Desired mode
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void sf64_synth_set_mode(sf64_synth_t *synth, sf64_synth_mode_t mode);
 
 /**
@@ -86,7 +86,7 @@ void sf64_synth_set_mode(sf64_synth_t *synth, sf64_synth_mode_t mode);
  *
  * @param synth  Synthesizer
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 sf64_synth_mode_t sf64_synth_get_mode(sf64_synth_t *synth);
 
 /**
@@ -97,7 +97,7 @@ sf64_synth_mode_t sf64_synth_get_mode(sf64_synth_t *synth);
  *
  * @param synth  Synthesizer returned by #sf64_synth_create
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void sf64_synth_close(sf64_synth_t *synth);
 
 /**
@@ -115,7 +115,7 @@ void sf64_synth_close(sf64_synth_t *synth);
  * @param num_channels    Number of channels to reserve (`>= 1`)
  * @param priority        Base stealing priority for this synth's voices
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void sf64_synth_set_channels(sf64_synth_t *synth, int first_channel,
 	int num_channels, int priority);
 
@@ -131,7 +131,7 @@ void sf64_synth_set_channels(sf64_synth_t *synth, int first_channel,
  * @param program        MIDI program (0–127)
  * @return               true if the preset exists in the bank
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool sf64_synth_set_program(sf64_synth_t *synth, int midi_channel,
 	int bank, int program);
 
@@ -145,7 +145,7 @@ bool sf64_synth_set_program(sf64_synth_t *synth, int midi_channel,
  * @param midi_channel   MIDI channel (0–15)
  * @param volume         Volume (0–127)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void sf64_synth_set_volume(sf64_synth_t *synth, int midi_channel, int volume);
 
 /**
@@ -159,7 +159,7 @@ void sf64_synth_set_volume(sf64_synth_t *synth, int midi_channel, int volume);
  * @param midi_channel   MIDI channel (0–15)
  * @param mute           true to mute, false to unmute
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void sf64_synth_mute_channel(sf64_synth_t *synth, int midi_channel, bool mute);
 
 /**
@@ -172,7 +172,7 @@ void sf64_synth_mute_channel(sf64_synth_t *synth, int midi_channel, bool mute);
  * @param midi_channel   MIDI channel (0–15)
  * @param expression     Expression (0–127)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void sf64_synth_set_expression(sf64_synth_t *synth, int midi_channel, int expression);
 
 /**
@@ -185,7 +185,7 @@ void sf64_synth_set_expression(sf64_synth_t *synth, int midi_channel, int expres
  * @param midi_channel   MIDI channel (0–15)
  * @param pan            Pan (0–127)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void sf64_synth_set_pan(sf64_synth_t *synth, int midi_channel, int pan);
 
 /**
@@ -199,7 +199,7 @@ void sf64_synth_set_pan(sf64_synth_t *synth, int midi_channel, int pan);
  * @param midi_channel   MIDI channel (0–15)
  * @param pitch_bend     14-bit bend value
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void sf64_synth_set_pitch_bend(sf64_synth_t *synth, int midi_channel, int pitch_bend);
 
 /**
@@ -213,7 +213,7 @@ void sf64_synth_set_pitch_bend(sf64_synth_t *synth, int midi_channel, int pitch_
  * @param midi_channel   MIDI channel (0–15)
  * @param value          Pedal value (0–127)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void sf64_synth_set_sustain(sf64_synth_t *synth, int midi_channel, int value);
 
 /**
@@ -233,7 +233,7 @@ void sf64_synth_set_sustain(sf64_synth_t *synth, int midi_channel, int value);
  * @param velocity       MIDI velocity (1–127; 0 = note-off)
  * @return               Note identity (`> 0`) if at least one voice started, else 0
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 uint32_t sf64_synth_note_on(sf64_synth_t *synth, int midi_channel,
 	int key, int velocity);
 
@@ -250,7 +250,7 @@ uint32_t sf64_synth_note_on(sf64_synth_t *synth, int midi_channel,
  * @param midi_channel   MIDI channel (0–15)
  * @param key            MIDI key that should be released
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void sf64_synth_note_off(sf64_synth_t *synth, int midi_channel, int key);
 
 /**
@@ -266,7 +266,7 @@ void sf64_synth_note_off(sf64_synth_t *synth, int midi_channel, int key);
  * @return             Samples until the next scheduled change, or `< 0`
  *                     if nothing is pending
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int sf64_synth_process(sf64_synth_t *synth, int num_samples);
 
 #ifdef __cplusplus

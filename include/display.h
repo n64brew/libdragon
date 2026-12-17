@@ -134,7 +134,7 @@ typedef struct {
      * For instance, to display the framebuffer as letterboxed 16:9, specify
      * `16.0f / 9.0f` (aka `1.777777777f`) here.
      */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     float aspect_ratio;
     /**
      * @brief Add a margin to the display output to compensate for the TV overscan.
@@ -155,7 +155,7 @@ typedef struct {
      * #VI_CRT_MARGIN (which is 0.05, aka 5%) is the suggested value you can
      * use for this field
      */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     float overscan_margin;
 } resolution_t;
 
@@ -341,7 +341,7 @@ void display_init( resolution_t res, bitdepth_t bit, uint32_t num_buffers, gamma
  * @param[in] gamma  Requested gamma setting
  * @param[in] filters  Requested display filtering options
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void display_change( resolution_t res, bitdepth_t bit, uint32_t num_buffers, gamma_t gamma, filter_options_t filters );
 
 /**
@@ -404,7 +404,7 @@ void display_show(surface_t* surf);
  *
  * @return The Z-buffer surface
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 surface_t* display_get_zbuf(void);
 
 /**
@@ -438,7 +438,7 @@ uint32_t display_get_num_buffers(void);
  * 
  * @return Refresh rate in Hz (frames per second)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 float display_get_refresh_rate(void);
 
 /**
@@ -462,7 +462,7 @@ float display_get_fps(void);
  * 
  * @return Time elapsed since the last complete frame (in seconds)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 float display_get_delta_time(void);
 
 /**
@@ -477,14 +477,14 @@ float display_get_delta_time(void);
  *
  * @param fps           The maximum number of frames per second to render (fractionals allowed)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void display_set_fps_limit(float fps);
 
 /**
  * @brief Returns a surface that points to the framebuffer currently being shown on screen.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 surface_t display_get_current_framebuffer(void);
 
 /** @cond */

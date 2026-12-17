@@ -53,7 +53,7 @@ extern "C" {
  * @return              Number of bytes read, or negative value in case of error
  *                      (errno will be set).
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int cpak_read(joypad_port_t port, uint8_t bank, uint16_t address, void *buffer, size_t len);
 
 /**
@@ -86,7 +86,7 @@ int cpak_read(joypad_port_t port, uint8_t bank, uint16_t address, void *buffer, 
  * @return              Number of bytes written, or negative value in case of error
  *                      (errno will be set).
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int cpak_write(joypad_port_t port, uint8_t bank, uint16_t address, const void *buffer, size_t len);
 
 /**
@@ -107,7 +107,7 @@ int cpak_write(joypad_port_t port, uint8_t bank, uint16_t address, const void *b
  * @param port          Joypad port to check
  * @return true         if the controller pak supports bankswitching, false otherwise
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool cpak_supports_bankswitching(joypad_port_t port);
 
 /**
@@ -135,7 +135,7 @@ bool cpak_supports_bankswitching(joypad_port_t port);
  * @param port      Joypad port to check
  * @return          Number of banks found, or negative value in case of error
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int cpak_probe_banks(joypad_port_t port);
 
 #ifdef __cplusplus

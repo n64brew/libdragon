@@ -14,7 +14,7 @@
   * @brief Detect if the running system is an Analogue3D
   * @preview
   */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  bool a3d_detect(void);
 
  #endif

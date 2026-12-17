@@ -48,7 +48,7 @@ typedef struct {
  * 
  * @return The wait object
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 kirq_wait_t kirq_begin_wait_sp(void);
 
 /**
@@ -57,7 +57,7 @@ kirq_wait_t kirq_begin_wait_sp(void);
  * 
  * @return The wait object
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 kirq_wait_t kirq_begin_wait_dp(void);
 
 /**
@@ -66,7 +66,7 @@ kirq_wait_t kirq_begin_wait_dp(void);
  * 
  * @return The wait object
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 kirq_wait_t kirq_begin_wait_si(void);
 
 /**
@@ -75,7 +75,7 @@ kirq_wait_t kirq_begin_wait_si(void);
  * 
  * @return The wait object
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 kirq_wait_t kirq_begin_wait_ai(void);
 
 /**
@@ -84,7 +84,7 @@ kirq_wait_t kirq_begin_wait_ai(void);
  * 
  * @return The wait object
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 kirq_wait_t kirq_begin_wait_vi(void);
 
 /**
@@ -93,7 +93,7 @@ kirq_wait_t kirq_begin_wait_vi(void);
  * 
  * @return The wait object
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 kirq_wait_t kirq_begin_wait_pi(void);
 
 /**
@@ -107,7 +107,7 @@ kirq_wait_t kirq_begin_wait_pi(void);
  * 
  * @param wait 
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kirq_wait(kirq_wait_t *wait);
 
 #ifdef __cplusplus

@@ -206,7 +206,7 @@ void rdpq_detach_cb(void (*cb)(void*), void *arg);
  * 
  * @see #rdpq_attach
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 const surface_t* rdpq_get_attached(void);
 
 #ifdef __cplusplus
