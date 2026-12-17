@@ -5,8 +5,8 @@
              DataType macros
     *********************************/
     
-    // UNCOMMENT THE #DEFINE IF USING LIBDRAGON
-    #define LIBDRAGON
+    // UNCOMMENT THE #DEFINE IF USING RDK
+    #define RDK
     
     // Settings
     #define USE_OSRAW          0           // Use if you're doing USB operations without the PI Manager (libultra only)
