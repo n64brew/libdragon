@@ -21,7 +21,7 @@ SECTIONS {
         KEEP(*(.banner))
         build/ipl3.o       (.text .text.* .data .rodata .rodata.*)
         build/rdram.o      (.text .text.* .data .rodata .rodata.*)
-        build/minidragon.o (.text .text.* .data .rodata .rodata.*)
+        build/minirdk.o (.text .text.* .data .rodata .rodata.*)
         build/entropy.o    (.text .text.* .data .rodata .rodata.*)
     } > dmem
 

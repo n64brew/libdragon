@@ -21,7 +21,7 @@
  *  * Finalize the entropy accumulator and store it in the boot flags.
  */
 #include "loader.h"
-#include "minidragon.h"
+#include "minirdk.h"
 #include "debug.h"
 #include <stdbool.h>
 

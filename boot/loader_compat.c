@@ -7,7 +7,7 @@
  * the loader, which is responsible for loading a flat binary from a fixed
  * ROM address.
  */
-#include "minidragon.h"
+#include "minirdk.h"
 #include "loader.h"
 
 __attribute__((far, noreturn))

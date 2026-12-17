@@ -72,7 +72,7 @@
 
 #include <stdint.h>
 #include <stdbool.h>
-#include "minidragon.h"
+#include "minirdk.h"
 #include "debug.h"
 #include "rdram.h"
 #include "entropy.h"
