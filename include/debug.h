@@ -71,7 +71,7 @@ extern "C" {
  * When this feature is activated, and assuming a SD card is
  * inserted into the cartridge slot and its read-only physical
  * switch is disabled, RDK will write the logging stream
- * to a file called "libdragon.log" on the root of the card.
+ * to a file called "rdk.log" on the root of the card.
  * If the file already exists, logging will be appended to it.
  *
  * The SD card must be formatted in either FAT16, FAT32 or ExFat.
@@ -194,7 +194,7 @@ extern "C" {
 		if (features & DEBUG_FEATURE_FILE_SD)
 			ok = debug_init_sdfs("sd:/", -1) || ok;
 		if (features & DEBUG_FEATURE_LOG_SD)
-			ok = debug_init_sdlog("sd:/libdragon.log", "a");
+			ok = debug_init_sdlog("sd:/rdk.log", "a");
 		return ok;
 	}
 
