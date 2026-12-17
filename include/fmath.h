@@ -7,7 +7,7 @@
 
 /**
  * @defgroup fastmath Fast math routines
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Fast math routines, optimized for 3D graphics calculations
  *
  * This module collects mathematical functions operating a single-precision

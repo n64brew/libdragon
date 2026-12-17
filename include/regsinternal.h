@@ -11,7 +11,7 @@
 
 /**
  * @defgroup lowlevel Low Level Hardware Interfaces
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Low level hardware interface descriptions and functionality
  *
  * The low level hardware interfaces handle several functions in the N64 that

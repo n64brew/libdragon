@@ -11,7 +11,7 @@
 
 /**
  * @defgroup asset Asset Subsystem
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Interfaces for loading assets from ROM or other supports
  * 
  * The asset subsystem is in charge of loading assets. Typically, assets

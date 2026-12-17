@@ -16,7 +16,7 @@
 
 /**
  * @defgroup audio Audio Subsystem
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Interface to the N64 audio hardware.
  *
  * The audio subsystem handles queueing up chunks of audio data for

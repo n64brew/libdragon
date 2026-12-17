@@ -16,7 +16,7 @@
 
 /**
  * @defgroup controller Controller Subsystem
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Controller and accessory interface.
  * 
  * @deprecated This module is now deprecated.

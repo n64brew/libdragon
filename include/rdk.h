@@ -3,13 +3,13 @@
  * @author Jennifer Taylor <dragonminded@dragonminded.com>
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @brief Main include file for programs seeking to link against RDK
- * @ingroup libdragon
+ * @ingroup rdk
  */
 #ifndef __RDK_RDK_H
 #define __RDK_RDK_H
 
 /**
- * @defgroup libdragon libdragon
+ * @defgroup rdk rdk
  * @brief Low level runtime for homebrew development on the N64 platform.
  *
  * The Reality Development Kit (RDK) handles the hardware interfaces to the various systems in the N64.

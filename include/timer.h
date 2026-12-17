@@ -13,7 +13,7 @@
 
 /**
  * @defgroup timer Timer Subsystem
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Interface to the timer module in the MIPS r4300 processor.
  *
  * The timer subsystem allows code to receive a callback after a specified

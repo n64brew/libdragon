@@ -21,7 +21,7 @@ extern "C" {
 
 /**
  * @defgroup kernel Multi-threading kernel
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief A multi-threading kernel that can be used by RDK applications.
  *
  * This module implements a hybrid cooperative/preemptive multi-threaded

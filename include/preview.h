@@ -6,7 +6,7 @@
 
 /**
  * @defgroup preview Preview APIs
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Preview APIs may change without notice
  *
  * RDK's APIs are either stable or preview.

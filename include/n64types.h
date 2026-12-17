@@ -2,7 +2,7 @@
  * @file n64types.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @brief Custom types used by RDK
- * @ingroup libdragon
+ * @ingroup rdk
  */
 
 #ifndef __RDK_N64TYPES_H

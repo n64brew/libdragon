@@ -58,7 +58,7 @@
 
 /**
  * @defgroup display Display Subsystem
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Video interface system for configuring video output modes and displaying rendered
  *        graphics.
  *

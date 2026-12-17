@@ -13,7 +13,7 @@
 
 /**
  * @defgroup peripherals Peripherals subsystem
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Management of serial peripherals, reachable through Joybus
  * 
  * This module contains higher-level routine to access different peripherals

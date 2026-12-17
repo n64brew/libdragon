@@ -12,7 +12,7 @@
 
 /**
  * @defgroup ique iQue-specific hardware interfaces
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Hardware interfaces and libraries specific for the iQue Player
  * 
  * This module contains both lower-level hardware interfaces and higher-level

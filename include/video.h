@@ -45,7 +45,7 @@
 
 /**
  * @defgroup video Video Subsystem
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Compressed video playback libraries (for FMVs, etc.)
  * 
  * This group contains modules to play compressed video files, such as
