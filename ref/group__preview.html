@@ -113,13 +113,13 @@ Files</h2></td></tr>
 <ul>
 <li><a class="el" href="preview_8h.html#abd1dd150533350bdb28bb6d1fcd74d9b" title="Gate a whole header when preview APIs are disabled.">LIBDRAGON_PREVIEW_HEADER</a> locks a whole header. This is only meant for the few headers that the user is expected to include explicitly (eg: GL/gl.h).</li>
 <li><a class="el" href="preview_8h.html#ab1912250c8ac23a2fa1af9360cb533bd" title="Mark a function as preview.">LIBDRAGON_PREVIEW_API</a> locks a function.</li>
-<li><a class="el" href="preview_8h.html#a572abc74ab231c6e09d820743458e033" title="Mark a field, enumerator or global as preview.">LIBDRAGON_PREVIEW_SYM</a> locks non-function declarations. Most headers are pulled in by <a class="el" href="libdragon_8h.html" title="Main include file for programs seeking to link against libdragon.">libdragon.h</a>, so they must stay includable even in stable projects.</li>
+<li><a class="el" href="preview_8h.html#a572abc74ab231c6e09d820743458e033" title="Mark a field, enumerator or global as preview.">LIBDRAGON_PREVIEW_SYM</a> locks non-function declarations. Most headers are pulled in by <a class="el" href="rdk_8h.html" title="Main include file for programs seeking to link against RDK.">rdk.h</a>, so they must stay includable even in stable projects.</li>
 </ul>
 <dl class="section note"><dt>Note</dt><dd>libdragon itself is always built with preview enabled, so a single libdragon.a serves both stable and preview projects. This means that a preview API must never change the layout of a type, the body of an inline function or the value of a macro that stable code can also see, otherwise the library and the project would silently disagree on the ABI. Stable and preview builds must only differ in <em>which</em> declarations are usable, never in <em>how</em> they are defined. For the same reason, a preview type must never appear in a stable structure nor in the signature of a stable function, as that would make the stable API unstable as well. New fields on a stable struct must stay in the layout for everyone and be locked with <a class="el" href="preview_8h.html#a572abc74ab231c6e09d820743458e033" title="Mark a field, enumerator or global as preview.">LIBDRAGON_PREVIEW_SYM</a>: hiding them behind "#if" would change <code>sizeof</code> between the library and a stable project. </dd></dl>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Dec 15 2026 23:53:25 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
+Generated on Thu Dec 17 2026 15:46:41 for libdragon by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.12.0
 </small></address>
 </div><!-- doc-content -->
 </body>
