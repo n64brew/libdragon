@@ -5,12 +5,12 @@
  * @ingroup lowlevel
  * 
  * This file allows multiple clients to access and use the FatFs library 
- * within libdragon for different scopes.
+ * within RDK for different scopes.
  * 
  * FatFs is a generic FAT filesystem module for small embedded systems,
  * written by ChaN. It is available at http://elm-chan.org/fsw/ff/00index_e.html.
  * 
- * FatFs is currently used by libdragon for a single use case: to implement
+ * FatFs is currently used by RDK for a single use case: to implement
  * access to the SD card in flashcarts. This access is currently implemented
  * by the debug library (debug.h), initialized via #debug_init_sdfs.
  * 

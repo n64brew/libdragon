@@ -1,5 +1,5 @@
 /******************************************************************************/
-/*  Adapted for use with libdragon - https://github.com/devwizard64/libcart   */
+/*  Adapted for use with RDK - https://github.com/devwizard64/libcart   */
 /******************************************************************************/
 
 #include <string.h>

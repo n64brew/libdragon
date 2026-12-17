@@ -1,5 +1,5 @@
 ############################################################
-# Libdragon interrupt handler
+# RDK interrupt handler
 #
 # It is not reentrant, so interrupts are disabled for the duration.
 # Safe for doing most things, including FPU operations, within handlers.

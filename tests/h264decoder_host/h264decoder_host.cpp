@@ -1,8 +1,8 @@
 /*
-    h264decoder_host: host H.264 decoder validation tool for Libdragon
+    h264decoder_host: host H.264 decoder validation tool for RDK
     Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the RDK SDK.
 
     This is free and unencumbered software released into the public domain.
     For more information, please refer to <http://unlicense.org/>
@@ -10,7 +10,7 @@
 /*
 
     This tool accepts a H.264 raw bitstream and decodes it using the PC version
-    of libdragon H.264 decoder. Then, it reencodes it in MP4 format using ffmpeg.
+    of RDK H.264 decoder. Then, it reencodes it in MP4 format using ffmpeg.
 
     The goal of this tool is to test the H.264 decoder in the PC, for debugging
     purposes. If eg. this tool correctly decodes a video, but N64 fails to,

@@ -52,18 +52,18 @@ filesystem/test_dir:
 
 
 $(BUILD_DIR)/testrom.elf: $(BUILD_DIR)/testrom.o $(OBJS) $(MAIN_ELF_EXTERNS) $(ASSETS)
-testrom.z64: N64_ROM_TITLE="Libdragon Test ROM"
+testrom.z64: N64_ROM_TITLE="RDK Test ROM"
 testrom.z64: $(BUILD_DIR)/testrom.dfs $(BUILD_DIR)/testrom.msym
 
 $(BUILD_DIR)/testrom_emu.elf: $(BUILD_DIR)/testrom_emu.o $(OBJS) $(MAIN_ELF_EXTERNS) $(ASSETS)
-testrom_emu.z64: N64_ROM_TITLE="Libdragon Test ROM"
+testrom_emu.z64: N64_ROM_TITLE="RDK Test ROM"
 testrom_emu.z64: $(BUILD_DIR)/testrom.dfs $(BUILD_DIR)/testrom_emu.msym
 
 $(BUILD_DIR)/testrom_h264.elf: $(BUILD_DIR)/test_h264.o
-testrom_emu.z64: N64_ROM_TITLE="Libdragon H264 Test"
+testrom_emu.z64: N64_ROM_TITLE="RDK H264 Test"
 
 $(BUILD_DIR)/testrom_wav64.elf: $(BUILD_DIR)/test_wav64.o
-testrom_wav64.z64: N64_ROM_TITLE="Libdragon WAV64 Test"
+testrom_wav64.z64: N64_ROM_TITLE="RDK WAV64 Test"
 
 $(BUILD_DIR)/testrom_samplebuffer.elf: $(BUILD_DIR)/test_samplebuffer.o
 testrom_samplebuffer.z64: N64_ROM_TITLE="Samplebuffer Test"

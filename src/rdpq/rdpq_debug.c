@@ -782,7 +782,7 @@ static void __rdpq_debug_disasm(uint64_t *addr, uint64_t *buf, FILE *out)
         else {
             fprintf(out, "dram=%08" PRIx32 " w=%d ", addr, BITS(buf[0], 32, 41)+1);        
             int height = BITS(buf[0], 42, 50) | (BIT(buf[0], 31) << 9);
-            if (height) fprintf(out, "h=%d ", height+1); // libdragon extension
+            if (height) fprintf(out, "h=%d ", height+1); // RDK extension
             fprintf(out, "%s%s\n", fmt[BITS(buf[0], 53, 55)], size[BITS(buf[0], 51, 52)]);
         }
     }   return;
@@ -1007,7 +1007,7 @@ static void lazy_validate_rendertarget(void) {
         "drawing command with null scissor rectangle (Y:%d-%d)", rdp.clip.y0, rdp.clip.y1);
     VALIDATE_WARN(rdp.clip.x1 <= rdp.col.width,
         "drawing command with scissor rectangle (X1=%d) outside of color buffer (W=%d)", rdp.clip.x1, rdp.col.width);
-    if (rdp.col.height > 1) { // libdragon extension
+    if (rdp.col.height > 1) { // RDK extension
         VALIDATE_WARN(rdp.clip.y1 <= rdp.col.height,
             "drawing command with scissor rectangle (Y1=%d) outside of color buffer (H=%d)", rdp.clip.y1, rdp.col.height);
     }
@@ -1493,7 +1493,7 @@ void rdpq_validate(uint64_t *buf, uint32_t flags, int *r_errs, int *r_warns)
         rdp.col.fmt = BITS(buf[0], 53, 55);
         rdp.col.size = BITS(buf[0], 51, 52);
         rdp.col.width = BITS(buf[0], 32, 41)+1;
-        rdp.col.height = (BITS(buf[0], 42, 50) | (BIT(buf[0], 31) << 9))+1;  // libdragon extension
+        rdp.col.height = (BITS(buf[0], 42, 50) | (BIT(buf[0], 31) << 9))+1;  // RDK extension
         int size = 4 << rdp.col.size;
         VALIDATE_ERR(BITS(buf[0], 0, 5) == 0, "color image must be aligned to 64 bytes");
         switch (size) {
@@ -1509,7 +1509,7 @@ void rdpq_validate(uint64_t *buf, uint32_t flags, int *r_errs, int *r_warns)
         }
         uint32_t addr = BITS(buf[0], 0, 24);
         if ((RDPQ_VALIDATE_DETACH_ADDR & addr) == RDPQ_VALIDATE_DETACH_ADDR) {
-            // special case for libdragon: if the address is 0x800000, then it means
+            // special case for RDK: if the address is 0x800000, then it means
             // that the developer requested to detach the framebuffer. Treat it as
             // if SET_COLOR_IMAGE was never sent.
             rdp.last_col = NULL;
@@ -1528,7 +1528,7 @@ void rdpq_validate(uint64_t *buf, uint32_t flags, int *r_errs, int *r_warns)
         VALIDATE_ERR(BITS(buf[0], 0, 5) == 0, "Z image must be aligned to 64 bytes");
         uint32_t addr = BITS(buf[0], 0, 24);
         if ((RDPQ_VALIDATE_DETACH_ADDR & addr) == RDPQ_VALIDATE_DETACH_ADDR) {
-            // special case for libdragon: if the address is 0x800000, then it means
+            // special case for RDK: if the address is 0x800000, then it means
             // that the developer requested to detach the Z buffer. Treat it as
             // if SET_Z_IMAGE was never sent.
             rdp.last_z = NULL;

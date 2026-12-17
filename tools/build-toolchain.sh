@@ -253,7 +253,7 @@ else
 
     # We need to build a canadian toolchain.
     # First we need a host compiler, that is binutils+gcc targeting the host. For instance,
-    # when building a Libdragon Windows toolchain from Linux, this would be x86_64-w64-ming32,
+    # when building a RDK Windows toolchain from Linux, this would be x86_64-w64-ming32,
     # that is, a compiler that we run that generates Windows executables.
     # Check if a host compiler is available. If so, we can just skip this step.
     if command_exists "$N64_HOST"-gcc; then
@@ -498,7 +498,7 @@ printf '%s\n' "$VERSION_CONTENT" > "$TOOLCHAIN_VERSION_FILE" || \
 set +x
 echo
 echo "***********************************************"
-echo "Libdragon toolchain correctly built and installed"
+echo "RDK toolchain correctly built and installed"
 echo "Installation directory: \"${N64_INST}\""
 echo "Build directory: \"${BUILD_PATH}\" (can be removed now)"
 echo "If you would like to install GDB in your toolchain, run build-gdb.sh"

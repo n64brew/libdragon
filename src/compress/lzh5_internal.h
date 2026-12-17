@@ -16,7 +16,7 @@ extern "C" {
  * @brief Size of the LZH5 decompression state.
  * 
  * Note that this can still be allocated on the stack, as the stack size
- * configured by libdragon is 64KB.
+ * configured by RDK is 64KB.
  */
 #define DECOMPRESS_LZH5_STATE_SIZE            (6128)
 

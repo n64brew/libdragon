@@ -10,7 +10,7 @@ LIBDRAGON_PREVIEW ?= 2
 # Override this if your project uses a different directory for your DFS filesystem root
 N64_MKDFS_ROOT ?= filesystem
 
-N64_ROM_TITLE ?= "Made with libdragon" # Override this with the name of your game or project
+N64_ROM_TITLE ?= "Made with RDK" # Override this with the name of your game or project
 N64_ROM_CATEGORY ?= N # Set an N64 Media Category code in the ROM header (N, D, C, E, Z)
 N64_ROM_SAVETYPE ?= none # Supported savetypes: none eeprom4k eeprom16k sram256k sram768k sram1m flashram
 N64_ROM_EXPANSIONPAK ?= unspecified # Supported expansion pak types: unspecified unused recommended required
@@ -33,7 +33,7 @@ N64_ROM_METADATA ?= # Path to a metadata INI file to embed in the ROM. If set, i
 # 	$(MAKE) -C $(T3D_INST) N64_BACKTRACE_FILE_PREFIX=tiny3d
 N64_BACKTRACE_FILE_PREFIX ?=
 
-# Override this to use a toolchain installed separately from libdragon
+# Override this to use a toolchain installed separately from RDK
 N64_GCCPREFIX ?= $(N64_INST)
 
 # Convert backslashes in N64_INST and N64_GCCPREFIX to forward slashes on Windows systems.

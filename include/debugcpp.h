@@ -8,7 +8,7 @@
 #define __RDK_DEBUGCPP_H
 
 #if defined(__cplusplus) && !defined(NDEBUG)
-    // We need to run some initialization code only in case libdragon is compiled from
+    // We need to run some initialization code only in case RDK is compiled from
     // a C++ program. So we hook a few common initialization functions and run our code.
     // C programs are not affected and the C++-related code will be unused and stripped by the linker.
     ///@cond

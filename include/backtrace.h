@@ -65,7 +65,7 @@ typedef struct {
  * for instance:
  * 
  * ```
- *    debug_assert_func_f+0x9c (/home/user/src/libdragon/src/debug.c:537) [0x80010c5c]
+ *    debug_assert_func_f+0x9c (/home/user/src/rdk/src/debug.c:537) [0x80010c5c]
  * ```
  * 
  * @param out       File to print to
@@ -87,7 +87,7 @@ void backtrace_frame_print(backtrace_frame_t *frame, FILE *out);
  * part. For instance, if the width is 40 characters, the following frame:
  * 
  * ```
- *   debug_assert_func_f+0x9c (/home/user/src/libdragon/src/debug.c:537) [0x80010c5c]
+ *   debug_assert_func_f+0x9c (/home/user/src/rdk/src/debug.c:537) [0x80010c5c]
  * ```
  * 
  * will be printed as:

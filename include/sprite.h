@@ -28,7 +28,7 @@ typedef struct rdpq_texparms_s rdpq_texparms_t;
  * A "sprite" (as saved in a `.sprite` file) is a 2D image with
  * metadata attached to them to facilitate drawing it onto N64.
  * 
- * Despite the name, a libdragon sprite is basically the basic format
+ * Despite the name, a RDK sprite is basically the basic format
  * to handle assets for images. It is commonly used for handling
  * textures, full screen images like splash screens, tile maps,
  * font pictures, and even "real" 2D sprites.
@@ -36,7 +36,7 @@ typedef struct rdpq_texparms_s rdpq_texparms_t;
  * If the sprite uses a color-indexed format like #FMT_CI4 or #FMT_CI8,
  * the sprite contains also the corresponding palette.
  * 
- * To convert an image file to libdragon's sprite format, use
+ * To convert an image file to RDK's sprite format, use
  * the mksprite tool. To load a sprite into memory, use #sprite_load.
  */
 typedef struct sprite_s
@@ -72,7 +72,7 @@ typedef struct sprite_s
  * If the sprite uses a detail texture, its information can be retreived
  * using the #sprite_get_detail_pixels function.
  * 
- * To include a detail texture to libdragon's sprite format, use
+ * To include a detail texture to RDK's sprite format, use
  * the mksprite tool with --detail argument. 
  * 
  * #rdpq_sprite_upload automatically uploads detail textures associated with

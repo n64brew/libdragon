@@ -63,7 +63,7 @@ extern int __rdpq_debug_log_flags;
  * this address, the validator will adjust its internal state as if the no SET_COLOR_IMAGE
  * was ever sent, giving appropriate error messages if a drawing command is then issued.
  * 
- * This allows libdragon to improve the user experience when the user forgets to configure
+ * This allows RDK to improve the user experience when the user forgets to configure
  * the render target, explicitly telling that no render target is currently attached to RDP.
  * 
  * On real hardware, when the RDP is configured to access an address in range 0x00800000 - 0x00FFFFFF,

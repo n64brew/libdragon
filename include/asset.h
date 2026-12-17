@@ -55,7 +55,7 @@
  * * Level 1: this is based on LZ4 by Yann Collet. It is extremely fast and
  *   produce reasonable compression ratios. It is so fast at decompression
  *   that our implementation is typically faster at loading and decompressing
- *   a compressed asset, rather than loading it uncompressed. Libdragon tools
+ *   a compressed asset, rather than loading it uncompressed. RDK tools
  *   will compress at level 1 by default.
  * * Level 2: this is based on LZH5 by Haruhiko Okumura, part of the LHA archiver.
  *   It is slower than LZ4, but it produces better compression ratios. It has

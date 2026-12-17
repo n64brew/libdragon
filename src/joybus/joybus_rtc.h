@@ -35,7 +35,7 @@
  *
  * Animal Forest did not use block 1 at all, so most emulators do not bother to
  * implement it. Theoretically, block 1 could be used as 8-bytes of SRAM-backed
- * storage, but this is not supported by libdragon's Real-Time Clock Subsystem.
+ * storage, but this is not supported by RDK's Real-Time Clock Subsystem.
  * If you need storage, consider using a standard cartridge save type or saving
  * to a Controller Pak.
  *

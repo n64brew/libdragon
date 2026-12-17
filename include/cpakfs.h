@@ -379,7 +379,7 @@ int cpakfs_format(joypad_port_t port, bool erase);
  *    index in the extension, like "SAVE.0", "SAVE.1", etc. The actual
  *    extension length is determined by the position of the last non-zero byte.
  * 
- * Cpakfs in libdragon offers a simplified interface to manipulate paths
+ * Cpakfs in RDK offers a simplified interface to manipulate paths
  * using what it called a "full name". A full name is a UTF-8 string that
  * contains all the components, composed as follows:
  * 

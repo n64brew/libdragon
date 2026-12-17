@@ -128,7 +128,7 @@ const char* tex_format_name(tex_format_t fmt);
  * @brief A surface buffer for graphics
  * 
  * This structure holds the basic information about a buffer used to hold graphics.
- * It is commonly used by graphics routines in libdragon as either a source (eg: texture)
+ * It is commonly used by graphics routines in RDK as either a source (eg: texture)
  * or a target (eg: framebuffer). It can be used for both CPU-based drawing
  * (such as graphics.h) or RDP-basic drawing (such as rdp.h and rdpq.h).
  * 

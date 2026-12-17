@@ -97,7 +97,7 @@ int main(void)
         console_clear();
 
         printf("\n");
-        printf("LibDragon Joypad Subsystem Test\n");
+        printf("RDK Joypad Subsystem Test\n");
         printf("Hold A to test rumble motors.\n");
         printf("Hold B to trigger the exception screen.\n");
         printf("\n");

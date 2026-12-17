@@ -4,7 +4,7 @@
  * @brief 64-bit virtual address space access functions
  * @ingroup n64sys
  * 
- * Libdragon uses the O64 ABI, in which pointers are 32-bit wide. This
+ * RDK uses the O64 ABI, in which pointers are 32-bit wide. This
  * is the right choice for basically all standard use cases because
  * doubling the size of the pointers would waste more memory in all data
  * structures where pointers are stored.

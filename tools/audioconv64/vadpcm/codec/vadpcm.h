@@ -125,7 +125,7 @@ struct vadpcm_params {
 
     // Optional clamp range for encoded residual values. Valid range is [-8, 7].
     // Use the default full-range values (-8, 7) to match classic VADPCM.
-    // Libdragon extension: supports encoding with fewer residual bits.
+    // RDK extension: supports encoding with fewer residual bits.
     int min_residual;
     int max_residual;
 };

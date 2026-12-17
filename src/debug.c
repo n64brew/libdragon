@@ -106,7 +106,7 @@ static bool isviewer_init(void)
 	// hopefully use it.
 
 	// Magic value is different than what official ISViewer code used, but since
-	// libdragon doesn't implement correct access pattern (circular buffer)
+	// RDK doesn't implement correct access pattern (circular buffer)
 	// we want to differentiate our implementation from the real thing
 	const uint32_t magic = 0x12345678;
 

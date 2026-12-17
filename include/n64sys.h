@@ -532,7 +532,7 @@ int get_memory_size(void);
  *
  * Checks whether the maximum available memory has been expanded to 8 MiB.
  * If your application needs to the use of the expansion pak, you should provide
- * an error message to the user if it is not present. Libdragon offers a
+ * an error message to the user if it is not present. RDK offers a
  * function to do this, #assert_memory_expanded, which will emit an error
  *
  * @return true if expansion pak detected, false otherwise.
@@ -702,24 +702,24 @@ LIBDRAGON_PREVIEW_API
 pi_addr_t sys_elf_address(void);
 
 /**
- * @brief Libdragon version information
+ * @brief RDK version information
  *
- * This structure contains information about the current version of Libdragon,
+ * This structure contains information about the current version of RDK,
  * that was embedded in the ROM at build time.
  */
 typedef struct {
     char branch[32+1];          ///< Branch name (normally "stable" or "preview")
     char hash[20+1];            ///< Commit hash (SHA1)
     char commit_date[16+1];     ///< Commit date (YYYY-MM-DD)
-    bool dirty;                 ///< True if Libdragon repository was dirty at build time
+    bool dirty;                 ///< True if RDK repository was dirty at build time
 } sys_version_t;
 
 /**
- * @brief Get the version of Libdragon
+ * @brief Get the version of RDK
  * @preview
  * 
  * This function will fill the version structure with the information about
- * the current version of Libdragon, that was embedded in the ROM at build time.
+ * the current version of RDK, that was embedded in the ROM at build time.
 
  * @param version               Pointer to the version structure to fill
  * @return true if the version information was successfully retrieved, false otherwise

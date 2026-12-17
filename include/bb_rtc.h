@@ -18,7 +18,7 @@ extern "C" {
  * @brief BBPlayer RTC maximum timestamp (2099-12-31 23:59:59)
  *
  * The RTC has a "century" bit that could be used to extend the
- * date range, but the iQue Menu disables it. LibDragon currently
+ * date range, but the iQue Menu disables it. RDK currently
  * will respect the century bit if it is enabled, but will not
  * automatically enable it. See #BB_RTC_CENTURY_TIMESTAMP_MAX
  **/
@@ -27,7 +27,7 @@ extern "C" {
  * @brief BBPlayer RTC maximum timestamp (2199-12-31 23:59:59)
  *
  * If the century bit is enabled, the maximum timestamp would be
- * extended by 100 years. LibDragon does no bookkeeping for the
+ * extended by 100 years. RDK does no bookkeeping for the
  * century bit, so switching the century bit has the practical
  * effect of jumping back or forward 100 years.
  **/

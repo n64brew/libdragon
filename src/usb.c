@@ -34,7 +34,7 @@ https://github.com/buu342/N64-UNFLoader
 
 
 /*********************************
-   Libultra macros for libdragon
+   Libultra macros for RDK
 *********************************/
 
 #ifdef LIBDRAGON
@@ -185,7 +185,7 @@ https://github.com/buu342/N64-UNFLoader
 
 
 /*********************************
-  Libultra types (for libdragon)
+  Libultra types (for RDK)
 *********************************/
 
 #ifdef LIBDRAGON

@@ -71,7 +71,7 @@ typedef struct video_sync_params_s {
  * @brief Create a video sync helper.
  *
  * @param v     Video handle. Ownership is not transferred.
- * @param p     Optional parameters (NULL for defaults). Libdragon-style: fields left
+ * @param p     Optional parameters (NULL for defaults). RDK-style: fields left
  *              at 0 are treated as "use default".
  */
 video_sync_t* video_sync_create(video_t *v, const video_sync_params_t *p);

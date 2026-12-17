@@ -1,6 +1,6 @@
 	####################################################################
 	#
-	# Libdragon RSP ucode for audio mixer
+	# RDK RSP ucode for audio mixer
 	#
 	# Authors: Giovanni Bajo <giovannibajo@gmail.com>
 	####################################################################

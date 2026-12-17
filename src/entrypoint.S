@@ -1,7 +1,7 @@
 ############################################################
-# Libdragon entrypoint
+# RDK entrypoint
 #
-# This is the entrypoint for all Libdragon applications. It
+# This is the entrypoint for all RDK applications. It
 # is the first code run after the IPL3.
 #
 # Authors: Jennifer Taylor <dragonminded@dragonminded.com>

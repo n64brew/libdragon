@@ -675,7 +675,7 @@ int plm_video_get_width(plm_video_t *self);
 int plm_video_get_height(plm_video_t *self);
 
 // Get the display aspect ratio (DAR).
-// If a libdragon proprietary SAR (LD_SAR=NUM:DEN) is present as MPEG-1 user_data,
+// If a RDK proprietary SAR (LD_SAR=NUM:DEN) is present as MPEG-1 user_data,
 // it is used; otherwise the MPEG-1 sequence header aspect_ratio_information is used.
 double plm_video_get_aspect_ratio(plm_video_t *self);
 
@@ -687,7 +687,7 @@ double plm_video_get_aspect_ratio(plm_video_t *self);
 void plm_video_set_no_delay(plm_video_t *self, int no_delay);
 
 // -----------------------------------------------------------------------------
-// libdragon extension: buffered output + incremental polling
+// RDK extension: buffered output + incremental polling
 //
 // These APIs allow decoding video in small chunks (eg: one slice at a time)
 // while keeping up to N fully decoded frames in an internal output queue.
@@ -2642,7 +2642,7 @@ typedef struct plm_video_t {
 
 	// Sequence header aspect_ratio_information code (4 bits, MPEG-1)
 	int aspect_ratio_code;
-	// Libdragon proprietary SAR parsed from MPEG-1 user_data (LD_SAR=NUM:DEN).
+	// RDK proprietary SAR parsed from MPEG-1 user_data (LD_SAR=NUM:DEN).
 	// Defaults to 1:1 (square pixels).
 	int sar_num;
 	int sar_den;
@@ -2677,7 +2677,7 @@ typedef struct plm_video_t {
 	int num_frame_buffers;
 	uint8_t *frame_locked; // [num_frame_buffers] 1 if underlying buffer is locked (queued or held)
 
-	// libdragon extension: output buffering + incremental polling
+	// RDK extension: output buffering + incremental polling
 	int buffered_pics; // requested output queue capacity (>=1)
 	plm_frame_t *out_queue; // [buffered_pics] frames (by value, pointers into frames_data)
 	int out_q_head;
@@ -2727,7 +2727,7 @@ void plm_video_decode_block_residual(int16_t *s, int si, uint8_t *d, int di, int
 void plm_video_idct(int16_t *block);
 
 static void plm_video_parse_initial_userdata(plm_video_t *self) {
-	// Parse libdragon proprietary SAR from an initial user_data block:
+	// Parse RDK proprietary SAR from an initial user_data block:
 	//   00 00 01 B2 "LD_SAR=NUM:DEN\n"
 	//
 	// This is intentionally done lazily (not in create_with_buffer) to avoid
@@ -2861,7 +2861,7 @@ void plm_video_rewind(plm_video_t *self) {
 	self->has_reference_frame = FALSE;
 	self->start_code = -1;
 
-	// Reset libdragon extension state
+	// Reset RDK extension state
 	self->out_q_head = self->out_q_tail = self->out_q_count = 0;
 	self->out_current_in_use = 0;
 	self->poll_state = PLM_POLL_STATE_IDLE;

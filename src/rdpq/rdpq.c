@@ -26,7 +26,7 @@
  * behavior has been adjusted via fixups. Instead, this section explains in
  * details all the fixups performed by rdpq. Reading this section is not
  * necessary to understand and use rdpq, but it might be useful for people
- * that are familiar with RDP outside of libdragon (eg: libultra programmers),
+ * that are familiar with RDP outside of RDK (eg: libultra programmers),
  * to avoid getting confused in places where rdpq deviates from RDP (even if
  * for the better).
  * 

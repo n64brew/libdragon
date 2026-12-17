@@ -9,7 +9,7 @@
  * @ingroup libdragon
  * @brief Preview APIs may change without notice
  *
- * libdragon's APIs are either stable or preview.
+ * RDK's APIs are either stable or preview.
  * Stable APIs are guaranteed to remain working without breakage.
  * Preview APIs may change without notice, potentially causing project breakage.
  *
@@ -30,7 +30,7 @@
  *   declarations. Most headers are pulled in by rdk.h, so they must stay
  *   includable even in stable projects.
  *
- * @note libdragon itself is always built with preview enabled, so a single
+ * @note RDK itself is always built with preview enabled, so a single
  *       libdragon.a serves both stable and preview projects. This means that a
  *       preview API must never change the layout of a type, the body of an
  *       inline function or the value of a macro that stable code can also see,
@@ -116,8 +116,8 @@
 #define __RDK_PREVIEW_MSG_WARN "libdragon preview API: set LIBDRAGON_PREVIEW=2 in your Makefile (before including n64.mk) to silence this"
 /// @endcond
 
-// __RDK_INTERNAL_BUILD is only defined while building libdragon itself,
-// it allows use of preview APIs so that libdragon can be built at all.
+// __RDK_INTERNAL_BUILD is only defined while building RDK itself,
+// it allows use of preview APIs so that RDK can be built at all.
 #if defined(__RDK_INTERNAL_BUILD)
 #define LIBDRAGON_HAVE_PREVIEW 1
 #define LIBDRAGON_PREVIEW_HEADER

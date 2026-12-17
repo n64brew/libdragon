@@ -2,7 +2,7 @@
     rompak: locate files in a ROM's rompak TOC (host tools)
     Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the RDK SDK.
 
     This is free and unencumbered software released into the public domain.
 
@@ -70,7 +70,7 @@ static long rompak_find_ext(FILE *f, const char *ext)
         if (magic[0] == 'T' && magic[1] == 'O' && magic[2] == 'C') {
             if (memcmp(magic, ROMPAK_TOC_MAGIC, 4) != 0) {
                 fprintf(stderr, "Error: unsupported rompak TOC format (magic '%.4s', expected '%s'). "
-                    "This ROM was built with an incompatible version of the libdragon tools.\n",
+                    "This ROM was built with an incompatible version of the RDK tools.\n",
                     (char*)magic, ROMPAK_TOC_MAGIC);
                 return -1;
             }
@@ -79,7 +79,7 @@ static long rompak_find_ext(FILE *f, const char *ext)
         }
     }
     if (toc_off < 0) {
-        fprintf(stderr, "Error: no rompak TOC found in ROM (is this a libdragon ROM?)\n");
+        fprintf(stderr, "Error: no rompak TOC found in ROM (is this a RDK ROM?)\n");
         return -1;
     }
 
@@ -106,7 +106,7 @@ static long rompak_find_ext(FILE *f, const char *ext)
         num_entries = leg_num_entries;
     } else {
         fprintf(stderr, "Error: unrecognized rompak TOC layout (this ROM was built with an "
-            "incompatible version of the libdragon tools)\n");
+            "incompatible version of the RDK tools)\n");
         return -1;
     }
     #undef TOC_FIELDS_VALID

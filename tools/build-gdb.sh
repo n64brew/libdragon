@@ -177,6 +177,6 @@ popd
 set +x
 echo
 echo "***********************************************"
-echo "GDB correctly built and installed to LibDragon toolchain"
+echo "GDB correctly built and installed to RDK toolchain"
 echo "Installation directory: \"${N64_INST}\""
 echo "Build directory: \"${BUILD_PATH}\" (can be removed now)"

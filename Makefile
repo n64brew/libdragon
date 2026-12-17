@@ -7,18 +7,18 @@ include n64.mk
 INSTALLDIR = $(N64_INST)
 
 # N64_INCLUDEDIR is normally (when building roms) a path to the installed include files
-# (e.g. /opt/libdragon/$(N64_TARGET)/include), set in n64.mk
-# When building libdragon, override it to use the source include files instead (./include)
+# (e.g. /opt/rdk/$(N64_TARGET)/include), set in n64.mk
+# When building RDK, override it to use the source include files instead (./include)
 N64_INCLUDEDIR = $(CURDIR)/include
 
 # N64_BACKTRACE_FILE_PREFIX is exposed from n64.mk, so we can use it to set the
-# prefix for libdragon. It is still possible to override this when running make
-# for libdragon specifically via a make override.
+# prefix for RDK. It is still possible to override this when running make
+# for RDK specifically via a make override.
 N64_BACKTRACE_FILE_PREFIX=libdragon
 
 LIBDRAGON_CFLAGS = -I$(CURDIR)/src -D__RDK_INTERNAL_BUILD
 
-# Activate N64 toolchain for libdragon build
+# Activate N64 toolchain for RDK build
 libdragon: CC=$(N64_CC)
 libdragon: CXX=$(N64_CXX)
 libdragon: AS=$(N64_AS)
@@ -156,7 +156,7 @@ $(INSTALLDIR)/include/n64.mk: n64.mk
 	install -cv -m 0644 n64.mk $(INSTALLDIR)/include/n64.mk
 
 gen-version:
-# Generate a version file for libdragon. We go through git archive so that
+# Generate a version file for RDK. We go through git archive so that
 # the export-subst is applied to the template file.
 # If .git doesn't exist, assume export-subst ran and just copy the file.
 # Otherwise, use git-archive to generate the subst'd version file.

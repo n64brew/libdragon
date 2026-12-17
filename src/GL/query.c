@@ -635,7 +635,7 @@ GLubyte *glGetString(GLenum name)
 {
     switch (name) {
     case GL_VENDOR:
-        return (GLubyte*)"Libdragon";
+        return (GLubyte*)"RDK";
     case GL_RENDERER:
         return (GLubyte*)"N64";
     case GL_VERSION:

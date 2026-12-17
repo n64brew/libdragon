@@ -1,6 +1,6 @@
 # model64 Mesh Viewer
 
-A minimal model64 viewer example for libdragon.
+A minimal model64 viewer example for RDK.
 
 It demonstrates ROM/SD asset loading, model switching, and animation playback.
 

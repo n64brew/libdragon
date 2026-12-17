@@ -1,5 +1,5 @@
 /*
-    x264_amalgam: minimal x264 C amalgam for libdragon tools
+    x264_amalgam: minimal x264 C amalgam for RDK tools
     This intentionally disables all assembly, threading, and external deps.
 */
 

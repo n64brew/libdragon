@@ -14,7 +14,7 @@
  * 
  * The actual XM player is based on libxm (https://github.com/Artefact2/libxm),
  * a very fast and accurate XM player library that has been adapted for usage
- * in libdragon on N64. The main changes are:
+ * in RDK on N64. The main changes are:
  * 
  *   * Usage of the custom XM64 format. This formats is a serialization of the
  *     internal libxm context (`xm_context_t`), and allows us to do some required

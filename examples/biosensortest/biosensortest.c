@@ -34,7 +34,7 @@ int main(void)
         console_clear();
         joypad_poll();
 
-        printf("LibDragon Bio Sensor Subsystem Test ROM\n\n");
+        printf("RDK Bio Sensor Subsystem Test ROM\n\n");
         printf("Connect up to 4 controllers with Bio Sensor accessories\n");
         printf("\n");
         printf("Press A to start reading the Bio Sensor\n");

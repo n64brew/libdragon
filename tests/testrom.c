@@ -490,7 +490,7 @@ int main() {
 		return 0;
 	}
 
-	printf("libdragon testsuite (%s)\n\n", sys_bbplayer() ? "iQue" : "N64");
+	printf("RDK testsuite (%s)\n\n", sys_bbplayer() ? "iQue" : "N64");
 	int failures = 0;
 	int successes = 0;
 	int skipped = 0;
@@ -538,7 +538,7 @@ int main() {
 
 		if (test_stop_mem > test_start_mem) {
 			// If the test didn't release the memory, run it again to make sure
-			// it's not a spurious long-running libdragon allocations.
+			// it's not a spurious long-running RDK allocations.
 			test_start_mem = test_stop_mem;
 			tests[i].fn(&ctx);
 			test_stop_mem = MEMORY_USED();

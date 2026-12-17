@@ -5,7 +5,7 @@
 #ifndef RDK_COMPRESS_SHRINKLER_DEC_INTERNAL_H
 #define RDK_COMPRESS_SHRINKLER_DEC_INTERNAL_H
 
-// Keep this header self-contained (used both by libdragon and host tools)
+// Keep this header self-contained (used both by RDK and host tools)
 #include <stdint.h>
 #include <stdbool.h>
 #include <stddef.h>

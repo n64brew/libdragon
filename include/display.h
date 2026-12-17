@@ -70,7 +70,7 @@
  *   wanting to tinker with low-level video programming such as custom
  *   timings or weird effects, 
  * * display.h: the higher-level display module. This is the basic module
- *   most libdragon applications will use to setup a screen resolution,
+ *   most RDK applications will use to setup a screen resolution,
  *   a framebuffer chain, and draw onto the screen. display.h builds upon
  *   vi.h for low-level access.
  * * graphics.h: this is a simple graphics library that uses CPU to draw on
@@ -197,7 +197,7 @@ typedef enum
      * @brief Uncorrected gamma.
      * 
      * This is the default settings, and should be used with assets
-     * built by libdragon tools
+     * built by RDK tools
      */
     GAMMA_NONE = 0,
     /** 
@@ -213,7 +213,7 @@ typedef enum
 
 /** @brief Valid display filter options.
  * 
- * Libdragon uses preconfigured options for enabling certain 
+ * RDK uses preconfigured options for enabling certain 
  * combinations of Video Interface filters due to a large number of wrong/invalid configurations 
  * with very strict conditions, and to simplify the options for the user.
  * 

@@ -193,7 +193,7 @@ drop `LIBDRAGON_PREVIEW` once you no longer use any preview API.
 
 Check the [ChangeLog](https://github.com/n64brew/realitydevkit/wiki/Stable-branch--Changelog)
 in the wiki to see the latest changes to the stable APIs.
-Also check the wiki page for [common hurdles in upgrading libdragon](https://github.com/n64brew/realitydevkit/wiki/Upgrade-troubleshooting).
+Also check the wiki page for [common hurdles in upgrading RDK](https://github.com/n64brew/realitydevkit/wiki/Upgrade-troubleshooting).
 
 If your project enables `LIBDRAGON_PREVIEW`, instead, remember that some
 breaking changes are expected. We do not keep track of those though, so you will

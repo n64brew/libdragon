@@ -10,7 +10,7 @@ ifeq ($(wildcard $(N64_INST)/include/n64.mk),)
   $(error $(N64_INST)/include/n64.mk does not exist: N64_INST may be incorrect)
 endif
 # Including n64.mk is of primary importance. It essentially contains the build system.
-# Do not hand-roll your own make rules as they may break with libdragon updates.
+# Do not hand-roll your own make rules as they may break with RDK updates.
 include $(N64_INST)/include/n64.mk
 
 all: $(ROMNAME).z64

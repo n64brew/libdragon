@@ -2,7 +2,7 @@
     n64dso: convert an ELF file into a DSO file
     Written by Liam Coleman  <gamemasterplc@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the RDK SDK.
 
     This is free and unencumbered software released into the public domain.
 
@@ -24,7 +24,7 @@
 // Compression library
 #include "../common/assetcomp.h"
 
-//Macros copied from utils.h in libdragon src directory
+//Macros copied from utils.h in RDK src directory
 #define ROUND_UP(n, d) ({ \
     typeof(n) _n = n; typeof(d) _d = d; \
     (((_n) + (_d) - 1) / (_d) * (_d)); \

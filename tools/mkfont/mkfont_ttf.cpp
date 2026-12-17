@@ -2,7 +2,7 @@
     mkfont_ttf: convert TTF files to N64 font format
     Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the RDK SDK.
 
     This is free and unencumbered software released into the public domain.
 

@@ -4,7 +4,7 @@
  * @brief Subtitles API via the SUB64 format
  * @ingroup video
  *
- * SUB64 is libdragon-specific format for subtitles, created by the videoconv64
+ * SUB64 is RDK-specific format for subtitles, created by the videoconv64
  * tool when converting video files with embedded subtitles, or standalone
  * subtitle files.
  *
@@ -73,7 +73,7 @@ typedef struct subtitle_cue_s {
  * @brief Load subtitles from a SUB64 file.
  * @preview
  * 
- * SUB64 is libdragon-specific format for subtitles, created by the videoconv64
+ * SUB64 is RDK-specific format for subtitles, created by the videoconv64
  * tool when converting video files with embedded subtitles, or standalone
  * subtitle files.
  *

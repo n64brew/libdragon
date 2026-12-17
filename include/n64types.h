@@ -1,7 +1,7 @@
 /**
  * @file n64types.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
- * @brief Custom types used by libdragon
+ * @brief Custom types used by RDK
  * @ingroup libdragon
  */
 
@@ -53,7 +53,7 @@ typedef uint16_t u_uint16_t __attribute__((aligned(1)));
  * To access them, you must first convert them virtual addresses using the
  * #VirtualCachedAddr or #VirtualUncachedAddr macros.
  * 
- * In general, libdragon will try to use #phys_addr_t whenever a physical
+ * In general, RDK will try to use #phys_addr_t whenever a physical
  * address is expected or returned, and C pointers for virtual addresses.
  * Unfortunately, not all codebase can be changed to follow this convention
  * for backward compatibility reasons.
@@ -83,7 +83,7 @@ typedef uint32_t pi_addr_t;
  * 
  * VR4300 CPU supports a full 64-bit virtual address space, but this is
  * useful only in some very niche use cases. To avoid wasting memory and
- * performance, Libdragon uses a ILP32 ABI, meaning that C pointers are 32-bit
+ * performance, RDK uses a ILP32 ABI, meaning that C pointers are 32-bit
  * wide (which works because MIPS64 address space has been designed to be
  * backwards compatible with MIPS32).
  * 

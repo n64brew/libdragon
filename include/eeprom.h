@@ -52,12 +52,12 @@
  *
  * Activating EEPROM in emulators or flashcarts
  * --------------------------------------------
- * Libdragon offers support to advertise the need of an EEPROM to emulators
+ * RDK offers support to advertise the need of an EEPROM to emulators
  * and flashcarts. To do so, add <code>N64_ROM_SAVETYPE=eeprom4k</code> or
  * <code>N64_ROM_SAVETYPE=eeprom16k</code> to your Makefile. 
  *
  * This uses the advanced homebrew header which is supported by most emulators
- * and flashcarts compatible with libdragon. It still advised to use the
+ * and flashcarts compatible with RDK. It still advised to use the
  * #eeprom_present and #eeprom_total_blocks functions to probe the EEPROM
  * and gracefully handles the case where no EEPROM is present, even if it
  * was requested.

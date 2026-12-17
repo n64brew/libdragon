@@ -59,7 +59,7 @@ rdpq_font_t* rdpq_font_load(const char *fn);
 rdpq_font_t* rdpq_font_load_buf(void *buf, int sz);
 
 /** 
- * @brief Builtin fonts, shipped with libdragon
+ * @brief Builtin fonts, shipped with RDK
  * 
  * All builtin fonts are licensed under CC0 or similar license that effectively
  * place them into public domain, so there are no restrictions on their usage.
@@ -77,9 +77,9 @@ typedef enum {
 } rdpq_font_builtin_t;
 
 /**
- * @brief Load a builtin font provided by libdragon.
+ * @brief Load a builtin font provided by RDK.
  * 
- * Builtin fonts are simple debug fonts shipped with libdragon itself, to let
+ * Builtin fonts are simple debug fonts shipped with RDK itself, to let
  * people quickly write something on the screen without much hassle. They are
  * meant mainly for debug purposes.
  * 

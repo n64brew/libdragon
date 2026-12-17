@@ -6,7 +6,7 @@ ARG BASE_IMAGE=ubuntu:22.04
 # Stage 1 - Build the toolchain
 FROM ${BASE_IMAGE} AS builder
 
-# Setup paths for the libdragon toolchain
+# Setup paths for the RDK toolchain
 ARG N64_INST=/n64_toolchain
 ARG BUILD_PATH=/tmp/build
 ARG DOWNLOAD_PATH=/tmp/download
@@ -50,7 +50,7 @@ RUN --mount=target=${DOWNLOAD_PATH},type=cache,sharing=locked \
 # Stage 2 - Prepare minimal image
 FROM ${BASE_IMAGE} AS runner
 
-# Setup paths for the libdragon toolchain
+# Setup paths for the RDK toolchain
 ARG N64_INST=/n64_toolchain
 ENV N64_INST=${N64_INST}
 ENV PATH="${N64_INST}/bin:$PATH"

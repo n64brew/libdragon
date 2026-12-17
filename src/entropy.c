@@ -32,7 +32,7 @@ static void __entropy_mix(void)
 /**
  * @brief Add some non-deterministic data to the entropy pool.
  * 
- * This is an internal function that can be used by libdragon libraries to add
+ * This is an internal function that can be used by RDK libraries to add
  * some non-deterministic data to the entropy pool. One example of such data
  * would be the joypad inputs at any given point.
  * 
@@ -62,7 +62,7 @@ volatile uint32_t* __entropy_regs[] = {
     (uint32_t*)0xA4600034, // PI_UNKNOWN
 };
 
-// Since libdragon doesn't call __entropy_add() enough for now, let's always
+// Since RDK doesn't call __entropy_add() enough for now, let's always
 // pull additional entropy from the hardware by reading a few registers that
 // are likely to change at the point of sampling.
 static void __entropy_add_internal(void)

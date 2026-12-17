@@ -53,7 +53,7 @@
  * hard-coding limits. Roughly: Joybus is represented from 1900 through 2099
  * (some real chips, e.g. UltraPIF, effectively only support from 2000); 64DD
  * uses two-digit years interpreted as 1996–1999 and 2000–2095; BBPlayer spans
- * 2000–2099 by default (a century bit can extend the hardware range; LibDragon
+ * 2000–2099 by default (a century bit can extend the hardware range; RDK
  * does not enable it automatically). The software fallback allows 1970 through
  * 2099 (#RTC_SOFT_TIMESTAMP_MIN / #RTC_SOFT_TIMESTAMP_MAX). When the cached
  * time would leave the active source’s range, reads wrap inside that range.

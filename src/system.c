@@ -98,7 +98,7 @@ char *__env[1] = { 0 };
  */
 void (*__assert_func_ptr)(const char *file, int line, const char *func, const char *failedexpr) = 0;
 
-/* Externs from libdragon */
+/* Externs from RDK */
 /// @cond
 extern void enable_interrupts(void);
 extern void disable_interrupts(void);
@@ -601,7 +601,7 @@ static void **__get_fs_handle( int fileno )
 /**
  * @brief Change ownership on a file or directory
  *
- * @note Not supported in libdragon
+ * @note Not supported in RDK
  *
  * @param[in] path
  *            Path of the file or directory to operate on
@@ -614,7 +614,7 @@ static void **__get_fs_handle( int fileno )
  */
 int chown( const char *path, uid_t owner, gid_t group )
 {
-    /* No permissions support in libdragon */
+    /* No permissions support in RDK */
     errno = ENOSYS;
     return -1;
 }
@@ -670,7 +670,7 @@ int close( int fileno )
 /**
  * @brief Load and execute an executable given a path
  *
- * @note Not supported in libdragon
+ * @note Not supported in RDK
  *
  * @param[in] name
  *            Filename of the executable
@@ -706,7 +706,7 @@ void _exit( int rc )
 /**
  * @brief Fork execution into two threads
  *
- * @note Not supported in libdragon.
+ * @note Not supported in RDK.
  *
  * @return PID of child process if parent, 0 if child, negative value on failure.
  */
@@ -767,7 +767,7 @@ int fstat( int fileno, struct stat *st )
 /**
  * @brief Return the PID of the current thread
  *
- * @note Not supported in libdragon.
+ * @note Not supported in RDK.
  *
  * @return The PID on success or a negative value on error.
  */
@@ -896,7 +896,7 @@ int isatty( int file )
         file == STDOUT_FILENO ||
         file == STDERR_FILENO )
     {
-        /* This is a TTY for libdragon's purposes */
+        /* This is a TTY for RDK's purposes */
         return 1;
     }
     else
@@ -910,7 +910,7 @@ int isatty( int file )
 /**
  * @brief Send a signal to a PID
  *
- * @note Not supported in libdragon.
+ * @note Not supported in RDK.
  *
  * @param[in] pid
  *            The PID of the process
@@ -929,7 +929,7 @@ int kill( int pid, int sig )
 /**
  * @brief Link a new file to an existing file
  *
- * @note Not supported in libdragon.
+ * @note Not supported in RDK.
  *
  * @param[in] existing
  *            The path of the existing file
@@ -940,7 +940,7 @@ int kill( int pid, int sig )
  */
 int link( char *existing, char *new )
 {
-    /* No symbolic links in libdragon */
+    /* No symbolic links in RDK */
     errno = ENOSYS;
     return -1;
 }
@@ -1117,7 +1117,7 @@ int read( int fileno, char *ptr, int len )
 /**
  * @brief Read a link
  *
- * @note Not supported in libdragon.
+ * @note Not supported in RDK.
  *
  * @param[in]  path
  *             Path of the link
@@ -1130,7 +1130,7 @@ int read( int fileno, char *ptr, int len )
  */
 int readlink( const char *path, char *buf, size_t bufsize )
 {
-    /* No symlinks in libdragon */
+    /* No symlinks in RDK */
     errno = ENOSYS;
     return -1;
 }
@@ -1264,7 +1264,7 @@ int stat( const char *file, struct stat *st )
 /**
  * @brief Create a symbolic link to a file
  *
- * @note Not supported in libdragon.
+ * @note Not supported in RDK.
  *
  * @param[in] path1
  *            Path to symlink to
@@ -1275,7 +1275,7 @@ int stat( const char *file, struct stat *st )
  */
 int symlink( const char *path1, const char *path2 )
 {
-    /* No symlinks in libdragon */
+    /* No symlinks in RDK */
     errno = ENOSYS;
     return -1;
 }
@@ -1283,7 +1283,7 @@ int symlink( const char *path1, const char *path2 )
 /**
  * @brief Return time information on the current process
  *
- * @note Not supported in libdragon.
+ * @note Not supported in RDK.
  *
  * @param[out] buf
  *             Buffer to place timing information
@@ -1332,7 +1332,7 @@ int unlink( char *name )
 /**
  * @brief Wait for a child process
  *
- * @note Not supported in libdragon.
+ * @note Not supported in RDK.
  *
  * @param[out] status
  *             Status of the wait operation

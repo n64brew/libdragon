@@ -2,7 +2,7 @@
     assetcomp: compression library for the N64
     Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the RDK SDK.
 
     This is free and unencumbered software released into the public domain.
 
@@ -116,7 +116,7 @@ void asset_compress_mem_raw(int compression, const uint8_t *data, int sz, uint8_
 }
 
 /**
- * @brief Compress or recompress a file in the libdragon asset format.
+ * @brief Compress or recompress a file in the RDK asset format.
  *
  * NOTE: infn and outfn can be the same file, this is explicitly allowed.
  * 

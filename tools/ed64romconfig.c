@@ -2,7 +2,7 @@
 	ed64romconfig V1.0, a program to configure the homebrew ROM header of an N64 ROM.
 	Copyright (C) 2021  Christopher Bonhage (me@christopherbonhage.com)
 
-	This tool is part of the Libdragon SDK.
+	This tool is part of the RDK SDK.
 
 	This program is free software; you can redistribute it and/or modify
 	it under the terms of the GNU General Public License as published by

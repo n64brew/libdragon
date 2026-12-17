@@ -40,7 +40,7 @@
  *    if you are porting a 3D engine that runs T&L on the CPU but you want
  *    to draw triangles using RDP.
  * 
- * For a full 3D project, libdragon offers a full 3D API via the OpenGL API
+ * For a full 3D project, RDK offers a full 3D API via the OpenGL API
  * (see gl.h); OpenGL internally uses rdpq, but it is unlikely that you will
  * need to call rdpq directly when you are using OpenGL.
  * 

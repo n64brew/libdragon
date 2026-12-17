@@ -3,7 +3,7 @@
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @brief Lossy-sprite Level 3: H264I decoder
  *
- * H264I ("H.264 Image") is libdragon's "Lossy-sprite Level 3" container format:
+ * H264I ("H.264 Image") is RDK's "Lossy-sprite Level 3" container format:
  * lossy compression is useful for large images that need higher storage
  * compression at the cost of some quality loss, such as large backgrounds. The
  * quality factor can be tuned at build-time to achieve the desired size/quality

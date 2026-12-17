@@ -20,11 +20,11 @@
  * It is a console that was released in China that is compatible with the
  * original N64 hardware while being faster (higher clock, faster RAM).
  * 
- * Libdragon supports iQue transparently: all ROMs built with libdragon will
+ * RDK supports iQue transparently: all ROMs built with RDK will
  * also run on the iQue player without modifications (and be even faster!).
  * 
  * Given that the iQue player also has specific additional hardware components,
- * libdragon also features some libraries to access them and use them in your
+ * RDK also features some libraries to access them and use them in your
  * programs (though, at that point, your program will not be compatible with
  * the original N64).
  * 

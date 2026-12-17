@@ -1,7 +1,7 @@
 #include <rdk.h>
 
 int main(void) {
-    // libdragon subsystems are typically initialized on demand by calling
+    // RDK subsystems are typically initialized on demand by calling
     // *_init functions, like here we initialize the display and rdpq systems.
     display_init(RESOLUTION_320x240, DEPTH_16_BPP, 2, GAMMA_NONE,
                  FILTERS_RESAMPLE);

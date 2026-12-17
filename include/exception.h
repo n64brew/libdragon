@@ -139,7 +139,7 @@ extern "C" {
  * @brief Generic exception handler
  * 
  * This is the type of a handler that can be registered using #register_exception_handler.
- * It is associated to all unhandled exceptions that are not otherwise handled by libdragon.
+ * It is associated to all unhandled exceptions that are not otherwise handled by RDK.
  * 
  * @param exc Exception information
  */
@@ -222,9 +222,9 @@ inline bool exception_is_running(void)
  * a range of codes to associated with the handler. This allows a single handler
  * to be invoked for multiple different codes, to specialize services.
  * 
- * @note Syscall codes in the range 0x00000 - 0x0FFFF are reserved to libdragon
+ * @note Syscall codes in the range 0x00000 - 0x0FFFF are reserved to RDK
  * itself. Use a code outside that range to avoid conflicts with future versions
- * of libdragon.
+ * of RDK.
  * 
  * @param handler  		Handler to invoke when a syscall exception is triggered
  * @param first_code 	First syscall code to associate with this handler (begin of range)

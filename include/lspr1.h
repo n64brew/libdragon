@@ -3,7 +3,7 @@
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @brief Lossy-sprite Level 1: BC1Q decoder
  *
- * BC1Q is one of libdragon's lossy sprite formats ("Lossy-sprite Level 1"),
+ * BC1Q is one of RDK's lossy sprite formats ("Lossy-sprite Level 1"),
  * a good fit for large textures where a low decoding cost matters. It is the
  * lighter-weight alternative to #lspr3_init (Level 3, H264I), which trades a
  * heavier runtime decoder for higher quality at a given size.

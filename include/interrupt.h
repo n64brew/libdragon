@@ -150,7 +150,7 @@ void register_TI_handler( void (*callback)() );
  * are interrupts triggered by devices attached to the PI bus (aka CART bus),
  * for instance the 64DD, or the modem cassette.
  * 
- * CART interrupts are disabled by default in libdragon. Use #set_CART_interrupt
+ * CART interrupts are disabled by default in RDK. Use #set_CART_interrupt
  * to enable/disable them.
  * 
  * Notice that there is no generic way to acknowledge those interrupts, so if
@@ -178,7 +178,7 @@ void register_CART_handler( void (*callback)() );
  * has elapsed.
  * 
  * This entry point can be used by the game code to basically
- * halts itself and stops issuing commands. Libdragon itself will
+ * halts itself and stops issuing commands. RDK itself will
  * register handlers to halt internal modules so to provide a basic
  * good reset experience.
  * 

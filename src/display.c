@@ -256,7 +256,7 @@ static void apply_display_vi_config(resolution_t res, bitdepth_t bit, gamma_t ga
 
     switch (filters)
     {
-        /* Libdragon uses preconfigured modes for enabling certain
+        /* RDK uses preconfigured modes for enabling certain
            combinations of VI filters due to a large number of wrong/invalid configurations
            with very strict conditions, and to simplify the options for the user.
            Like for example antialiasing requiring resampling; dedithering not working with

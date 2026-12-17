@@ -11,7 +11,7 @@
  * nice APIs.
  * 
  * They are not documented via doxygen because they are not part of the
- * libdragon public API, though they might be used in header files.
+ * RDK public API, though they might be used in header files.
  */
 #ifndef __RDK_PPUTILS_H
 #define __RDK_PPUTILS_H

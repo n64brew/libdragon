@@ -64,7 +64,7 @@ int main(void)
     {
         console_clear();
 
-        printf("LibDragon Controller Subsystem Test\n\n");
+        printf("RDK Controller Subsystem Test\n\n");
 
         controller_scan();
         struct controller_data inputs = get_keys_pressed();

@@ -7,7 +7,7 @@
 
 // Fast cache flush/invalidate ops.
 
-// This is similar to libdragon's functions, but it generates very fast
+// This is similar to RDK's functions, but it generates very fast
 // inlined code, with a noticeable performance difference especially
 // when the size of the data to flush is known at compile-time.
 

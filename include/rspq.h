@@ -48,7 +48,7 @@
  * 
  * Higher-level libraries that come with their RSP ucode can be designed to
  * use the RSP command queue to efficiently coexist with all other RSP libraries
- * provided by libdragon. In fact, by using the overlay mechanism, each library
+ * provided by RDK. In fact, by using the overlay mechanism, each library
  * can obtain its own overlay ID, and enqueue commands to be executed by the
  * RSP through the same unique queue. Overlay IDs are allocated dynamically by
  * rspq in registration order, to avoid conflicts between libraries.

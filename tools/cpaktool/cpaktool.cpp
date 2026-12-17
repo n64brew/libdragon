@@ -2,7 +2,7 @@
     cpaktool - Controller Pak manipulation tool
     Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the RDK SDK.
 
     This is free and unencumbered software released into the public domain.
 
@@ -180,7 +180,7 @@ static void print_usage(const char *program_name) {
 }
 
 static void print_version(void) {
-    printf("cpaktool (built %s %s) - part of libdragon SDK\n", __DATE__, __TIME__);
+    printf("cpaktool (built %s %s) - part of RDK\n", __DATE__, __TIME__);
     printf("Controller Pak manipulation tool\n");
 }
 

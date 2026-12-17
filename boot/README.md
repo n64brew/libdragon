@@ -1,6 +1,6 @@
-## Libdragon IPL3
+## RDK IPL3
 
-This directory contains the source code of libdragon's IPL3,
+This directory contains the source code of RDK's IPL3,
 an open source bootcode required to be shipped in each ROM to
 perform the final phases of hardware initializations
 (specifically, RDRAM initialization and configuration) and
@@ -114,9 +114,9 @@ r1 (d240dee9f218e48edffa16ab24249ecf)
 
 ### Using IPL3
 
-Libdragon uses this IPL3 by default: it is embedded in the `n64tool`
+RDK uses this IPL3 by default: it is embedded in the `n64tool`
 application used to build ROMs. Normally, this is done via `n64.mk`. So there is
-nothing specific to do: standard libdragon applications will use this by default.
+nothing specific to do: standard RDK applications will use this by default.
 
 To use this IPL3 with your own programming environment, please follow
 the following rules:
@@ -193,14 +193,14 @@ the development version (`ipl3_dev.z64`), the production version
 (`ipl3_prod.z64`) and the compatibility version (`ipl3_compat.z64`) are signed
 for CIC 6102, which is the most common one.
 
-To build the standard libdragon IPL3, simply run:
+To build the standard RDK IPL3, simply run:
 
 ```
     $ make
 ```
 
-Make sure you have libdragon toolchain installed first,
-as required for standard libdragon development. 
+Make sure you have RDK toolchain installed first,
+as required for standard RDK development. 
 
 This will create a file called `ipl3_dev.z64` that contains
 the development version of IPL3. Thanks to a special signed
@@ -279,17 +279,17 @@ decompression code (stored in a special segment), and then will use it
 to decompress the rest of the segments. IPL3 itself does not ship
 any compression algorithm.
 
-For libdragon applications, everything is supported via `n64.mk` and the standard
-Makefile; by default, ELF files are compressed with libdragon "level 1"
+For RDK applications, everything is supported via `n64.mk` and the standard
+Makefile; by default, ELF files are compressed with RDK "level 1"
 compression (LZ4 at the time of writing), which is normally so fast that even
 speeds up loading compared to an uncompressed file. If you want to change
 the compression level, you can set `N64_ROM_ELFCOMPRESS` to the compression
 level in your `Makefile` (eg: `N64_ROM_ELFCOMPRESS=3`) .
 
-If you want to compress your own ELF, written without libdragon, the easiest
-option is to use libdragon's `n64elfcompress` tool (which has no dependencies
-with the rest of libdragon). The tool will compress ELF files using one of
-libdragon's builtin compression algorithms, as specified on the command line,
+If you want to compress your own ELF, written without RDK, the easiest
+option is to use RDK's `n64elfcompress` tool (which has no dependencies
+with the rest of RDK). The tool will compress ELF files using one of
+RDK's builtin compression algorithms, as specified on the command line,
 and the resulting file will be loadable by IPL3.
 
 NOTE: at the moment of writing, `n64elfcompress` discards all sections in the

@@ -2,7 +2,7 @@
     n64dso-msym: generate a main executable symbol table from an ELF file
     Written by Liam Coleman <gamemaster@gamemaster.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the RDK SDK.
 
     This is free and unencumbered software released into the public domain.
 
@@ -53,7 +53,7 @@ void print_args(const char *name)
     fprintf(stderr, "Command-line flags:\n");
     fprintf(stderr, "   -v/--verbose            Verbose output\n");
     fprintf(stderr, "\n");
-    fprintf(stderr, "This program requires a libdragon toolchain installed in $N64_INST.\n");
+    fprintf(stderr, "This program requires a RDK toolchain installed in $N64_INST.\n");
 }
 
 void add_export_sym(const char *name, uint32_t value, uint32_t size)
@@ -228,7 +228,7 @@ int main(int argc, char **argv)
         print_args(argv[0]);
         return 1;
     }
-    //Get libdragon install directory
+    //Get RDK install directory
     gccprefix_triplet = n64_gccprefix_triplet();
     if (!gccprefix_triplet) {
         // Do not mention N64_GCCPREFIX in the error message, since it is

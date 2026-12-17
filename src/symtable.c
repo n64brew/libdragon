@@ -6,7 +6,7 @@
  *
  * # N64 SYMT Format v5
  *
- * This document describes version 5 of the Symbol Table format (SYMT) used by Libdragon for
+ * This document describes version 5 of the Symbol Table format (SYMT) used by RDK for
  * runtime symbolization and backtracing.
  *
  * The format is designed to be extremely compact in ROM while requiring a minimal fixed amount of
