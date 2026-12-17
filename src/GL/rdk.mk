@@ -1,4 +1,4 @@
-LIBDRAGON_OBJS += \
+RDK_OBJS += \
 	$(BUILD_DIR)/GL/gl.o \
 	$(BUILD_DIR)/GL/lighting.o \
 	$(BUILD_DIR)/GL/matrix.o \

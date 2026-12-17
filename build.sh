@@ -59,7 +59,7 @@ JOBS="${JOBS:-1}" # If getconf returned nothing, default to 1
 # Clean, build, and install RDK + tools
 sudoMakeWithParams install-mk
 makeWithParams clobber
-makeWithParams libdragon tools
+makeWithParams rdk tools
 sudoMakeWithParams install tools-install
 
 if [ "$TEST_MODE" = true ]; then

@@ -321,7 +321,7 @@ static void version_callback(void *ctx, char *key, char *value)
 bool sys_get_version(sys_version_t *version)
 {
     size_t size;
-    pi_addr_t version_addr = rompak_search_ext("libdragon.version", &size);
+    pi_addr_t version_addr = rompak_search_ext("rdk.version", &size);
     if (!version_addr) {
         return false;
     }

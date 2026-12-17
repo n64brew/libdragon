@@ -1,4 +1,4 @@
-LIBDRAGON_OBJS += \
+RDK_OBJS += \
 	$(BUILD_DIR)/kernel/kernel.o \
 	$(BUILD_DIR)/kernel/cthreads.o \
 	$(BUILD_DIR)/kernel/ktls.o \

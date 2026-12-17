@@ -31,7 +31,7 @@
  *   includable even in stable projects.
  *
  * @note RDK itself is always built with preview enabled, so a single
- *       libdragon.a serves both stable and preview projects. This means that a
+ *       librdk.a serves both stable and preview projects. This means that a
  *       preview API must never change the layout of a type, the body of an
  *       inline function or the value of a macro that stable code can also see,
  *       otherwise the library and the project would silently disagree on the

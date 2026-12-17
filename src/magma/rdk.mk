@@ -1,4 +1,4 @@
-LIBDRAGON_OBJS += \
+RDK_OBJS += \
 	$(BUILD_DIR)/magma/magma_math.o \
 	$(BUILD_DIR)/magma/magma.o \
 	$(BUILD_DIR)/magma/mgfx.o \
