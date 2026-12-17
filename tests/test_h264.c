@@ -1,5 +1,5 @@
 #define LIBDRAGON_PROFILE 0
-#include <libdragon.h>
+#include <rdk.h>
 #include <malloc.h>
 #include <stdint.h>
 #include <stdio.h>

@@ -1,7 +1,7 @@
 #ifndef SPHERE_H
 #define SPHERE_H
 
-#include <libdragon.h>
+#include <rdk.h>
 #include <GL/gl.h>
 #include <math.h>
 

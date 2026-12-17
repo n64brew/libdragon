@@ -1,7 +1,7 @@
 #ifndef SPRITE_H
 #define SPRITE_H
 
-#include <libdragon.h>
+#include <rdk.h>
 
 class __attribute__((__visibility__("default"))) Sprite {
 public:

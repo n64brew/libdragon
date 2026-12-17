@@ -1,7 +1,7 @@
 #ifndef BACKGROUND_H
 #define BACKGROUND_H
 
-#include <libdragon.h>
+#include <rdk.h>
 
 class __attribute__((__visibility__("default"))) Background {
 public:

@@ -3,7 +3,7 @@
 #include <malloc.h>
 #include <string.h>
 #include <stdint.h>
-#include <libdragon.h>
+#include <rdk.h>
 
 static resolution_t res = RESOLUTION_320x240;
 static bitdepth_t bit = DEPTH_32_BPP;

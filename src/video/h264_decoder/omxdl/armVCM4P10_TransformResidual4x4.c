@@ -22,7 +22,7 @@
 #include "armVC.h"
 
 #ifdef H264BSD_TEST
-#include <libdragon.h>
+#include <rdk.h>
 #include <stdio.h>
 #endif
 

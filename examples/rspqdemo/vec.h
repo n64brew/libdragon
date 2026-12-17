@@ -39,7 +39,7 @@
 #define VEC_H
 
 #include <stdint.h>
-#include <libdragon.h>
+#include <rdk.h>
 
 enum {
     VEC_CMD_LOAD  = 0x0,

@@ -4,7 +4,7 @@
 #include "microui.h"
 #include <stdbool.h>
 #include <stdint.h>
-#include <libdragon.h>
+#include <rdk.h>
 
 void mu64_init(joypad_port_t joypad_idx, uint8_t font_idx);
 

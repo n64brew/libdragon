@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <sys/time.h>
 #include <malloc.h>
-#include <libdragon.h>
+#include <rdk.h>
 
 #include "constants.h"
 

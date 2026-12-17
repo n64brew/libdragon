@@ -21,7 +21,7 @@
  * draw using it:
  * 
  * @code{.c}
- *      #include <libdragon.h>
+ *      #include <rdk.h>
  * 
  *      enum {
  *          FONT_ARIAL = 1

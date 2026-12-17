@@ -8,7 +8,7 @@
  * RSP before using RDP to draw it.
  */
 
-#include <libdragon.h>
+#include <rdk.h>
 #include "rsp_blend_constants.h"
 
 static uint32_t ovl_id;

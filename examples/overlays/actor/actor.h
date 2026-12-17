@@ -1,7 +1,7 @@
 #ifndef __ACTOR_H
 #define __ACTOR_H
 
-#include <libdragon.h>
+#include <rdk.h>
 #include <stdbool.h>
 
 struct actor_s;

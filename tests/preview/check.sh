@@ -81,16 +81,16 @@ expect_warning() {
     fi
 }
 
-# A stable project must keep building even though libdragon.h also declares
+# A stable project must keep building even though rdk.h also declares
 # preview APIs.
-expect stable compiles "including libdragon.h" '
-#include <libdragon.h>
+expect stable compiles "including rdk.h" '
+#include <rdk.h>
 '
-expect preview compiles "including libdragon.h" '
-#include <libdragon.h>
+expect preview compiles "including rdk.h" '
+#include <rdk.h>
 '
-expect warning compiles "including libdragon.h" '
-#include <libdragon.h>
+expect warning compiles "including rdk.h" '
+#include <rdk.h>
 '
 
 # Headers that the user includes explicitly are locked as a whole.
@@ -106,30 +106,30 @@ for header in GL/gl.h GL/glu.h GL/gl_integration.h; do
 "
 done
 
-# Single entry points reached through libdragon.h are locked one at a time.
+# Single entry points reached through rdk.h are locked one at a time.
 expect stable rejected "calling a preview function" '
-#include <libdragon.h>
+#include <rdk.h>
 float f(void) { return model64_anim_get_length(0, "anim"); }
 '
 expect preview compiles "using a preview API" '
-#include <libdragon.h>
+#include <rdk.h>
 float f(void) { model64_t *m = model64_load("x"); return model64_anim_get_length(m, "anim"); }
 '
 
 # Warning mode: the call must succeed, but still emit a preview diagnostic.
 expect warning compiles "calling a preview function" '
-#include <libdragon.h>
+#include <rdk.h>
 float f(void) { return model64_anim_get_length(0, "anim"); }
 '
 expect_diagnostic warning "calling a preview function warns" '
-#include <libdragon.h>
+#include <rdk.h>
 float f(void) { return model64_anim_get_length(0, "anim"); }
 '
 
 # Taking the address of a preview function sidesteps the error attribute, so
 # only the deprecated backstop reports it.
 expect_diagnostic stable "taking the address of a preview function" '
-#include <libdragon.h>
+#include <rdk.h>
 void *p = (void*)model64_free;
 '
 

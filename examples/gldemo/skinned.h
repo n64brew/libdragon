@@ -1,7 +1,7 @@
 #ifndef SKINNED_H
 #define SKINNED_H
 
-#include <libdragon.h>
+#include <rdk.h>
 #include <GL/gl.h>
 #include <stdint.h>
 

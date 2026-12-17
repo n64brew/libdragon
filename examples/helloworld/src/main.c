@@ -1,4 +1,4 @@
-#include <libdragon.h>
+#include <rdk.h>
 
 int main(void) {
     // libdragon subsystems are typically initialized on demand by calling

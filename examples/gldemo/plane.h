@@ -1,7 +1,7 @@
 #ifndef PLANE_H
 #define PLANE_H
 
-#include <libdragon.h>
+#include <rdk.h>
 #include <GL/gl.h>
 #include <math.h>
 

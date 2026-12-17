@@ -1,4 +1,4 @@
-#include <libdragon.h>
+#include <rdk.h>
 
 // Mixer channel allocation
 #define CHANNEL_SFX1    0

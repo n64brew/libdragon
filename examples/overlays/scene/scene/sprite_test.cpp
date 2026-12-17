@@ -1,4 +1,4 @@
-#include <libdragon.h>
+#include <rdk.h>
 #include "sprite_test.h"
 
 //List of sprite filenames

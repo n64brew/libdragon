@@ -2,7 +2,7 @@
 #include <malloc.h>
 #include <string.h>
 #include <stdint.h>
-#include <libdragon.h>
+#include <rdk.h>
 
 static const int MAX_SPRITES = 4;
 static char *sprites_rom[] = {

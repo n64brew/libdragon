@@ -7,7 +7,7 @@
  * #samplebuffer_get is verified against it. Covers declared append
  * granularity, seeks, undos, and 8-bit odd-wrap parity.
  */
-#include <libdragon.h>
+#include <rdk.h>
 #include <stdio.h>
 #include <string.h>
 #include <stdbool.h>

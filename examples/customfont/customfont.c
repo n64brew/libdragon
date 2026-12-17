@@ -2,7 +2,7 @@
 #include <malloc.h>
 #include <string.h>
 #include <stdint.h>
-#include <libdragon.h>
+#include <rdk.h>
 
 int main(void)
 {

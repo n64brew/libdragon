@@ -1,4 +1,4 @@
-#include <libdragon.h>
+#include <rdk.h>
 
 // Number of frame back buffers we reserve.
 // These buffers are used to render the video ahead of time.

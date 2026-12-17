@@ -4,7 +4,7 @@
 */
 
 #include "microuiN64.h"
-#include "libdragon.h"
+#include "rdk.h"
 
 #define FONT_SIZE  8
 #define TILE_WIDTH 10

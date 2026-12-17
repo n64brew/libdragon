@@ -5,7 +5,7 @@
  * Covers in-mixer VADPCM and PCM resampling, streamed and resident waveforms,
  * looping (including mixer_ch_set_loop), and channel allocation.
  */
-#include <libdragon.h>
+#include <rdk.h>
 #include <malloc.h>
 #include <math.h>
 #include <stdint.h>

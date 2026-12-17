@@ -28,7 +28,7 @@
  * START save, Z reload the saved doodle.
  */
 
-#include <libdragon.h>
+#include <rdk.h>
 #include <string.h>
 
 /// Canvas dimensions in cells. 48*32 = 1536 cells stored 1 bit each = 192 bytes,

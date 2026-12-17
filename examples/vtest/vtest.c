@@ -3,7 +3,7 @@
 #include <malloc.h>
 #include <string.h>
 #include <stdint.h>
-#include <libdragon.h>
+#include <rdk.h>
 
 void printText(surface_t* dc, char *msg, int x, int y)
 {

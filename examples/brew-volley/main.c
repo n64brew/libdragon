@@ -1,4 +1,4 @@
-#include <libdragon.h>
+#include <rdk.h>
 #include <math.h>
 
 static sprite_t *background_sprite;
