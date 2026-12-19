@@ -9,7 +9,7 @@
 #define __RDK_RDK_H
 
 /**
- * @defgroup rdk rdk
+ * @defgroup rdk Reality Development Kit
  * @brief Low level runtime for homebrew development on the N64 platform.
  *
  * The Reality Development Kit (RDK) handles the hardware interfaces to the various systems in the N64.
