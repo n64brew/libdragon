@@ -30,8 +30,8 @@
  *
  */
 
-#ifndef LIBDRAGON_PIFILE_H
-#define LIBDRAGON_PIFILE_H
+#ifndef RDK_PIFILE_H
+#define RDK_PIFILE_H
 
 #include "preview.h"
 #include "n64types.h"
@@ -44,7 +44,7 @@
  * This function initializes the PI file system. After calling this function,
  * the "pi:/" filesystem will be available to open files via fopen().
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void pifile_init(void);
 
 /**
@@ -62,7 +62,7 @@ void pifile_init(void);
  * 
  * @return              FILE pointer to use with standard C functions (fread, fclose)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 FILE *pifile_open(pi_addr_t base, size_t size, uint32_t flags);
 
 #endif

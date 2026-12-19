@@ -4,8 +4,8 @@
  * @brief Debugging Support
  */
 
-#ifndef __LIBDRAGON_DEBUG_H
-#define __LIBDRAGON_DEBUG_H
+#ifndef __RDK_DEBUG_H
+#define __RDK_DEBUG_H
 
 #include <stdbool.h>
 #include <stdio.h>
@@ -70,8 +70,8 @@ extern "C" {
  *
  * When this feature is activated, and assuming a SD card is
  * inserted into the cartridge slot and its read-only physical
- * switch is disabled, libdragon will write the logging stream
- * to a file called "libdragon.log" on the root of the card.
+ * switch is disabled, RDK will write the logging stream
+ * to a file called "rdk.log" on the root of the card.
  * If the file already exists, logging will be appended to it.
  *
  * The SD card must be formatted in either FAT16, FAT32 or ExFat.
@@ -174,7 +174,7 @@ extern "C" {
 	void debug_close_sdfs(void);
 
 	/**
-	 * @brief Initialize debugging features of libdragon.
+	 * @brief Initialize debugging features of RDK.
 	 *
 	 * This function should be called at the beginning of main to request
 	 * activation of debugging features. Passing DEBUG_FEATURE_ALL will
@@ -194,7 +194,7 @@ extern "C" {
 		if (features & DEBUG_FEATURE_FILE_SD)
 			ok = debug_init_sdfs("sd:/", -1) || ok;
 		if (features & DEBUG_FEATURE_LOG_SD)
-			ok = debug_init_sdlog("sd:/libdragon.log", "a");
+			ok = debug_init_sdlog("sd:/rdk.log", "a");
 		return ok;
 	}
 
@@ -222,7 +222,7 @@ extern "C" {
 	 * debugging experience because it is possible to attach a formatted
 	 * string that will be displayed in case the assert triggers.
 	 *
-	 * Assertion in general are supported by libdragon even without this
+	 * Assertion in general are supported by RDK even without this
 	 * debugging library: they abort execution displaying a console screen
 	 * with the error message. Moreover, the assertion is also printed on
 	 * stderr, so when using this debug library, it can be read on PC using
@@ -271,7 +271,7 @@ void debug_hexdump(const void *buffer, int size);
  * the context of an error.
  * 
  * The implementation of this function relies on the lower level #backtrace and
- * #backtrace_symbols functions, which are implemented in libdragon itself via
+ * #backtrace_symbols functions, which are implemented in RDK itself via
  * a symbol table embedded in the ROM. See #backtrace_symbols for more information.
  * 
  * @see #backtrace

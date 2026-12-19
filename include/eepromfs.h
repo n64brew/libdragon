@@ -5,8 +5,8 @@
  * @brief EEPROM Filesystem
  * @ingroup eeprom
  */
-#ifndef __LIBDRAGON_EEPROMFS_H
-#define __LIBDRAGON_EEPROMFS_H
+#ifndef __RDK_EEPROMFS_H
+#define __RDK_EEPROMFS_H
 
 
 #include <stddef.h>
@@ -85,7 +85,7 @@ typedef struct eepfs_entry_t
      * of the file and append it to the file itself. The checksum
      * will also be automatically verified when the file is read.
      */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     bool checksum;
     /**
       * @brief Keep a backup copy of the file in the EEPROM.
@@ -103,7 +103,7 @@ typedef struct eepfs_entry_t
       * to store 2 extra bytes (1 per copy) to keep a reference to the
       * newest copy of the file.
       */
-     LIBDRAGON_PREVIEW_SYM
+     RDK_PREVIEW_SYM
      bool backup;
 } eepfs_entry_t;
 

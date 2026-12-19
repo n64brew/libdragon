@@ -2,8 +2,8 @@
  * @file magma_internal.h
  * @author Dennis Heinze <dennis.heinze@mailbox.org>
  */
-#ifndef __LIBDRAGON_MAGMA_INTERNAL_H
-#define __LIBDRAGON_MAGMA_INTERNAL_H
+#ifndef __RDK_MAGMA_INTERNAL_H
+#define __RDK_MAGMA_INTERNAL_H
 
 #include "magma.h"
 

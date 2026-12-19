@@ -5,8 +5,8 @@
  * @ingroup rdpq
  */
 
-#ifndef LIBDRAGON_RDPQ_TEX_H
-#define LIBDRAGON_RDPQ_TEX_H
+#ifndef RDK_RDPQ_TEX_H
+#define RDK_RDPQ_TEX_H
 
 #include "preview.h"
 #include "rdpq.h"
@@ -202,7 +202,7 @@ int rdpq_tex_upload_sub(rdpq_tile_t tile, const surface_t *tex, const rdpq_texpa
  * @return true      The surface fits in TMEM
  * @return false     The surface does not fit in TMEM
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool rdpq_tex_can_upload(const surface_t *tex);
 
 /**
@@ -337,7 +337,7 @@ typedef struct rdpq_blitparms_s {
     float scale_y;      ///< Vertical scale factor to apply to the surface. This scaling is applied along the Y axis before rotation. If 0, no scaling is performed (the same as 1.0f). If negative, vertical flipping is applied
     float theta;        ///< Counter-clockwise rotation angle in radians
     
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     bool allow_xform;   ///< True if blit should be affected by transforms applied by rdpq_xform @preview
     
     // FIXME: replace this with CPU tracking of filtering mode?

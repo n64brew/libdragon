@@ -29,7 +29,7 @@
  * Layout of ROM
  * =============
  * 
- * The following tables detail how a standard libdragon ROM using this IPL3
+ * The following tables detail how a standard RDK ROM using this IPL3
  * boot code is laid out. There are two different layouts, depending on whether
  * we are using the production or development IPL3.
  * 
@@ -72,14 +72,14 @@
 
 #include <stdint.h>
 #include <stdbool.h>
-#include "minidragon.h"
+#include "minirdk.h"
 #include "debug.h"
 #include "rdram.h"
 #include "entropy.h"
 #include "loader.h"
 
 __attribute__((section(".banner"), used))
-const char banner[32] = " Libdragon IPL3 " " Coded by Rasky ";
+const char banner[32] = "    RDK IPL3    " " Coded by Rasky ";
 
 // These register contains boot flags passed by IPL2. Define them globally
 // during the first stage of IPL3, so that the registers are not reused.
@@ -115,7 +115,7 @@ const rom_header_t header = {
     // iQue OS to use the same memory region used by the ELF.
     .boot_address = 0x80000400,
     // Default title name
-    .title = "Libdragon           ",
+    .title = "Reality Dev Kit     ",
 };
 
 
@@ -263,7 +263,7 @@ void stage1(void)
 {
     entropy_init();
     usb_init();
-    debugf("Libdragon IPL3");
+    debugf("RDK IPL3");
 
     entropy_add(C0_COUNT());
     entropy_add(*DP_CLOCK);    

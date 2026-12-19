@@ -110,7 +110,7 @@ struct xm_sample_s {
 	uint64_t latest_trigger;
 
 	#ifdef N64
-	wav64_t *wave;	// libdragon wav64 sample
+	wav64_t *wave;	// RDK wav64 sample
 	#endif
 
 	union {

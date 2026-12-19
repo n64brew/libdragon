@@ -28,7 +28,7 @@
 
 /**
  * @defgroup dl Dynamic linker subsystem
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Interface to libdl-style dynamic linker
  *
  * The dynamic linker subsystem allows users to load code from the

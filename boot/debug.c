@@ -23,7 +23,7 @@
  * because subsequent reads are not correctly synchronized (given that PI
  * writes are asynchronous). Writing to flashcart registers requires writing
  * to the PI space; to workaround this, the debugging code calls a io_write
- * function (defined in minidragon.c) which is instead loaded in DMEM as part
+ * function (defined in minirdk.c) which is instead loaded in DMEM as part
  * of the IPL3 code. This is the only debugging-related function stored in
  * DMEM with the rest of IPL3, but it's very little (only a handful of
  * instructions).
@@ -36,7 +36,7 @@
 #include <stdarg.h>
 #include <stdint.h>
 #include <stdbool.h>
-#include "minidragon.h"
+#include "minirdk.h"
 
 #define ROUND_UP(n, d) ({ \
 	typeof(n) _n = n; typeof(d) _d = d; \
@@ -111,7 +111,7 @@ static uint32_t debug_pipe = 0;
 static uint32_t ique_addr = 0;
 
 
-// Call io_write (defined in minidragon.c) which is in DMEM with the rest of IPL3.
+// Call io_write (defined in minirdk.c) which is in DMEM with the rest of IPL3.
 // Since debugging code is instead run directly from ROM, we need a far call.
 __attribute__((far))
 extern void io_write(uint32_t vaddrx, uint32_t value);

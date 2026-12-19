@@ -40,7 +40,7 @@
  *    if you are porting a 3D engine that runs T&L on the CPU but you want
  *    to draw triangles using RDP.
  * 
- * For a full 3D project, libdragon offers a full 3D API via the OpenGL API
+ * For a full 3D project, RDK offers a full 3D API via the OpenGL API
  * (see gl.h); OpenGL internally uses rdpq, but it is unlikely that you will
  * need to call rdpq directly when you are using OpenGL.
  * 
@@ -142,8 +142,8 @@
  * 
  */
 
-#ifndef __LIBDRAGON_RDPQ_H
-#define __LIBDRAGON_RDPQ_H
+#ifndef __RDK_RDPQ_H
+#define __RDK_RDPQ_H
 
 
 #include <stdint.h>
@@ -390,7 +390,7 @@ uint32_t rdpq_config_disable(uint32_t cfg_disable_bits);
  * @brief Low level function to set the components of the chroma key
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void rdpq_set_chromakey_parms(color_t color, 
     int edge_r, int edge_g, int edge_b,
     int width_r, int width_g, int width_b)
@@ -1536,7 +1536,7 @@ inline void rdpq_set_combiner_raw(uint64_t comb) {
  *
  * @return     THe current value of the combiner register.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 uint64_t rdpq_get_combiner_raw(void);
 
 /**
@@ -1612,7 +1612,7 @@ void rdpq_exec(void *buffer, int size);
  * @param func          Callback function to call 
  * @param arg           Argument to pass to the callback function
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_call_deferred(void (*func)(void *), void *arg);
 
 /**

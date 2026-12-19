@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Script to add or update Doxygen author headers in libdragon C/C++/header files.
+Script to add or update Doxygen author headers in RDK C/C++/header files.
 
 This script is meant to be run on the preview branch, where the whole history
 of file changes can be inspected. Backport to trunks are always squashed so

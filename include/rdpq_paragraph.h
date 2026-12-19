@@ -5,8 +5,8 @@
  * @ingroup rdpq
  */
 
-#ifndef LIBDRAGON_RDPQ_PARAGRAPH_H
-#define LIBDRAGON_RDPQ_PARAGRAPH_H
+#ifndef RDK_RDPQ_PARAGRAPH_H
+#define RDK_RDPQ_PARAGRAPH_H
 
 #include <stdint.h>
 #include <string.h>

@@ -1,5 +1,5 @@
 
-LIBDRAGON_OBJS += \
+RDK_OBJS += \
 	$(BUILD_DIR)/joybus/bio_sensor.o \
 	$(BUILD_DIR)/joybus/controller.o \
 	$(BUILD_DIR)/joybus/cpak.o \

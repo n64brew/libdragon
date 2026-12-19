@@ -2,10 +2,10 @@
  * @file shrinkler_dec_internal.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef LIBDRAGON_COMPRESS_SHRINKLER_DEC_INTERNAL_H
-#define LIBDRAGON_COMPRESS_SHRINKLER_DEC_INTERNAL_H
+#ifndef RDK_COMPRESS_SHRINKLER_DEC_INTERNAL_H
+#define RDK_COMPRESS_SHRINKLER_DEC_INTERNAL_H
 
-// Keep this header self-contained (used both by libdragon and host tools)
+// Keep this header self-contained (used both by RDK and host tools)
 #include <stdint.h>
 #include <stdbool.h>
 #include <stddef.h>

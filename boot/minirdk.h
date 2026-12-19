@@ -1,9 +1,9 @@
 /**
- * @file minidragon.h
+ * @file minirdk.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef BOOT_MINIDRAGON_H
-#define BOOT_MINIDRAGON_H
+#ifndef BOOT_MINIRDK_H
+#define BOOT_MINIRDK_H
 
 #include <stdint.h>
 

@@ -1,4 +1,4 @@
-LIBDRAGON_OBJS += \
+RDK_OBJS += \
 	$(BUILD_DIR)/rdpq/rdpq.o \
 	$(BUILD_DIR)/rdpq/rsp_rdpq.o \
 	$(BUILD_DIR)/rdpq/rdpq_debug.o \

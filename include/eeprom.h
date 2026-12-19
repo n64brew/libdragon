@@ -7,13 +7,13 @@
  * @ingroup eeprom
  */
 
-#ifndef __LIBDRAGON_EEPROM_H
-#define __LIBDRAGON_EEPROM_H
+#ifndef __RDK_EEPROM_H
+#define __RDK_EEPROM_H
 
 
 /**
  * @defgroup peripherals Peripherals subsystem
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Management of serial peripherals, reachable through Joybus
  * 
  * This module contains higher-level routine to access different peripherals
@@ -52,12 +52,12 @@
  *
  * Activating EEPROM in emulators or flashcarts
  * --------------------------------------------
- * Libdragon offers support to advertise the need of an EEPROM to emulators
+ * RDK offers support to advertise the need of an EEPROM to emulators
  * and flashcarts. To do so, add <code>N64_ROM_SAVETYPE=eeprom4k</code> or
  * <code>N64_ROM_SAVETYPE=eeprom16k</code> to your Makefile. 
  *
  * This uses the advanced homebrew header which is supported by most emulators
- * and flashcarts compatible with libdragon. It still advised to use the
+ * and flashcarts compatible with RDK. It still advised to use the
  * #eeprom_present and #eeprom_total_blocks functions to probe the EEPROM
  * and gracefully handles the case where no EEPROM is present, even if it
  * was requested.
@@ -211,7 +211,7 @@ void eeprom_write_bytes( const void * src, size_t start, size_t len );
  *
  * @return true if background flush is currently active, false otherwise.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool eeprom_is_busy(void);
 
 
@@ -229,7 +229,7 @@ bool eeprom_is_busy(void);
  *       long time, up to hundreds of milliseconds. Therefore it should be
  *       used only when there is no graphics or audio to process.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void eeprom_wait_idle(void);
 
 #ifdef __cplusplus

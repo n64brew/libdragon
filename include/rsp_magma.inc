@@ -263,7 +263,7 @@ Mg_Clipping:
 	RSPQ_EndOverlayHeader
 
     .align 4
-    .ascii "Dragon RSP Magma"
+    .ascii " RDK RSP Magma  "
     .ascii "Code by snacchus"
 
     .align 4

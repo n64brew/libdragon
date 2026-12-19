@@ -4,8 +4,8 @@
  * @brief Joybus Subsystem
  * @ingroup joybus
  */
-#ifndef __LIBDRAGON_JOYBUS_H
-#define __LIBDRAGON_JOYBUS_H
+#ifndef __RDK_JOYBUS_H
+#define __RDK_JOYBUS_H
 
 
 #include <assert.h>
@@ -266,13 +266,13 @@ typedef enum {
  * Libraries can register callbacks to be notified of detection events for
  * any type of device via #joybus_register_detection_callback.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void joybus_init(void);
 
 /** @brief Deinitialize the joybus subsystem and detection support
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void joybus_close(void);
 
 
@@ -320,7 +320,7 @@ void joybus_exec_async(const void * input, joybus_callback_t callback, void *ctx
 /**
  * @brief Write a 64-byte block of data to the PIF and read the 64-byte result.
  * 
- * This function is not a stable feature of the libdragon API and should be
+ * This function is not a stable feature of the RDK API and should be
  * considered experimental!
  * 
  * The usage of this function will likely change as a result of the ongoing
@@ -346,7 +346,7 @@ void joybus_exec( const void* input, void* output );
  * 
  * For reading controllers, use the @ref joypad "Joypad Subsystem" instead.
  * 
- * This function is not a stable feature of the libdragon API and should be
+ * This function is not a stable feature of the RDK API and should be
  * considered experimental!
  * 
  * The usage of this function will likely change as a result of the ongoing
@@ -408,7 +408,7 @@ inline void joybus_exec_cmd(
  * that uses the send and recv fields of the struct to set the
  * proper arguments.
  * 
- * This is not a stable feature of the libdragon API and should
+ * This is not a stable feature of the RDK API and should
  * be considered experimental!
  * 
  * The usage of this macro will likely change as a result of the
@@ -480,7 +480,7 @@ typedef void (*joybus_detection_callback_t)(
  * 
  * @see #joybus_unregister_detection_callback
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void joybus_register_detection_callback(joybus_detection_callback_t callback, void *ctx);
 
 /**
@@ -490,7 +490,7 @@ void joybus_register_detection_callback(joybus_detection_callback_t callback, vo
  * @param callback      The callback function to unregister.
  * @param ctx           User-defined context pointer passed to the callback.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void joybus_unregister_detection_callback(joybus_detection_callback_t callback, void *ctx);
 
 /**
@@ -505,7 +505,7 @@ void joybus_unregister_detection_callback(joybus_detection_callback_t callback, 
  * second. This function can be used to force an immediate poll, for example
  * after initializing the Joybus subsystem via #joybus_init.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void joybus_detect_now(void);
 
 /**

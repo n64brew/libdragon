@@ -9,8 +9,8 @@
  * rendering or pacing; it only decides what the caller should do (render next,
  * skip next, or seek and render).
  */
-#ifndef LIBDRAGON_VIDEO_SYNC_H
-#define LIBDRAGON_VIDEO_SYNC_H
+#ifndef RDK_VIDEO_SYNC_H
+#define RDK_VIDEO_SYNC_H
 
 #include <stdbool.h>
 
@@ -71,7 +71,7 @@ typedef struct video_sync_params_s {
  * @brief Create a video sync helper.
  *
  * @param v     Video handle. Ownership is not transferred.
- * @param p     Optional parameters (NULL for defaults). Libdragon-style: fields left
+ * @param p     Optional parameters (NULL for defaults). RDK-style: fields left
  *              at 0 are treated as "use default".
  */
 video_sync_t* video_sync_create(video_t *v, const video_sync_params_t *p);

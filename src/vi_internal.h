@@ -3,8 +3,8 @@
  * @author SpookyIluha <https://github.com/SpookyIluha>
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef __LIBDRAGON_VI_INTERNAL_H
-#define __LIBDRAGON_VI_INTERNAL_H
+#ifndef __RDK_VI_INTERNAL_H
+#define __RDK_VI_INTERNAL_H
 
 #include "vi.h"
 

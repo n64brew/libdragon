@@ -5,8 +5,8 @@
  * @brief DragonFS
  * @ingroup dfs
  */
-#ifndef __LIBDRAGON_DRAGONFS_H
-#define __LIBDRAGON_DRAGONFS_H
+#ifndef __RDK_DRAGONFS_H
+#define __RDK_DRAGONFS_H
 
 /**
  * @defgroup dfs DragonFS
@@ -21,7 +21,7 @@
  * based off of FAT with consideration into application and limitations of the N64.
  *
  * The filesystem can be generated using 'mkdfs' which is included in the 'tools'
- * directory of libdragon.  Due to the read-only nature, DFS does not support empty
+ * directory of RDK.  Due to the read-only nature, DFS does not support empty
  * files or empty directories.  Attempting to create a filesystem with either of
  * these using 'mkdfs' will result in an error.  If a filesystem contains either empty
  * files or empty directories, the result of manipulating the filesystem is undefined.

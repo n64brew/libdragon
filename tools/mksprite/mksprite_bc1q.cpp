@@ -81,7 +81,7 @@
     ------------------------------------------------------------------------
     Raw BC1 is already a fixed 4 bpp and, taken alone, is nearly incompressible:
     endpoints and indices look like high-entropy noise. BC1Q is designed for the
-    fact that libdragon stores the asset through a generic compressor (aplib by
+    fact that RDK stores the asset through a generic compressor (aplib by
     default here, see BC1Q_ASSET_COMPRESSION; lz4hc / shrinkler also possible),
     so the encoder optimizes *post-compression* size, not the raw 8-byte block:
 

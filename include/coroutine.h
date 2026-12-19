@@ -5,8 +5,8 @@
  * @ingroup lowlevel
  */
 
-#ifndef LIBDRAGON_COROUTINE_H
-#define LIBDRAGON_COROUTINE_H
+#ifndef RDK_COROUTINE_H
+#define RDK_COROUTINE_H
 
 #include "preview.h"
 #include "ucontext.h"
@@ -33,7 +33,7 @@ typedef struct coroutine_s coroutine_t;
  * @param stack_size stack size to be allocated
  * @return created coroutine
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 coroutine_t *coro_create(void (*fn)(void *), void *arg, size_t stack_size);
 
 /**
@@ -46,7 +46,7 @@ coroutine_t *coro_create(void (*fn)(void *), void *arg, size_t stack_size);
  * 
  * @param co coroutine to resume
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void coro_resume(coroutine_t *co);
 
 /**
@@ -56,7 +56,7 @@ void coro_resume(coroutine_t *co);
  * This can be used within the context of a coroutine to pause execution.
  * When doing so, it gives back control to the code that called coro_resume.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void coro_yield(void);
 
 /**
@@ -73,7 +73,7 @@ void coro_yield(void);
  * 
  * @param ticks minimum time to wait in ticks
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void coro_sleep(uint64_t ticks);
 
 /**
@@ -85,7 +85,7 @@ void coro_sleep(uint64_t ticks);
  * 
  * @param co coroutine to free
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void coro_destroy(coroutine_t *co);
 
 /**
@@ -95,7 +95,7 @@ void coro_destroy(coroutine_t *co);
  * @param co coroutine to check
  * @return true if finished
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool coro_finished(coroutine_t *co);
 
 /**
@@ -110,7 +110,7 @@ bool coro_finished(coroutine_t *co);
  * 
  * @return active coroutine, NULL if in main context
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 coroutine_t* coro_get_current(void);
 
 #ifdef __cplusplus

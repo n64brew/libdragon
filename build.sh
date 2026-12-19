@@ -18,7 +18,7 @@ done
 
 if [[ -z ${N64_INST-} ]]; then
   echo N64_INST environment variable is not defined
-  echo Please set N64_INST to point to your libdragon toolchain directory
+  echo Please set N64_INST to point to your RDK toolchain directory
   exit 1
 fi
 
@@ -56,10 +56,10 @@ sudoMakeWithParams(){
 JOBS="${JOBS:-$(getconf _NPROCESSORS_ONLN)}"
 JOBS="${JOBS:-1}" # If getconf returned nothing, default to 1
 
-# Clean, build, and install libdragon + tools
+# Clean, build, and install RDK + tools
 sudoMakeWithParams install-mk
 makeWithParams clobber
-makeWithParams libdragon tools
+makeWithParams rdk tools
 sudoMakeWithParams install tools-install
 
 if [ "$TEST_MODE" = true ]; then
@@ -68,7 +68,7 @@ if [ "$TEST_MODE" = true ]; then
 fi
 
 if [ "$BUILD_EXAMPLES" = true ]; then
-  # Build examples - libdragon must be already installed at this point,
+  # Build examples - RDK must be already installed at this point,
   # so first clobber the build to make sure that everything works against the
   # installed version rather than using local artifacts.
   makeWithParams clobber
@@ -76,4 +76,4 @@ if [ "$BUILD_EXAMPLES" = true ]; then
 fi
 
 echo
-echo Libdragon built successfully!
+echo RDK built successfully!

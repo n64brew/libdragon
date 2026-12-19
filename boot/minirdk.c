@@ -1,8 +1,8 @@
 /**
- * @file minidragon.c
+ * @file minirdk.c
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#include "minidragon.h"
+#include "minirdk.h"
 #include <stdint.h>
 
 void io_write(uint32_t vaddrx, uint32_t value)

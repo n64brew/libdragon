@@ -1,8 +1,8 @@
 /*
-    audioconv64: convert audio files to the format used by the Libdragon SDK
+    audioconv64: convert audio files to the format used by the Reality Development Kit
 	Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
 

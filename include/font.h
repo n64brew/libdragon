@@ -5,8 +5,8 @@
  * @brief Font Data
  * @ingroup graphics
  */
-#ifndef __LIBDRAGON_FONT
-#define __LIBDRAGON_FONT
+#ifndef __RDK_FONT
+#define __RDK_FONT
 
 /** 
  * @brief Monochrome fixed-width font

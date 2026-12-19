@@ -1,8 +1,8 @@
 /*
-    mkmodel: convert glTF 2.0 models into the model64 format for libdragon
+    mkmodel: convert glTF 2.0 models into the model64 format for RDK
     Written by Dennis Heinze <dennisjp.heinze@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
 
@@ -30,7 +30,7 @@
 #define CGLTF_IMPLEMENTATION
 #include "cgltf.h"
 
-//Macros copied from utils.h in libdragon src directory
+//Macros copied from utils.h in RDK src directory
 #define ROUND_UP(n, d) ({ \
     typeof(n) _n = n; typeof(d) _d = d; \
     (((_n) + (_d) - 1) / (_d) * (_d)); \
@@ -137,7 +137,7 @@ uint32_t get_type_size(uint32_t type)
 
 void print_args( char * name )
 {
-    fprintf(stderr, "mkmodel -- Convert glTF 2.0 models into the model64 format for libdragon\n\n");
+    fprintf(stderr, "mkmodel -- Convert glTF 2.0 models into the model64 format for RDK\n\n");
     fprintf(stderr, "Usage: %s [flags] <input files...>\n", name);
     fprintf(stderr, "\n");
     fprintf(stderr, "Command-line flags:\n");

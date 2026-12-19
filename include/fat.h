@@ -5,12 +5,12 @@
  * @ingroup lowlevel
  * 
  * This file allows multiple clients to access and use the FatFs library 
- * within libdragon for different scopes.
+ * within RDK for different scopes.
  * 
  * FatFs is a generic FAT filesystem module for small embedded systems,
  * written by ChaN. It is available at http://elm-chan.org/fsw/ff/00index_e.html.
  * 
- * FatFs is currently used by libdragon for a single use case: to implement
+ * FatFs is currently used by RDK for a single use case: to implement
  * access to the SD card in flashcarts. This access is currently implemented
  * by the debug library (debug.h), initialized via #debug_init_sdfs.
  * 
@@ -21,8 +21,8 @@
  * will then be able to access via standard C file operations.
  */
 
-#ifndef LIBDRAGON_FAT_H
-#define LIBDRAGON_FAT_H
+#ifndef RDK_FAT_H
+#define RDK_FAT_H
 
 #include <stdint.h>
 #include "preview.h"
@@ -240,7 +240,7 @@ typedef struct {
  *         usage
  * @return -1 on mount failure (errno will be set). Eg: corrupted FAT header
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int fat_mount(const char *prefix, const fat_disk_t* disk, int flags);
 
 /**
@@ -256,7 +256,7 @@ int fat_mount(const char *prefix, const fat_disk_t* disk, int flags);
  * @return 0 on success
  * @return -1 on failure (errno will be set)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int fat_unmount(int vol_id);
 
 #ifdef __cplusplus

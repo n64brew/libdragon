@@ -5,13 +5,13 @@
  * @brief Asset Subsystem
  * @ingroup asset
  */
-#ifndef __LIBDRAGON_ASSET_H
-#define __LIBDRAGON_ASSET_H
+#ifndef __RDK_ASSET_H
+#define __RDK_ASSET_H
 
 
 /**
  * @defgroup asset Asset Subsystem
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Interfaces for loading assets from ROM or other supports
  * 
  * The asset subsystem is in charge of loading assets. Typically, assets
@@ -55,7 +55,7 @@
  * * Level 1: this is based on LZ4 by Yann Collet. It is extremely fast and
  *   produce reasonable compression ratios. It is so fast at decompression
  *   that our implementation is typically faster at loading and decompressing
- *   a compressed asset, rather than loading it uncompressed. Libdragon tools
+ *   a compressed asset, rather than loading it uncompressed. RDK tools
  *   will compress at level 1 by default.
  * * Level 2: this is based on LZH5 by Haruhiko Okumura, part of the LHA archiver.
  *   It is slower than LZ4, but it produces better compression ratios. It has
@@ -154,7 +154,7 @@ void *asset_load(const char *fn, int *sz);
  *                  asset is not compressed.
  * @return          Allocated buffer filled with the uncompressed asset content
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void* asset_loadf(FILE *f, int *sz);
 
 
@@ -203,7 +203,7 @@ void* asset_loadf(FILE *f, int *sz);
   *               In this case, *buf_size is changed to contain the minimum size
   *               that is required to load this asset.
   */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool asset_loadf_into(FILE *f, int *sz, void *buf, int *buf_size);
 
 /**

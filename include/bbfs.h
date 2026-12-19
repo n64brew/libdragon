@@ -139,8 +139,8 @@
  * in system.c, such as ENOMEM, EPERM, ENFILE, and ENOSYS.
  */
 
-#ifndef LIBDRAGON_BBFS_H
-#define LIBDRAGON_BBFS_H
+#ifndef RDK_BBFS_H
+#define RDK_BBFS_H
 
 #include <stdint.h>
 #include <stdbool.h>
@@ -233,7 +233,7 @@ enum bbfs_error_e {
  * 
  * @return 0 on success, negative value on failure (see #bbfs_error_e)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int bbfs_init(void);
 
 /**
@@ -250,7 +250,7 @@ int bbfs_init(void);
  * @return              Allocated array of block indices, or NULL 
  *                      if file doesn't exist or the filesystem is corrupted
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int16_t* bbfs_get_file_blocks(const char *filename);
 
 /**
@@ -263,7 +263,7 @@ int16_t* bbfs_get_file_blocks(const char *filename);
  * @param fix_errors    If true, try to fix the errors, otherwise just check
  * @return number of errors found in the filesystem
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int bbfs_fsck(bool fix_errors);
 
 

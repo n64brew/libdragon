@@ -21,8 +21,8 @@ extern "C" {
 
 /**
  * @defgroup kernel Multi-threading kernel
- * @ingroup libdragon
- * @brief A multi-threading kernel that can be used by libdragon applications.
+ * @ingroup rdk
+ * @brief A multi-threading kernel that can be used by RDK applications.
  *
  * This module implements a hybrid cooperative/preemptive multi-threaded
  * kernel for parallel execution of code.
@@ -157,7 +157,7 @@ typedef struct kcond_s {
  * @return a pointer to the main thread.
  *
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 kthread_t* kernel_init(void);
 
 /** 
@@ -169,7 +169,7 @@ kthread_t* kernel_init(void);
  * this function should be called only when all created threads
  * are exited or have been killed.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kernel_close(void);
 
 /**
@@ -208,7 +208,7 @@ void kernel_close(void);
  *            this reference if not required; the thread will clean up
  *            after itself when it exits.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 kthread_t* kthread_new(const char *name, int stack_size, int8_t pri,
     int (*user_entry)(void*), void *user_data);
 
@@ -219,7 +219,7 @@ kthread_t* kthread_new(const char *name, int stack_size, int8_t pri,
  * 
  * @return Reference to the current thread
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 kthread_t* kthread_current(void);
 
 
@@ -244,7 +244,7 @@ kthread_t* kthread_current(void);
  * become ready. If you need a block of code to be executed without
  * any context switch, make sure to disable interrupts.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kthread_yield(void);
 
 /**
@@ -257,7 +257,7 @@ void kthread_yield(void);
  * 
  * @param th        Reference to the thread to suspend
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kthread_suspend(kthread_t *th);
 
 /**
@@ -266,7 +266,7 @@ void kthread_suspend(kthread_t *th);
  * 
  * @param th        Reference to the thread to resume
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kthread_resume(kthread_t *th);
 
 /**
@@ -284,7 +284,7 @@ void kthread_resume(kthread_t *th);
  * @param[in]  size     Size of the buffer
  * @return              Number of entries in the backtrace
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int kthread_backtrace(kthread_t *th, void *buffer, int size);
 
 /**
@@ -310,7 +310,7 @@ int kthread_backtrace(kthread_t *th, void *buffer, int size);
  * @param[in] ticks
  *            The number of hardware ticks to sleep.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kthread_sleep(int64_t ticks);
 
 /** 
@@ -332,7 +332,7 @@ void kthread_sleep(int64_t ticks);
  *             higher priority.
  *
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kthread_set_pri(kthread_t *th, int8_t pri);
 
 
@@ -354,7 +354,7 @@ void kthread_set_pri(kthread_t *th, int8_t pri);
  * 
  * @see #kthread_exit
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kthread_kill(kthread_t *th, int res);
 
 /**
@@ -397,7 +397,7 @@ void kthread_kill(kthread_t *th, int res);
  * @param res 		Result value
  */
 __attribute__((noreturn))
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kthread_exit(int res);
 
 /**
@@ -419,7 +419,7 @@ void kthread_exit(int res);
  * @param[in]  th		Reference to the thread to detach (or NULL to
  * 						detach the current thread)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kthread_detach(kthread_t *th);
 
 
@@ -434,7 +434,7 @@ void kthread_detach(kthread_t *th);
  * @param[in]  th		Reference to the thread to wait for
  * @result				Result code of the thread that was joined
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int kthread_join(kthread_t *th);
 
 /**
@@ -455,7 +455,7 @@ int kthread_join(kthread_t *th);
  * @return true             if the thread is finished and successfully joined
  * @return false            if the thread is still running
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool kthread_try_join(kthread_t *th, int *res);
 
 /**
@@ -465,7 +465,7 @@ bool kthread_try_join(kthread_t *th, int *res);
  * @param[in]  th
  *             Reference to thread (NULL = current thread)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 const char* kthread_name(kthread_t *th);
 
 /**
@@ -493,7 +493,7 @@ const char* kthread_name(kthread_t *th);
  * 
  * @see #kmutex_destroy
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kmutex_init(kmutex_t *mutex, uint8_t flags);
 
 /**
@@ -502,7 +502,7 @@ void kmutex_init(kmutex_t *mutex, uint8_t flags);
  * 
  * @param mtx 			Pointer to the mutex to free
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kmutex_destroy(kmutex_t *mtx);
 
 /**
@@ -523,7 +523,7 @@ void kmutex_destroy(kmutex_t *mtx);
  * @see #kmutex_unlock
  * @see #kmutex_try_lock
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kmutex_lock(kmutex_t *mtx);
 
 /**
@@ -532,7 +532,7 @@ void kmutex_lock(kmutex_t *mtx);
  * 
  * @param mtx 			Pointer to the mutex
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kmutex_unlock(kmutex_t *mtx);
 
 /**
@@ -553,7 +553,7 @@ void kmutex_unlock(kmutex_t *mtx);
  * @return true             If the mutex was successfully locked
  * @return false            If the mutex was not locked in time
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool kmutex_try_lock(kmutex_t *mtx, uint32_t ticks);
 
 /**
@@ -569,7 +569,7 @@ bool kmutex_try_lock(kmutex_t *mtx, uint32_t ticks);
  * 
  * @see #kcond_destroy
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kcond_init(kcond_t *cond);
 
 /**
@@ -578,7 +578,7 @@ void kcond_init(kcond_t *cond);
  * 
  * @param cond 			Pointer to the condition variable
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kcond_destroy(kcond_t *cond);
 
 /**
@@ -596,7 +596,7 @@ void kcond_destroy(kcond_t *cond);
  * @see #kcond_signal
  * @see #kcond_broadcast
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kcond_wait(kcond_t *cond, kmutex_t *mtx);
 
 
@@ -617,7 +617,7 @@ void kcond_wait(kcond_t *cond, kmutex_t *mtx);
  * @return true 		If the condition was signaled
  * @return false 		If the condition was not signaled in time
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool kcond_wait_timeout(kcond_t *cond, kmutex_t *mtx, uint32_t ticks);
 
 
@@ -634,7 +634,7 @@ bool kcond_wait_timeout(kcond_t *cond, kmutex_t *mtx, uint32_t ticks);
  * @see #kcond_wait
  * @see #kcond_broadcast
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kcond_signal(kcond_t *cond);
 
 /**
@@ -650,7 +650,7 @@ void kcond_signal(kcond_t *cond);
  * @see #kcond_wait
  * @see #kcond_signal
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void kcond_broadcast(kcond_t *cond);
 
 /** @} */

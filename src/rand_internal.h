@@ -3,16 +3,16 @@
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @brief Internal random number generation functions.
  * 
- * This module provides a simple and fast PRNG, only for internal libdragon use.
+ * This module provides a simple and fast PRNG, only for internal RDK use.
  * 
- * Whenever libdragon needs some random number, it should use this module instead
+ * Whenever RDK needs some random number, it should use this module instead
  * of the standard library functions. This is important because C rand() is
  * deterministic and if determinism is needed, users will expect all calls to
- * rand() to happen under their control. If libdragon itself started calling
+ * rand() to happen under their control. If RDK itself started calling
  * rand() without the user knowing, it would break determinism.
  */
-#ifndef LIBDRAGON_RAND_INTERNAL_H
-#define LIBDRAGON_RAND_INTERNAL_H
+#ifndef RDK_RAND_INTERNAL_H
+#define RDK_RAND_INTERNAL_H
 
 #include <stddef.h>
 #include <stdint.h>
@@ -52,4 +52,4 @@ inline float    __randf32(void) { return (float)__rand32() * (1.0f / 4294967296.
         __rand32() % (n) : \
         ((uint64_t)__rand32() * (n)) >> 32)
 
-#endif // LIBDRAGON_RAND_INTERNAL_H
+#endif // RDK_RAND_INTERNAL_H

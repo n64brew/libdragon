@@ -14,7 +14,7 @@
  * 
  * The actual XM player is based on libxm (https://github.com/Artefact2/libxm),
  * a very fast and accurate XM player library that has been adapted for usage
- * in libdragon on N64. The main changes are:
+ * in RDK on N64. The main changes are:
  * 
  *   * Usage of the custom XM64 format. This formats is a serialization of the
  *     internal libxm context (`xm_context_t`), and allows us to do some required
@@ -34,8 +34,8 @@
  *     memory allocations even within the mixer.
  */
 
-#ifndef __LIBDRAGON_AUDIO_XM64_H
-#define __LIBDRAGON_AUDIO_XM64_H
+#ifndef __RDK_AUDIO_XM64_H
+#define __RDK_AUDIO_XM64_H
 
 
 #include <stdio.h>
@@ -199,7 +199,7 @@ void xm64player_close(xm64player_t *player);
  * @param dir 		Directory where the external samples are stored. This
  * 					can be on any filesystem, even different from XM64's one.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void xm64_set_extsampledir(const char *dir);
 
 #ifdef __cplusplus

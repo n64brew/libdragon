@@ -71,7 +71,7 @@ typedef struct {
     char ext[3];            ///< Extension (0 terminated if shorter than 3 chars)
     uint8_t valid;          ///< 1 if entry is valid
     int16_t block;          ///< First block of the file
-    uint16_t padding;       ///< Size of the padding in the last block (libdragon extension)
+    uint16_t padding;       ///< Size of the padding in the last block (RDK extension)
     uint32_t size;          ///< File size in bytes (rounded up to block size)
 } bbfs_entry_t;
 

@@ -5,8 +5,8 @@
  * @brief N64 System Interface
  * @ingroup n64sys
  */
-#ifndef __LIBDRAGON_N64SYS_H
-#define __LIBDRAGON_N64SYS_H
+#ifndef __RDK_N64SYS_H
+#define __RDK_N64SYS_H
 
 
 #include <stdint.h>
@@ -322,7 +322,7 @@ uint64_t get_ticks(void);
  * @see #get_ticks
  * @see #get_system_ticks
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 uint64_t get_user_ticks(void);
 
 /**
@@ -338,7 +338,7 @@ uint64_t get_user_ticks(void);
  * @see #get_ticks
  * @see #get_user_ticks
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline uint64_t get_system_ticks(void) {
     extern uint64_t __acct_system_ticks;
     return __acct_system_ticks;
@@ -498,7 +498,7 @@ void inst_cache_hit_invalidate(volatile void *, unsigned long);
  * @param[in] length
  *            Length in bytes of the data pointed at by addr
  */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  void inst_cache_hit_fill(volatile void *, unsigned long);
  
  /**
@@ -532,7 +532,7 @@ int get_memory_size(void);
  *
  * Checks whether the maximum available memory has been expanded to 8 MiB.
  * If your application needs to the use of the expansion pak, you should provide
- * an error message to the user if it is not present. Libdragon offers a
+ * an error message to the user if it is not present. RDK offers a
  * function to do this, #assert_memory_expanded, which will emit an error
  *
  * @return true if expansion pak detected, false otherwise.
@@ -564,11 +564,11 @@ void assert_memory_expanded(void);
 typedef struct {
     int total;          ///< Total heap size in bytes
     int used;           ///< Used heap size in bytes
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     int free;           ///< Free heap size in bytes @preview
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     int fragmented;     ///< Free bytes in malloc chunks that are not in the top chunk @preview
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     float fragmentation;///< Fragmentation factor, in range [0, 1] @preview
 } heap_stats_t;
 
@@ -644,7 +644,7 @@ void free_uncached(void *buf);
  *         NULL if the reallocation failed (in which case the old buffer is
  *         unchanged)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void *realloc_uncached(void *old_buf, size_t new_size);
 
 
@@ -698,33 +698,33 @@ reset_type_t sys_reset_type(void);
  * 
  * @return Address of the the ELF in PI space (ROM)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 pi_addr_t sys_elf_address(void);
 
 /**
- * @brief Libdragon version information
+ * @brief RDK version information
  *
- * This structure contains information about the current version of Libdragon,
+ * This structure contains information about the current version of RDK,
  * that was embedded in the ROM at build time.
  */
 typedef struct {
     char branch[32+1];          ///< Branch name (normally "stable" or "preview")
     char hash[20+1];            ///< Commit hash (SHA1)
     char commit_date[16+1];     ///< Commit date (YYYY-MM-DD)
-    bool dirty;                 ///< True if Libdragon repository was dirty at build time
+    bool dirty;                 ///< True if RDK repository was dirty at build time
 } sys_version_t;
 
 /**
- * @brief Get the version of Libdragon
+ * @brief Get the version of RDK
  * @preview
  * 
  * This function will fill the version structure with the information about
- * the current version of Libdragon, that was embedded in the ROM at build time.
+ * the current version of RDK, that was embedded in the ROM at build time.
 
  * @param version               Pointer to the version structure to fill
  * @return true if the version information was successfully retrieved, false otherwise
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool sys_get_version(sys_version_t *version);
 
 /**
@@ -755,7 +755,7 @@ bool sys_get_version(sys_version_t *version);
  * @see #sys_hw_memset32
  * @see #sys_hw_memset64
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void* sys_hw_memset(void *ptr, uint8_t value, size_t len);
 
 /**
@@ -772,7 +772,7 @@ void* sys_hw_memset(void *ptr, uint8_t value, size_t len);
  * @param len           Length of the memory area in bytes
  * @return The same pointer passed to it
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void* sys_hw_memset16(void *ptr, uint16_t value, size_t len);
 
 /**
@@ -789,7 +789,7 @@ void* sys_hw_memset16(void *ptr, uint16_t value, size_t len);
  * @param len           Length of the memory area in bytes
  * @return The same pointer passed to it
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void* sys_hw_memset32(void *ptr, uint32_t value, size_t len);
 
 /**
@@ -806,7 +806,7 @@ void* sys_hw_memset32(void *ptr, uint32_t value, size_t len);
  * @param len           Length of the memory area in bytes
  * @return The same pointer passed to it
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void* sys_hw_memset64(void *ptr, uint64_t value, size_t len);
 
 /** @cond */

@@ -4,14 +4,14 @@
  * @author Dennis Heinze <dennisjp.heinze@gmail.com>
  * @preview
  */
-#ifndef __LIBDRAGON_GL_H
-#define __LIBDRAGON_GL_H
+#ifndef __RDK_GL_H
+#define __RDK_GL_H
 
 
 #include <stdint.h>
 #include <stddef.h>
 #include "preview.h"
-LIBDRAGON_PREVIEW_HEADER
+RDK_PREVIEW_HEADER
 
 typedef struct surface_s surface_t;
 typedef struct sprite_s sprite_t;

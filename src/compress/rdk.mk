@@ -1,4 +1,4 @@
-LIBDRAGON_OBJS += \
+RDK_OBJS += \
 	$(BUILD_DIR)/compress/lzh5.o \
 	$(BUILD_DIR)/compress/lz4_dec.o \
 	$(BUILD_DIR)/compress/lz4_dec_fast.o \

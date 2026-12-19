@@ -11,8 +11,8 @@
  * The file is meant to be included also from RSP assembly code, for readability
  * while manipulating these commands.
  */
-#ifndef LIBDRAGON_RDPQ_MACROS_H
-#define LIBDRAGON_RDPQ_MACROS_H
+#ifndef RDK_RDPQ_MACROS_H
+#define RDK_RDPQ_MACROS_H
 
 #ifndef __ASSEMBLER__
 

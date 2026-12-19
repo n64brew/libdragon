@@ -16,9 +16,9 @@
  *  * rspq.h and rspq.c: RSP command queue for efficient task processing by
  *    multiple libraries. This higher-level library provides a very efficient
  *    infrastructure for distributing work across multiple ucodes, maximizing
- *    RSP resource usage. All libdragon-provided RSP libraries are based on
+ *    RSP resource usage. All RDK-provided RSP libraries are based on
  *    rspq. When writing more complex RSP ucode, it is advised to base them
- *    upon rspq to allow for full interoperability with libdragon itself.
+ *    upon rspq to allow for full interoperability with RDK itself.
  */
 
 /**
@@ -35,7 +35,7 @@
  * 
  * This documentation is not a guide to become a RSP programmer. It assumes
  * familiarity with RSP programming concepts and focus on explaining 
- * libdragon RSP support.
+ * RDK RSP support.
  * 
  * ## Ucode definition and loading
  * 
@@ -155,8 +155,8 @@
  * 
  */
 
-#ifndef __LIBDRAGON_RSP_H
-#define __LIBDRAGON_RSP_H
+#ifndef __RDK_RSP_H
+#define __RDK_RSP_H
 
 #include <stdbool.h>
 #include <stdint.h>
@@ -276,7 +276,7 @@ typedef struct {
  * in RDRAM. It also contains the name (for the debugging purposes) and
  * the initial PC (usually 0).
  * 
- * If you're using libdragon's build system (n64.mk), use DEFINE_RSP_UCODE()
+ * If you're using RDK's build system (n64.mk), use DEFINE_RSP_UCODE()
  * to initialize one of these.
  */
 typedef struct {
@@ -334,9 +334,9 @@ typedef struct {
 } rsp_ucode_t;
 
 /**
- * @brief Define one RSP ucode compiled via libdragon's build system (n64.mk).
+ * @brief Define one RSP ucode compiled via RDK's build system (n64.mk).
  * 
- * If you're using libdragon's build system (n64.mk), use DEFINE_RSP_UCODE() to
+ * If you're using RDK's build system (n64.mk), use DEFINE_RSP_UCODE() to
  * define one ucode coming from a rsp_*.S file. For instance, if you wrote
  * and compiled a ucode called rsp_math.S, you can use DEFINE_RSP_UCODE(rsp_math)
  * to define it at the global level. You can then use rsp_load(&rsp_math) 

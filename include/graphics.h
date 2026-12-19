@@ -5,8 +5,8 @@
  * @brief 2D Graphics
  * @ingroup graphics
  */
-#ifndef __LIBDRAGON_GRAPHICS_H
-#define __LIBDRAGON_GRAPHICS_H
+#ifndef __RDK_GRAPHICS_H
+#define __RDK_GRAPHICS_H
 
 #include <stdint.h>
 

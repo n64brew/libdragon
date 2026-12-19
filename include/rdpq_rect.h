@@ -6,8 +6,8 @@
  * @ingroup rdpq
  */
 
-#ifndef LIBDRAGON_RDPQ_RECT_H
-#define LIBDRAGON_RDPQ_RECT_H
+#ifndef RDK_RDPQ_RECT_H
+#define RDK_RDPQ_RECT_H
 
 #include "rdpq.h"
 

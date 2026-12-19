@@ -2,7 +2,7 @@
     nanotime: get the current time in nanoseconds
     Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
 

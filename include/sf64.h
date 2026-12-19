@@ -8,8 +8,8 @@
  * (`.sf2`) file. Load a bank with #sf64_load and free it with #sf64_close.
  * Playback is performed by #sf64_synth_t (see sf64_synth.h).
  */
-#ifndef LIBDRAGON_SF64_H
-#define LIBDRAGON_SF64_H
+#ifndef RDK_SF64_H
+#define RDK_SF64_H
 
 #include "preview.h"
 #ifdef __cplusplus
@@ -29,7 +29,7 @@ typedef struct sf64_bank_s sf64_bank_t;
  * @param fn   Filename with filesystem prefix (e.g. `rom:/bank.sf64`)
  * @return     Loaded bank
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 sf64_bank_t *sf64_load(const char *fn);
 
 /**
@@ -38,7 +38,7 @@ sf64_bank_t *sf64_load(const char *fn);
  *
  * @param bank  Bank returned by #sf64_load
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void sf64_close(sf64_bank_t *bank);
 
 /**
@@ -50,7 +50,7 @@ void sf64_close(sf64_bank_t *bank);
  * @param program     MIDI program (0–127)
  * @return            Preset index, or -1 if not found
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int sf64_find_preset(sf64_bank_t *bank, int midi_bank, int program);
 
 /**
@@ -59,14 +59,14 @@ int sf64_find_preset(sf64_bank_t *bank, int midi_bank, int program);
  *
  * Presets are indexed `0 .. count-1` for #sf64_preset_name / #sf64_preset_id.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int sf64_preset_count(sf64_bank_t *bank);
 
 /**
  * @brief Name of the preset at @p index (NUL-terminated, owned by the bank).
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 const char *sf64_preset_name(sf64_bank_t *bank, int index);
 
 /**
@@ -78,7 +78,7 @@ const char *sf64_preset_name(sf64_bank_t *bank, int index);
  * @param[out] midi_bank  MIDI bank number (may be NULL)
  * @param[out] program    MIDI program number (may be NULL)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void sf64_preset_id(sf64_bank_t *bank, int index, int *midi_bank, int *program);
 
 /**
@@ -91,7 +91,7 @@ void sf64_preset_id(sf64_bank_t *bank, int index, int *midi_bank, int *program);
  * @param velocity       MIDI velocity (1–127)
  * @return               Region index, or -1 if none match
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int sf64_find_region(sf64_bank_t *bank, int preset_index, int key, int velocity);
 
 #ifdef __cplusplus

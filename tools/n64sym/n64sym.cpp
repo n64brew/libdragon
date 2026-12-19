@@ -2,7 +2,7 @@
     n64sym: generate a symbol table for an N64 ROM
     Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
     For more information, please refer to <http://unlicense.org/>
@@ -77,7 +77,7 @@ void usage(const char *progname)
     fprintf(stderr, "   --cpp-shorten <0|1>   C++ demangled symbol shortening (default: true)\n");
     fprintf(stderr, "   --no-inlines          Do not export inlined symbols\n");
     fprintf(stderr, "\n");
-    fprintf(stderr, "This program requires a libdragon toolchain installed in $N64_INST.\n");
+    fprintf(stderr, "This program requires a RDK toolchain installed in $N64_INST.\n");
 }
 
 // Write a variable-length integer to the buffer

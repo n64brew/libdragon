@@ -18,8 +18,8 @@
  *   - only pointers from this allocator may be passed to scratch_free/realloc;
  */
 
- #ifndef LIBDRAGON_SCRATCH_H
- #define LIBDRAGON_SCRATCH_H
+ #ifndef RDK_SCRATCH_H
+ #define RDK_SCRATCH_H
  
  #include <stddef.h>
  #include <stdbool.h>
@@ -46,7 +46,7 @@
   * @see scratch_calloc
   * @see scratch_realloc
   */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  void *scratch_malloc(size_t size);
  
  /**
@@ -68,7 +68,7 @@
   * @see scratch_malloc
   * @see scratch_free
   */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  void *scratch_calloc(size_t count, size_t size);
  
  /**
@@ -95,7 +95,7 @@
   * @see scratch_malloc
   * @see scratch_free
   */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  void *scratch_realloc(void *ptr, size_t size);
  
  /**
@@ -113,7 +113,7 @@
   *
   * @param ptr          Pointer to the scratch allocation to free, or NULL.
   */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  void scratch_free(void *ptr);
 
  /**
@@ -142,7 +142,7 @@
   * @see scratch_free
   * @see malloc_uncached
   */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  void *scratch_malloc_uncached(size_t size);
  
  /**
@@ -160,7 +160,7 @@
   * @param size         Number of bytes to allocate.
   * @return Pointer to the aligned allocation, or NULL on failure.
   */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  void *scratch_memalign(size_t alignment, size_t size);
 
  /**
@@ -172,7 +172,7 @@
   * This function validates allocator invariants and may assert
   * if corruption or inconsistent state is detected.
   */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  void scratch_check(void);
  
 /**
@@ -194,7 +194,7 @@ typedef struct {
  * @param[out] stats
  *            Pointer to destination structure.
   */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void scratch_get_stats(scratch_stats_t *stats);
  
  /**
@@ -203,7 +203,7 @@ void scratch_get_stats(scratch_stats_t *stats);
   *
   * @return true if there are no live scratch allocations, false otherwise.
   */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  bool scratch_empty(void);
 
  /**
@@ -221,11 +221,11 @@ void scratch_get_stats(scratch_stats_t *stats);
   * @return true if the address is inside the scratch heap, false otherwise
   *         (including NULL).
   */
- LIBDRAGON_PREVIEW_API
+ RDK_PREVIEW_API
  bool scratch_owns(const void *ptr);
  
  #ifdef __cplusplus
  }
  #endif
  
- #endif /* LIBDRAGON_SCRATCH_H */
+ #endif /* RDK_SCRATCH_H */

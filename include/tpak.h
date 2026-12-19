@@ -7,8 +7,8 @@
  * @ingroup transferpak
  */
 
-#ifndef __LIBDRAGON_TPAK_H
-#define __LIBDRAGON_TPAK_H
+#ifndef __RDK_TPAK_H
+#define __RDK_TPAK_H
 
 #include <stdint.h>
 #include <stdbool.h>

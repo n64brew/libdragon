@@ -3,7 +3,7 @@ https://github.com/askeksa/Shrinkler/blob/master/LICENSE.txt
 
 Notice that this license applies only to tools. Runtime code
 shipped in ROMs is written from scratch and thus distributed
-under libdragon's own terms.
+under RDK's own terms.
 
 -----------------------------------------------------------------------
 

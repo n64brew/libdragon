@@ -1,4 +1,4 @@
-// Minimal x264_config.h for libdragon vendored amalgam build.
+// Minimal x264_config.h for RDK vendored amalgam build.
 #ifndef X264_CONFIG_H
 #define X264_CONFIG_H
 

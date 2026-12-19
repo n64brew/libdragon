@@ -1,8 +1,8 @@
 /*
     x264_amalgam_config: shared config macros for x264 amalgam units
 */
-#ifndef LIBDRAGON_X264_AMALGAM_CONFIG_H
-#define LIBDRAGON_X264_AMALGAM_CONFIG_H
+#ifndef RDK_X264_AMALGAM_CONFIG_H
+#define RDK_X264_AMALGAM_CONFIG_H
 
 #include <stdint.h>
 #include "x264_config.h"

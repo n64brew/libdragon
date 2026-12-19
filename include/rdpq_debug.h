@@ -5,8 +5,8 @@
  * @ingroup rdpq
  */
 
-#ifndef LIBDRAGON_RDPQ_DEBUG_H
-#define LIBDRAGON_RDPQ_DEBUG_H
+#ifndef RDK_RDPQ_DEBUG_H
+#define RDK_RDPQ_DEBUG_H
 
 #include <stdbool.h>
 #include <stdint.h>

@@ -7,7 +7,7 @@ https://github.com/buu342/N64-UNFLoader
 ***************************************************************/
 
 #include "usb.h"
-#ifndef LIBDRAGON
+#ifndef RDK
     #include <ultra64.h>
 #else
     #include <rdk.h>
@@ -34,10 +34,10 @@ https://github.com/buu342/N64-UNFLoader
 
 
 /*********************************
-   Libultra macros for libdragon
+   Libultra macros for RDK
 *********************************/
 
-#ifdef LIBDRAGON
+#ifdef RDK
     // Useful
     #ifndef MIN
         #define MIN(a, b) ((a) < (b) ? (a) : (b))
@@ -185,10 +185,10 @@ https://github.com/buu342/N64-UNFLoader
 
 
 /*********************************
-  Libultra types (for libdragon)
+  Libultra types (for RDK)
 *********************************/
 
-#ifdef LIBDRAGON
+#ifdef RDK
     typedef uint8_t  u8;
     typedef uint16_t u16;
     typedef uint32_t u32;
@@ -259,7 +259,7 @@ static int usb_readblock = -1;
 static vu8 d64_wasarmed = FALSE;
 static u8 d64_extendedaddr = FALSE;
 
-#ifndef LIBDRAGON
+#ifndef RDK
     // Message globals
     #if !USE_OSRAW
         OSMesg      dmaMessageBuf;
@@ -294,7 +294,7 @@ static u8 d64_extendedaddr = FALSE;
 
 static inline u32 usb_io_read(u32 pi_address)
 {
-    #ifndef LIBDRAGON
+    #ifndef RDK
         u32 value;
         #if USE_OSRAW
             osPiRawReadIo(pi_address, &value);
@@ -318,7 +318,7 @@ static inline u32 usb_io_read(u32 pi_address)
 
 static inline void usb_io_write(u32 pi_address, u32 value)
 {
-    #ifndef LIBDRAGON
+    #ifndef RDK
         #if USE_OSRAW
             osPiRawWriteIo(pi_address, value);
         #else
@@ -341,7 +341,7 @@ static inline void usb_io_write(u32 pi_address, u32 value)
 
 static inline void usb_dma_read(void *ram_address, u32 pi_address, size_t size)
 {
-    #ifndef LIBDRAGON
+    #ifndef RDK
         osWritebackDCache(ram_address, size);
         osInvalDCache(ram_address, size);
         #if USE_OSRAW
@@ -368,7 +368,7 @@ static inline void usb_dma_read(void *ram_address, u32 pi_address, size_t size)
 
 static inline void usb_dma_write(void *ram_address, u32 pi_address, size_t size)
 {
-    #ifndef LIBDRAGON
+    #ifndef RDK
         osWritebackDCache(ram_address, size);
         #if USE_OSRAW
             osPiRawStartDma(OS_WRITE, pi_address, ram_address, size);
@@ -395,7 +395,7 @@ static inline void usb_dma_write(void *ram_address, u32 pi_address, size_t size)
 
 static u32 usb_timeout_start(void)
 {
-#ifndef LIBDRAGON
+#ifndef RDK
     return osGetCount();
 #else
     return TICKS_READ();
@@ -413,7 +413,7 @@ static u32 usb_timeout_start(void)
 
 static char usb_timeout_check(u32 start_ticks, u32 duration)
 {
-#ifndef LIBDRAGON
+#ifndef RDK
     u64 current_ticks = (u64)osGetCount();
     u64 timeout_ticks = OS_USEC_TO_CYCLES((u64)duration * 1000);
 #else
@@ -444,7 +444,7 @@ char usb_initialize(void)
     usb_buffer = (u8*)OS_DCACHE_ROUNDUP_ADDR(usb_buffer_align);
     memset(usb_buffer, 0, BUFFER_SIZE);
         
-    #ifndef LIBDRAGON
+    #ifndef RDK
         // Create the message queue
         #if !USE_OSRAW
             osCreateMesgQueue(&dmaMessageQ, &dmaMessageBuf, 1);
@@ -804,7 +804,7 @@ void usb_sendheartbeat(void)
     @return FALSE if success or TRUE if failure
 ==============================*/
 
-#ifndef LIBDRAGON
+#ifndef RDK
 static char usb_64drive_wait(void)
 #else
 char usb_64drive_wait(void)
@@ -1393,7 +1393,7 @@ static void usb_everdrive_read(void)
     @return TRUE if there was error during command execution, otherwise FALSE
 ==============================*/
 
-#ifndef LIBDRAGON
+#ifndef RDK
 static char usb_sc64_execute_cmd(u8 cmd, u32 *args, u32 *result)
 #else
 char usb_sc64_execute_cmd(u8 cmd, u32 *args, u32 *result)

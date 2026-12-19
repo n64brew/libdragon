@@ -1,6 +1,6 @@
 #! /bin/bash
 # N64 MIPS GDB toolchain build/install script for Unix distributions
-# (c) DragonMinded and libDragon Contributors.
+# (c) DragonMinded and RDK Contributors.
 # See the root folder for license information.
 
 # Bash strict mode http://redsymbol.net/articles/unofficial-bash-strict-mode/
@@ -177,6 +177,6 @@ popd
 set +x
 echo
 echo "***********************************************"
-echo "GDB correctly built and installed to LibDragon toolchain"
+echo "GDB correctly built and installed to RDK toolchain"
 echo "Installation directory: \"${N64_INST}\""
 echo "Build directory: \"${BUILD_PATH}\" (can be removed now)"

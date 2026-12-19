@@ -2,8 +2,8 @@
  * @file ay8910.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef __LIBDRAGON_AY8910_H
-#define __LIBDRAGON_AY8910_H
+#ifndef __RDK_AY8910_H
+#define __RDK_AY8910_H
 
 #include <stdbool.h>
 #include <stdint.h>

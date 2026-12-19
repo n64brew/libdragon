@@ -62,7 +62,7 @@ expect() {
 # caring whether it was reported as an error or as a warning.
 expect_diagnostic() {
     build "$1" "$3"
-    if ! grep -q 'libdragon preview API' <<< "$output"; then
+    if ! grep -q 'RDK preview API' <<< "$output"; then
         fail "[$1] $2: expected a preview diagnostic"
         echo "$output"
     fi
@@ -75,7 +75,7 @@ expect_warning() {
     if [ $status -ne 0 ]; then
         fail "[warning] $1: expected to compile"
         echo "$output"
-    elif ! grep -q 'warning:.*libdragon preview API' <<< "$output"; then
+    elif ! grep -q 'warning:.*RDK preview API' <<< "$output"; then
         fail "[warning] $1: expected a preview warning"
         echo "$output"
     fi
@@ -133,13 +133,13 @@ expect_diagnostic stable "taking the address of a preview function" '
 void *p = (void*)model64_free;
 '
 
-# LIBDRAGON_PREVIEW_SYM uses unavailable on fields: layout stays visible for
+# RDK_PREVIEW_SYM uses unavailable on fields: layout stays visible for
 # ABI reasons, but reading the field is an error without preview.
 expect stable rejected "accessing a preview struct field" '
 #include <preview.h>
 typedef struct {
     int a;
-    LIBDRAGON_PREVIEW_SYM int b;
+    RDK_PREVIEW_SYM int b;
 } probe_t;
 int f(probe_t *p) { return p->b; }
 '
@@ -147,7 +147,7 @@ expect preview compiles "accessing a preview struct field" '
 #include <preview.h>
 typedef struct {
     int a;
-    LIBDRAGON_PREVIEW_SYM int b;
+    RDK_PREVIEW_SYM int b;
 } probe_t;
 int f(probe_t *p) { return p->b; }
 '
@@ -155,7 +155,7 @@ expect warning compiles "accessing a preview struct field" '
 #include <preview.h>
 typedef struct {
     int a;
-    LIBDRAGON_PREVIEW_SYM int b;
+    RDK_PREVIEW_SYM int b;
 } probe_t;
 int f(probe_t *p) { return p->b; }
 '
@@ -163,7 +163,7 @@ expect_diagnostic warning "accessing a preview struct field warns" '
 #include <preview.h>
 typedef struct {
     int a;
-    LIBDRAGON_PREVIEW_SYM int b;
+    RDK_PREVIEW_SYM int b;
 } probe_t;
 int f(probe_t *p) { return p->b; }
 '

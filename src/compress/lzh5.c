@@ -538,7 +538,7 @@ end:
 
 
 /*************************************************
- * Libdragon API
+ * RDK API
  *************************************************/
 
 _Static_assert(sizeof(LHANewDecoderPartial) <= DECOMPRESS_LZH5_STATE_SIZE, "LZH5 state size is wrong");

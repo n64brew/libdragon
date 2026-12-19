@@ -16,7 +16,7 @@
 
 /**
  * @defgroup controller Controller Subsystem
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Controller and accessory interface.
  * 
  * @deprecated This module is now deprecated.
@@ -196,7 +196,7 @@ void controller_read_gc_origin( struct controller_origin_data * outdata )
 /**
  * @brief Executes a Joybus command synchronously on the given port.
  *
- * This function is not a stable feature of the libdragon API and should be
+ * This function is not a stable feature of the RDK API and should be
  * considered experimental!
  * 
  * The usage of this function will likely change as a result of the ongoing

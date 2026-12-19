@@ -3,7 +3,7 @@
 	sized Nintendo64 binary.
 	Copyright (C) 2009  DragonMinded (dragonminded@dragonminded.com)
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the Reality Development Kit.
 
 	This program is free software; you can redistribute it and/or modify
 	it under the terms of the GNU General Public License as published by
@@ -134,7 +134,7 @@ int print_usage(const char * prog_name)
 	fprintf(stderr, "\t-t, --title <title>    Title of ROM (max %d characters).\n", TITLE_SIZE);
 	fprintf(stderr, "\t-l, --size <size>      Force ROM output file size to <size> (min 1 mebibyte).\n");
 	fprintf(stderr, "\t-P, --padding <size>   Padding alignment for the final ROM (default: 16 KiB).\n");
-	fprintf(stderr, "\t-h, --header <file>    Use <file> as IPL3 header (default: use libdragon IPL3).\n");
+	fprintf(stderr, "\t-h, --header <file>    Use <file> as IPL3 header (default: use RDK IPL3).\n");
 	fprintf(stderr, "\t-o, --output <file>    Save output ROM to <file>.\n");
 	fprintf(stderr, "\t-C, --category <cat>   N64 Media Category Code (default: 'N' - N64 Game Pak).\n");
 	fprintf(stderr, "\t-R, --region <reg>     Specify ROM region (default: 'E' - North America).\n");
@@ -795,7 +795,7 @@ int main(int argc, char *argv[])
 	fseek(write_file, REGION_OFFSET, SEEK_SET);
 	fwrite(&region, 1, 1, write_file);
 
-	/* If we are using libdragon's IPL3, set the entrypoint in the header
+	/* If we are using RDK's IPL3, set the entrypoint in the header
 	   for iQue to match the first valid loadpoint found in the ELF. This make
 	   sure that the iQue OS, in its initial flat-binary loading, will use
 	   the same memory region as the ELF.  */

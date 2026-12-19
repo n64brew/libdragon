@@ -2,8 +2,8 @@
  * @file exception_internal.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef __LIBDRAGON_EXCEPTION_INTERNAL_H
-#define __LIBDRAGON_EXCEPTION_INTERNAL_H
+#ifndef __RDK_EXCEPTION_INTERNAL_H
+#define __RDK_EXCEPTION_INTERNAL_H
 
 #include <stdio.h>
 #include <stdbool.h>

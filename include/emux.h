@@ -11,8 +11,8 @@
  * 
  */
 
-#ifndef LIBDRAGON_EMUX_H
-#define LIBDRAGON_EMUX_H
+#ifndef RDK_EMUX_H
+#define RDK_EMUX_H
 
 ///@cond
 #ifndef __ASSEMBLER__
@@ -163,7 +163,7 @@ extern "C" {
  * @param subcode       Index of the detection bitmask to read
  * @return              Bitmask of supported EMUX features (see EMUX_FEAT_*)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline uint32_t emux_detect(int subcode)
 {
     /*
@@ -190,7 +190,7 @@ inline uint32_t emux_detect(int subcode)
  * execution will break immediately, allowing to inspect the current state
  * of the emulated system.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void emux_break(void)
 {
     __asm__ __volatile__(" .word %0\n" :: "i"(EMUX_XBREAK()): "memory");
@@ -209,7 +209,7 @@ inline void emux_break(void)
  * 
  * @param ut8_str           UTF-8 encoded string to log
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void emux_log(const char *ut8_str)
 {
     const int REG_T0 = 8;
@@ -234,7 +234,7 @@ inline void emux_log(const char *ut8_str)
  * @param utf8_str        UTF-8 encoded string to log
  * @param len             Length of the string
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void emux_logn(const char *utf8_str, int len)
 {
     const int REG_T0 = 8;
@@ -257,7 +257,7 @@ inline void emux_logn(const char *utf8_str, int len)
  * @param buffer          UTF-8 encoded string to log
  * @param len             Length of the string
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void emux_hexdump(const uint8_t *buffer, int len)
 {
     const int REG_T0 = 8;
@@ -279,7 +279,7 @@ inline void emux_hexdump(const uint8_t *buffer, int len)
  * This is useful mainly for automated test ROMs, to save the user the hassle of
  * closing the emulator window manually after the ROM has finished running.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void emux_ioctl_exit(void)
 {
     __asm__ __volatile__(" .word %0\n" :: "i"(EMUX_XIOCTL(EMUX_IOCTL_EXIT)) : "memory");
@@ -295,7 +295,7 @@ inline void emux_ioctl_exit(void)
  * 
  * This is useful to quickly skip to the point that you want to test/debug.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void emux_ioctl_fast(void)
 {
     __asm__ __volatile__(" .word %0\n" :: "i"(EMUX_XIOCTL(EMUX_IOCTL_FAST)) : "memory");
@@ -309,7 +309,7 @@ inline void emux_ioctl_fast(void)
  * it will switch to slow mode, where the emulation runs at real N64 speed
  * (capped framerate).
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void emux_ioctl_slow(void)
 {
     __asm__ __volatile__(" .word %0\n" :: "i"(EMUX_XIOCTL(EMUX_IOCTL_SLOW)) : "memory");
@@ -325,7 +325,7 @@ inline void emux_ioctl_slow(void)
  * This can be useful to show the user a specific state/frame of the
  * emulation for inspection.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void emux_ioctl_pause(void)
 {
     __asm__ __volatile__(" .word %0\n" :: "i"(EMUX_XIOCTL(EMUX_IOCTL_PAUSE)) : "memory");
@@ -340,7 +340,7 @@ inline void emux_ioctl_pause(void)
  * 
  * @param slot       Profiler slot to start
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void emux_prof_start(int slot)
 {
     const int REG_T0 = 8;
@@ -358,7 +358,7 @@ inline void emux_prof_start(int slot)
  * 
  * @param slot      Profiler slot to stop
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void emux_prof_stop(int slot)
 {
     const int REG_T0 = 8;
@@ -376,7 +376,7 @@ inline void emux_prof_stop(int slot)
  * 
  * @param slot    Profiler slot to clear
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void emux_prof_clear(int slot)
 {
     const int REG_T0 = 8;
@@ -392,7 +392,7 @@ inline void emux_prof_clear(int slot)
  * When this function is called, if an EMUX-compatible emulator is running,
  * it will reset all profiling data on all slots.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void emux_prof_reset(void)
 {
     __asm__ __volatile__(" .word %0\n" :: "i"(EMUX_XPROF(0, EMUX_PROF_RESET)) : "memory");
@@ -413,7 +413,7 @@ inline void emux_prof_reset(void)
  * @param metric        Metric to read (see EMUX_PROF_* defines)
  * @return              Value of the requested metric in the slot
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline uint64_t emux_prof_read(int slot, uint32_t metric)
 {
     const int REG_T0 = 8;
@@ -441,7 +441,7 @@ inline uint64_t emux_prof_read(int slot, uint32_t metric)
  *
  * @param mask      Mask of exceptions to activate/deactivate (see EMUX_EXCEPTION_* defines)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void emux_exception_set_mask(uint64_t mask)
 {
     const int REG_T0 = 8;
@@ -455,4 +455,4 @@ inline void emux_exception_set_mask(uint64_t mask)
 
 #endif // __ASSEMBLER__
 
-#endif  // LIBDRAGON_EMUX_H
+#endif  // RDK_EMUX_H

@@ -6,8 +6,8 @@
  * @ingroup console
  */
 
-#ifndef __LIBDRAGON_CONSOLE_H
-#define __LIBDRAGON_CONSOLE_H
+#ifndef __RDK_CONSOLE_H
+#define __RDK_CONSOLE_H
 
 #include <stdbool.h>
 #include "display.h"
@@ -24,7 +24,7 @@
  * is needed, code should be sure that the console is not initialized.
  *
  * Code wishing to use the console should first initialize the console support in
- * libdragon with #console_init.  Once the console has been initialized, it wil
+ * RDK with #console_init.  Once the console has been initialized, it wil
  * operate in one of two modes.  In automatic mode, every write to the console will
  * be immediately displayed on the screen.  The console will be scrolled when the
  * buffer fills.  In manual mode, the console will only be displayed after calling

@@ -5,8 +5,8 @@
  * @ingroup magma
  */
 
-#ifndef __LIBDRAGON_MAGMA_TYPES_H
-#define __LIBDRAGON_MAGMA_TYPES_H
+#ifndef __RDK_MAGMA_TYPES_H
+#define __RDK_MAGMA_TYPES_H
 
 #include <stdint.h>
 #include "rsp.h"

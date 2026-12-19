@@ -90,8 +90,8 @@
  * the mode API.
  * 
  */
-#ifndef LIBDRAGON_RDPQ_MODE_H
-#define LIBDRAGON_RDPQ_MODE_H
+#ifndef RDK_RDPQ_MODE_H
+#define RDK_RDPQ_MODE_H
 
 #include "preview.h"
 #include "rdpq.h"
@@ -787,7 +787,7 @@ inline void rdpq_mode_zoverride(bool enable, float z, int16_t deltaz) {
  * 
  * @see #rdpq_zmode_t
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 inline void rdpq_mode_zmode(rdpq_zmode_t mode) {
     __rdpq_mode_change_som(SOM_ZMODE_MASK, (uint64_t)mode << SOM_ZMODE_SHIFT);
 }

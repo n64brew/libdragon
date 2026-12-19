@@ -2,8 +2,8 @@
  * @file h264_decoder.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef LIBDRAGON_VIDEO_H264_DECODER_H
-#define LIBDRAGON_VIDEO_H264_DECODER_H
+#ifndef RDK_VIDEO_H264_DECODER_H
+#define RDK_VIDEO_H264_DECODER_H
 
 // Activate N64 specific codepath
 #define H264BSD_N64         1

@@ -1,8 +1,8 @@
 /*
-    audioconv64: convert audio files to the format used by the Libdragon SDK
+    audioconv64: convert audio files to the format used by the Reality Development Kit
 	Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
 
@@ -46,7 +46,7 @@ void fatal(const char *str, ...) {
  ************************************************************************************/
 
 void usage(void) {
-	printf("audioconv64 -- Audio conversion tool for libdragon\n");
+	printf("audioconv64 -- Audio conversion tool for RDK\n");
 	printf("\n");
 	printf("Usage:\n");
 	printf("   audioconv64 [flags] <file-or-dir> [[flags] <file-or-dir>..]\n");
@@ -96,7 +96,7 @@ void usage(void) {
 
 void usage_compress(void)
 {
-	printf("audioconv64 -- Audio conversion tool for libdragon\n");
+	printf("audioconv64 -- Audio conversion tool for RDK\n");
 	printf("\n");
 	printf("This help describes the compression options that can be passed to --wav-compress or --xm-compress:\n");
 	printf("\n");

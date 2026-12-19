@@ -5,8 +5,8 @@
  * @ingroup rtc
  */
 
-#ifndef __LIBDRAGON_RTC_INTERNAL_H
-#define __LIBDRAGON_RTC_INTERNAL_H
+#ifndef __RDK_RTC_INTERNAL_H
+#define __RDK_RTC_INTERNAL_H
 
 #include "rtc.h"
 

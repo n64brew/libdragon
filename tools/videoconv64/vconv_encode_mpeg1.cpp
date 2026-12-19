@@ -2,7 +2,7 @@
     videoconv64 encoding module (MPEG-1)
 	Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
     For more information, please refer to <http://unlicense.org/>
@@ -14,7 +14,7 @@
 #include <string.h>
 
 // Post-process MPEG-1 elementary stream to prepend a proprietary SAR payload
-// as MPEG-1 user_data (0xB2) so libdragon can use arbitrary PAR.
+// as MPEG-1 user_data (0xB2) so RDK can use arbitrary PAR.
 // This keeps the file a valid MPEG-1 elementary stream.
 static bool mpeg1_prepend_userdata_sar(const std::string& path, int sar_num, int sar_den) {
 	if (sar_num <= 0 || sar_den <= 0) return true;

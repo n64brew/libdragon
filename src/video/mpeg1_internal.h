@@ -2,8 +2,8 @@
  * @file mpeg1_internal.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef __LIBDRAGON_MPEG1_INTERNAL_H
-#define __LIBDRAGON_MPEG1_INTERNAL_H
+#ifndef __RDK_MPEG1_INTERNAL_H
+#define __RDK_MPEG1_INTERNAL_H
 
 // The IDCT of pl_mpeg requires about 19 bits of precision
 // Since RSP has 16-bit vector registers, we need to scale

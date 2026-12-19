@@ -7,8 +7,8 @@
  * SF64 is the host-converted form of a SoundFont 2 bank: resolved presets and
  * regions plus embedded WAV64 samples. See tools/audioconv64/conv_sf64.cpp.
  */
-#ifndef LIBDRAGON_SF64_INTERNAL_H
-#define LIBDRAGON_SF64_INTERNAL_H
+#ifndef RDK_SF64_INTERNAL_H
+#define RDK_SF64_INTERNAL_H
 
 #include <stdint.h>
 

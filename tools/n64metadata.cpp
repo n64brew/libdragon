@@ -3,7 +3,7 @@
 	according to the Homebrew Header Specification:
 	Copyright (C) 2025 Giovanni Bajo (giovannibajo@gmail.com)
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
     For more information, please refer to <http://unlicense.org/>
@@ -14,7 +14,7 @@
 
 	It is designed to be a self-contained C++ file with zero dependencies, and
 	zero assumptions about the SDK used to build the ROM. In other words, it
-	does not depend on Libdragon in any way, and can be used for any N64 ROM.
+	does not depend on RDK in any way, and can be used for any N64 ROM.
 */
 
 #ifndef _GNU_SOURCE

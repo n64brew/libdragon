@@ -1,4 +1,4 @@
-all: libdragon
+all: rdk
 
 V = 1  # force verbose (at least until we have converted all sub-Makefiles)
 SOURCE_DIR = src
@@ -7,32 +7,32 @@ include n64.mk
 INSTALLDIR = $(N64_INST)
 
 # N64_INCLUDEDIR is normally (when building roms) a path to the installed include files
-# (e.g. /opt/libdragon/$(N64_TARGET)/include), set in n64.mk
-# When building libdragon, override it to use the source include files instead (./include)
+# (e.g. /opt/rdk/$(N64_TARGET)/include), set in n64.mk
+# When building RDK, override it to use the source include files instead (./include)
 N64_INCLUDEDIR = $(CURDIR)/include
 
 # N64_BACKTRACE_FILE_PREFIX is exposed from n64.mk, so we can use it to set the
-# prefix for libdragon. It is still possible to override this when running make
-# for libdragon specifically via a make override.
-N64_BACKTRACE_FILE_PREFIX=libdragon
+# prefix for RDK. It is still possible to override this when running make
+# for RDK specifically via a make override.
+N64_BACKTRACE_FILE_PREFIX=rdk
 
-LIBDRAGON_CFLAGS = -I$(CURDIR)/src -D__LIBDRAGON_INTERNAL_BUILD
+RDK_CFLAGS = -I$(CURDIR)/src -D__RDK_INTERNAL_BUILD
 
-# Activate N64 toolchain for libdragon build
-libdragon: CC=$(N64_CC)
-libdragon: CXX=$(N64_CXX)
-libdragon: AS=$(N64_AS)
-libdragon: LD=$(N64_LD)
-libdragon: CFLAGS+=$(N64_CFLAGS) $(LIBDRAGON_CFLAGS)
-libdragon: CXXFLAGS+=$(N64_CXXFLAGS) $(LIBDRAGON_CFLAGS)
-libdragon: ASFLAGS+=$(N64_ASFLAGS) $(LIBDRAGON_CFLAGS)
-libdragon: RSPASFLAGS+=$(N64_RSPASFLAGS) $(LIBDRAGON_CFLAGS)
-libdragon: LDFLAGS+=$(N64_LDFLAGS)
-libdragon: libdragon.a libdragonsys.a gen-version
+# Activate N64 toolchain for RDK build
+rdk: CC=$(N64_CC)
+rdk: CXX=$(N64_CXX)
+rdk: AS=$(N64_AS)
+rdk: LD=$(N64_LD)
+rdk: CFLAGS+=$(N64_CFLAGS) $(RDK_CFLAGS)
+rdk: CXXFLAGS+=$(N64_CXXFLAGS) $(RDK_CFLAGS)
+rdk: ASFLAGS+=$(N64_ASFLAGS) $(RDK_CFLAGS)
+rdk: RSPASFLAGS+=$(N64_RSPASFLAGS) $(RDK_CFLAGS)
+rdk: LDFLAGS+=$(N64_LDFLAGS)
+rdk: librdk.a librdksys.a gen-version
 
-libdragonsys.a: $(BUILD_DIR)/system.o
+librdksys.a: $(BUILD_DIR)/system.o
 
-LIBDRAGON_OBJS += \
+RDK_OBJS += \
 	$(BUILD_DIR)/accounting.o \
 	$(BUILD_DIR)/profile.o \
 	$(BUILD_DIR)/n64sys.o \
@@ -93,18 +93,18 @@ LIBDRAGON_OBJS += \
 	$(BUILD_DIR)/ucontext_asm.o \
 	$(BUILD_DIR)/coroutine.o
 
-include $(SOURCE_DIR)/kernel/libdragon.mk
-include $(SOURCE_DIR)/audio/libdragon.mk
-include $(SOURCE_DIR)/bb/libdragon.mk
-include $(SOURCE_DIR)/dd/libdragon.mk
-include $(SOURCE_DIR)/joybus/libdragon.mk
-include $(SOURCE_DIR)/GL/libdragon.mk
-include $(SOURCE_DIR)/video/libdragon.mk
-include $(SOURCE_DIR)/rspq/libdragon.mk
-include $(SOURCE_DIR)/rdpq/libdragon.mk
-include $(SOURCE_DIR)/magma/libdragon.mk
-include $(SOURCE_DIR)/math/libdragon.mk
-include $(SOURCE_DIR)/compress/libdragon.mk
+include $(SOURCE_DIR)/kernel/rdk.mk
+include $(SOURCE_DIR)/audio/rdk.mk
+include $(SOURCE_DIR)/bb/rdk.mk
+include $(SOURCE_DIR)/dd/rdk.mk
+include $(SOURCE_DIR)/joybus/rdk.mk
+include $(SOURCE_DIR)/GL/rdk.mk
+include $(SOURCE_DIR)/video/rdk.mk
+include $(SOURCE_DIR)/rspq/rdk.mk
+include $(SOURCE_DIR)/rdpq/rdk.mk
+include $(SOURCE_DIR)/magma/rdk.mk
+include $(SOURCE_DIR)/math/rdk.mk
+include $(SOURCE_DIR)/compress/rdk.mk
 
 # TODO: Make this generically available in n64.mk somehow
 $(SOURCE_DIR)/magma/rsp_magma.h: $(BUILD_DIR)/magma/rsp_magma.o
@@ -114,7 +114,7 @@ $(SOURCE_DIR)/magma/rsp_magma.h: $(BUILD_DIR)/magma/rsp_magma.o
 
 $(BUILD_DIR)/magma/magma.o: $(SOURCE_DIR)/magma/rsp_magma.h
 
-libdragon.a: $(LIBDRAGON_OBJS)
+librdk.a: $(RDK_OBJS)
 
 %.a:
 	@echo "    [AR] $@"
@@ -156,7 +156,7 @@ $(INSTALLDIR)/include/n64.mk: n64.mk
 	install -cv -m 0644 n64.mk $(INSTALLDIR)/include/n64.mk
 
 gen-version:
-# Generate a version file for libdragon. We go through git archive so that
+# Generate a version file for RDK. We go through git archive so that
 # the export-subst is applied to the template file.
 # If .git doesn't exist, assume export-subst ran and just copy the file.
 # Otherwise, use git-archive to generate the subst'd version file.
@@ -167,36 +167,36 @@ gen-version:
 	@mkdir -p $(BUILD_DIR)
 	if [ -e .git ]; then \
 		if git rev-parse --is-inside-work-tree >/dev/null 2>&1; then \
-			git archive --format=tar HEAD libdragon.version \
-				| tar -xOf - libdragon.version > "$(BUILD_DIR)/libdragon.version"; \
+			git archive --format=tar HEAD rdk.version \
+				| tar -xOf - rdk.version > "$(BUILD_DIR)/rdk.version"; \
 			if ! git diff-index --quiet HEAD -- 2>/dev/null; then \
-				sed 's/"dirty":[[:space:]]*false/"dirty": true/' "$(BUILD_DIR)/libdragon.version" > "$(BUILD_DIR)/version.tmp"; \
-				mv -f "$(BUILD_DIR)/version.tmp" "$(BUILD_DIR)/libdragon.version"; \
+				sed 's/"dirty":[[:space:]]*false/"dirty": true/' "$(BUILD_DIR)/rdk.version" > "$(BUILD_DIR)/version.tmp"; \
+				mv -f "$(BUILD_DIR)/version.tmp" "$(BUILD_DIR)/rdk.version"; \
 			fi; \
 		else \
-			if [ ! -e "$(BUILD_DIR)/libdragon.version" ]; then \
+			if [ ! -e "$(BUILD_DIR)/rdk.version" ]; then \
 				echo "WARNING: .git exists but git refuses to access it (permission problems?)" >&2; \
-				echo "WARNING: libdragon.version will not be generated." >&2; \
+				echo "WARNING: rdk.version will not be generated." >&2; \
 			fi; \
 		fi; \
 	else \
-		cp libdragon.version "$(BUILD_DIR)/libdragon.version"; \
+		cp rdk.version "$(BUILD_DIR)/rdk.version"; \
 	fi;
 
-install: install-mk libdragon
-	@echo "    [INSTALL] libdragon"
+install: install-mk rdk
+	@echo "    [INSTALL] rdk"
 	mkdir -p $(INSTALLDIR)/$(N64_TARGET)/lib
-	install -Cv -m 0644 libdragon.a $(INSTALLDIR)/$(N64_TARGET)/lib/libdragon.a
+	install -Cv -m 0644 librdk.a $(INSTALLDIR)/$(N64_TARGET)/lib/librdk.a
 	install -Cv -m 0644 n64.ld $(INSTALLDIR)/$(N64_TARGET)/lib/n64.ld
 	install -Cv -m 0644 dso.ld $(INSTALLDIR)/$(N64_TARGET)/lib/dso.ld
 	install -Cv -m 0644 rsp.ld $(INSTALLDIR)/$(N64_TARGET)/lib/rsp.ld
-	install -Cv -m 0644 libdragonsys.a $(INSTALLDIR)/$(N64_TARGET)/lib/libdragonsys.a
-	@echo "    [INSTALL] libdragon.version"
+	install -Cv -m 0644 librdksys.a $(INSTALLDIR)/$(N64_TARGET)/lib/librdksys.a
+	@echo "    [INSTALL] rdk.version"
 	mkdir -p $(INSTALLDIR)/$(N64_TARGET)/include
-	if [ -f "$(BUILD_DIR)/libdragon.version" ]; then \
-		install -Cv -m 0644 $(BUILD_DIR)/libdragon.version $(INSTALLDIR)/$(N64_TARGET)/include/; \
+	if [ -f "$(BUILD_DIR)/rdk.version" ]; then \
+		install -Cv -m 0644 $(BUILD_DIR)/rdk.version $(INSTALLDIR)/$(N64_TARGET)/include/; \
 	else \
-		rm -f $(INSTALLDIR)/$(N64_TARGET)/include/libdragon.version; \
+		rm -f $(INSTALLDIR)/$(N64_TARGET)/include/rdk.version; \
 	fi;
 	@echo "    [INSTALL] include/*.h"
 	install -Cv -m 0644 include/*.h $(INSTALLDIR)/$(N64_TARGET)/include/
@@ -236,7 +236,7 @@ test-clean: $(INSTALLDIR)/include/n64.mk
 
 clobber: clean examples-clean tools-clean test-clean
 
-.PHONY : clobber clean doxygen-api examples examples-clean tools tools-clean tools-install test test-clean install-mk libdragon gen-version
+.PHONY : clobber clean doxygen-api examples examples-clean tools tools-clean tools-install test test-clean install-mk rdk gen-version
 
 # Automatic dependency tracking
 -include $(wildcard $(BUILD_DIR)/*.d) $(wildcard $(BUILD_DIR)/*/*.d)

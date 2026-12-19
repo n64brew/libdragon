@@ -11,8 +11,8 @@
  * this is the easiest way to do it.
  */
 
-#ifndef LIBDRAGON_VIDEO_FMV_H
-#define LIBDRAGON_VIDEO_FMV_H
+#ifndef RDK_VIDEO_FMV_H
+#define RDK_VIDEO_FMV_H
 
 #include <stdbool.h>
 #include "preview.h"
@@ -213,7 +213,7 @@ typedef struct fmv_parms_s {
  * @param filename      Filename of the video file to play (including filesystem prefix)
  * @param parms         Additional parameters to customize playback (can be NULL)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void fmv_play(const char *filename, const fmv_parms_t *parms);
 
 #ifdef __cplusplus

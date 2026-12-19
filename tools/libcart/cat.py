@@ -7,7 +7,7 @@ src = sys.argv[1].endswith(".c")
 with open(sys.argv[1], "w") as f:
 	if src:
 		f.write("/*"+"*"*76+"*/\n")
-		lib = "libultra" if _ULTRA64 else "libdragon"
+		lib = "libultra" if _ULTRA64 else "RDK"
 		url = "https://github.com/devwizard64/libcart"
 		f.write("/*"+("Adapted for use with "+lib+" - "+url).center(76)+"*/\n")
 		f.write("/*"+"*"*76+"*/\n")

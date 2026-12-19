@@ -2,14 +2,14 @@
     utils: utility functions for tools
     Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
 
     For more information, please refer to <http://unlicense.org/>
 */
-#ifndef LIBDRAGON_TOOLS_UTILS_H
-#define LIBDRAGON_TOOLS_UTILS_H
+#ifndef RDK_TOOLS_UTILS_H
+#define RDK_TOOLS_UTILS_H
 
 #include "polyfill.h"
 #include "../../src/utils.h"
@@ -52,7 +52,7 @@ static bool file_exists(const char *filename)
     return f != NULL;
 }
 
-// Find the directory where the libdragon toolchain is installed.
+// Find the directory where the RDK toolchain is installed.
 // This is where you can find GCC, the linker, etc.
 __attribute__((used))
 static const char *n64_toolchain_dir(void)
@@ -63,7 +63,7 @@ static const char *n64_toolchain_dir(void)
 
     // Find the toolchain installation directory.
     // n64.mk supports having a separate installation for the toolchain and
-    // libdragon. So first check if N64_GCCPREFIX is set; if so the toolchain
+    // RDK. So first check if N64_GCCPREFIX is set; if so the toolchain
     // is there. Otherwise, fallback to N64_INST which is where we expect
     // the toolchain to reside.
     n64_inst = getenv("N64_GCCPREFIX");
@@ -108,7 +108,7 @@ static const char *n64_gccprefix_triplet(void)
     return n64_gccprefix_triplet;
 }
 
-// Find the directory where the libdragon tools are installed.
+// Find the directory where the RDK tools are installed.
 // This is where you can find mksprite, mkfont, etc.
 __attribute__((used))
 static const char *n64_tools_dir(void)

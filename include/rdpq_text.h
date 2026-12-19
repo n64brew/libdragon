@@ -168,8 +168,8 @@
  */
 
 
-#ifndef LIBDRAGON_RDPQ_TEXT_H
-#define LIBDRAGON_RDPQ_TEXT_H
+#ifndef RDK_RDPQ_TEXT_H
+#define RDK_RDPQ_TEXT_H
 
 #include <stdint.h>
 #include <stdbool.h>

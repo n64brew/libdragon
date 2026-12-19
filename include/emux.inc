@@ -3,8 +3,8 @@
 #
 # Authors: Giovanni Bajo <giovannibajo@gmail.com>
 ############################################################
-#ifndef LIBDRAGON_EMUX_INC
-#define LIBDRAGON_EMUX_INC
+#ifndef RDK_EMUX_INC
+#define RDK_EMUX_INC
 
 #include "emux.h"
 
@@ -133,4 +133,4 @@ __xlog_string_\@: .asciiz "\str"
     .word EMUX_XIOCTL(EMUX_IOCTL_EXIT)
 .endm
 
-#endif // LIBDRAGON_EMUX_INC
+#endif // RDK_EMUX_INC

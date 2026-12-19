@@ -15,8 +15,8 @@
  * render target.
  */
 
-#ifndef LIBDRAGON_RDPQ_ATTACH_H
-#define LIBDRAGON_RDPQ_ATTACH_H
+#ifndef RDK_RDPQ_ATTACH_H
+#define RDK_RDPQ_ATTACH_H
 
 #include "preview.h"
 #include "rspq.h"
@@ -206,11 +206,11 @@ void rdpq_detach_cb(void (*cb)(void*), void *arg);
  * 
  * @see #rdpq_attach
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 const surface_t* rdpq_get_attached(void);
 
 #ifdef __cplusplus
 }
 #endif
 
-#endif /* LIBDRAGON_RDPQ_ATTACH_H */
+#endif /* RDK_RDPQ_ATTACH_H */

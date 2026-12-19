@@ -5,8 +5,8 @@
  * @ingroup mixer
  */
 
-#ifndef __LIBDRAGON_WAV64_H
-#define __LIBDRAGON_WAV64_H
+#ifndef __RDK_WAV64_H
+#define __RDK_WAV64_H
 
 
 #include "preview.h"
@@ -138,7 +138,7 @@ typedef struct wav64_loadparms_s {
  * @param   fn          Filename of the wav64 (with filesystem prefix).
  * @param   parms       Optional loading parameters (or NULL for defaults).
  */ 
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 wav64_t *wav64_load(const char *fn, wav64_loadparms_t *parms);
 
 /** @brief Configure a WAV64 file for looping playback. */
@@ -174,7 +174,7 @@ void wav64_play(wav64_t *wav, int ch);
  * @param time_sec  Desired time position (in seconds)
  * @return          The adjusted time in seconds that was actually used for seeking
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 double wav64_seek(wav64_t *wav, int ch, double time_sec);
 
 /**

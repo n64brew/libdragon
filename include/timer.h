@@ -5,15 +5,15 @@
  * @brief Timer Subsystem
  * @ingroup timer
  */
-#ifndef __LIBDRAGON_TIMER_H
-#define __LIBDRAGON_TIMER_H
+#ifndef __RDK_TIMER_H
+#define __RDK_TIMER_H
 
 #include <stdint.h>
 #include "n64sys.h"
 
 /**
  * @defgroup timer Timer Subsystem
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Interface to the timer module in the MIPS r4300 processor.
  *
  * The timer subsystem allows code to receive a callback after a specified

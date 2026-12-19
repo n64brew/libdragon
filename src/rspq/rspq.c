@@ -775,7 +775,7 @@ void rspq_init(void)
     
     // Verify consistency of state
     int banner_offset = offsetof(rsp_queue_t, banner);
-    assertf(!memcmp(rsp_queue.data + banner_offset, "Dragon RSP Queue", 16),
+    assertf(!memcmp(rsp_queue.data + banner_offset, " RDK RSP Queue  ", 16),
         "rsp_queue_t does not seem to match DMEM; did you forget to update it?");
 
     // Load initial settings

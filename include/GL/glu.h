@@ -4,11 +4,11 @@
  * @brief OpenGL Utility Library (GLU) function declarations for N64.
  * @preview
  */
-#ifndef __LIBDRAGON_GLU_H
-#define __LIBDRAGON_GLU_H
+#ifndef __RDK_GLU_H
+#define __RDK_GLU_H
 
 #include "preview.h"
-LIBDRAGON_PREVIEW_HEADER
+RDK_PREVIEW_HEADER
 
 #ifdef __cplusplus
 extern "C" {

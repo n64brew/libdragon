@@ -14,7 +14,7 @@
 #include "emux.inc"
 
 ###############################################################################¶
-# libdragon MIPS conventions for ucode.
+# RDK MIPS conventions for ucode.
 #
 # You are not required to follow these for your own code, but we would like all
 # upstream code to follow these, plus shared libraries will also follow these.

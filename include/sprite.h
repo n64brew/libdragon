@@ -4,8 +4,8 @@
  * @brief 2D Graphics
  * @ingroup graphics
  */
-#ifndef __LIBDRAGON_SPRITE_H
-#define __LIBDRAGON_SPRITE_H
+#ifndef __RDK_SPRITE_H
+#define __RDK_SPRITE_H
 
 
 #include <stdint.h>
@@ -28,7 +28,7 @@ typedef struct rdpq_texparms_s rdpq_texparms_t;
  * A "sprite" (as saved in a `.sprite` file) is a 2D image with
  * metadata attached to them to facilitate drawing it onto N64.
  * 
- * Despite the name, a libdragon sprite is basically the basic format
+ * Despite the name, a RDK sprite is basically the basic format
  * to handle assets for images. It is commonly used for handling
  * textures, full screen images like splash screens, tile maps,
  * font pictures, and even "real" 2D sprites.
@@ -36,7 +36,7 @@ typedef struct rdpq_texparms_s rdpq_texparms_t;
  * If the sprite uses a color-indexed format like #FMT_CI4 or #FMT_CI8,
  * the sprite contains also the corresponding palette.
  * 
- * To convert an image file to libdragon's sprite format, use
+ * To convert an image file to RDK's sprite format, use
  * the mksprite tool. To load a sprite into memory, use #sprite_load.
  */
 typedef struct sprite_s
@@ -72,7 +72,7 @@ typedef struct sprite_s
  * If the sprite uses a detail texture, its information can be retreived
  * using the #sprite_get_detail_pixels function.
  * 
- * To include a detail texture to libdragon's sprite format, use
+ * To include a detail texture to RDK's sprite format, use
  * the mksprite tool with --detail argument. 
  * 
  * #rdpq_sprite_upload automatically uploads detail textures associated with
@@ -233,7 +233,7 @@ uint16_t* sprite_get_palette(sprite_t *sprite);
  * @param   sprite      The sprite to access
  * @return              Number of used palette colors
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int sprite_get_palette_used_colors(sprite_t *sprite);
 
 /**
@@ -292,7 +292,7 @@ bool sprite_fits_tmem(sprite_t *sprite);
  * @param sprite        The sprite to access
  * @return              True if the sprite is in SHQ format, false otherwise
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool sprite_is_shq(sprite_t *sprite);
 
 #ifdef __cplusplus

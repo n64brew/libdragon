@@ -2,8 +2,8 @@
  * @file ringbuf_internal.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef LIBDRAGON_COMPRESS_RINGBUF_INTERNAL_H
-#define LIBDRAGON_COMPRESS_RINGBUF_INTERNAL_H
+#ifndef RDK_COMPRESS_RINGBUF_INTERNAL_H
+#define RDK_COMPRESS_RINGBUF_INTERNAL_H
 
 #include <stdint.h>
 #include <stdbool.h>

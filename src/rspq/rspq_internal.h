@@ -6,8 +6,8 @@
  * @ingroup rsp
  */
 
-#ifndef __LIBDRAGON_RSPQ_INTERNAL_H
-#define __LIBDRAGON_RSPQ_INTERNAL_H
+#ifndef __RDK_RSPQ_INTERNAL_H
+#define __RDK_RSPQ_INTERNAL_H
 
 #include "rsp.h"
 #include "rspq_constants.h"

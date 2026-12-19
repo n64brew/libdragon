@@ -60,14 +60,14 @@ typedef struct {
  * 
  * @see #profile_parms_t
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void profile_init(profile_parms_t *parms);
 
 /**
  * @brief Close the profiler.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void profile_close(void);
 
 /**
@@ -83,7 +83,7 @@ void profile_close(void);
  * @see #profile_parms_t
  * @see #profile_init
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void profile_reset(void);
 
 /**
@@ -116,7 +116,7 @@ void profile_reset(void);
  * @see #profile_parms_t
  * @see #profile_init
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void profile_register(int slot, const char *name, int nest_level);
 
 /**
@@ -130,7 +130,7 @@ void profile_register(int slot, const char *name, int nest_level);
  +
  * @param fps 			Target frame rate in frames per second
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void profile_set_target_fps(float fps);
 
 /**
@@ -151,7 +151,7 @@ void profile_set_target_fps(float fps);
  * @see #profile_parms_t
  * @see #profile_dump
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void profile_next_frame(void);
 
 /**
@@ -167,7 +167,7 @@ void profile_next_frame(void);
  *
  * @see #profile_reset
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void profile_dump(void);
 
 ///@cond

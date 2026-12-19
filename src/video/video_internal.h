@@ -6,8 +6,8 @@
  * 
  */
 
-#ifndef LIBDRAGON_VIDEO_INTERNAL_H
-#define LIBDRAGON_VIDEO_INTERNAL_H
+#ifndef RDK_VIDEO_INTERNAL_H
+#define RDK_VIDEO_INTERNAL_H
 
 #include "video.h"
 

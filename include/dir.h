@@ -5,8 +5,8 @@
  * @brief Directory handling
  * @ingroup system
  */
-#ifndef __LIBDRAGON_DIR_H
-#define __LIBDRAGON_DIR_H
+#ifndef __RDK_DIR_H
+#define __RDK_DIR_H
 
 #include <stdint.h>
 #include <stdbool.h>

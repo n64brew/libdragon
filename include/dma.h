@@ -5,8 +5,8 @@
  * @brief DMA Controller
  * @ingroup dma
  */
-#ifndef __LIBDRAGON_DMA_H
-#define __LIBDRAGON_DMA_H
+#ifndef __RDK_DMA_H
+#define __RDK_DMA_H
 
 
 #include <stdbool.h>
@@ -214,7 +214,7 @@ void dma_wait(void);
  *
  * @param ticket    Ticket returned by an async DMA function
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void dma_wait_started(uint64_t ticket);
 
 /**
@@ -225,7 +225,7 @@ void dma_wait_started(uint64_t ticket);
  *
  * @param ticket    Ticket returned by an async DMA function
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void dma_wait_finished(uint64_t ticket);
 
 /**
@@ -244,7 +244,7 @@ void dma_wait_finished(uint64_t ticket);
  * @param ticket    Ticket returned by an async DMA function
  * @return          Number of bytes already transferred
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 unsigned long dma_get_progress(uint64_t ticket);
 
 /**
@@ -254,7 +254,7 @@ unsigned long dma_get_progress(uint64_t ticket);
  * @param ticket    Ticket returned by an async DMA function
  * @return          True if the transfer is fully complete
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool dma_finished(uint64_t ticket);
 
 

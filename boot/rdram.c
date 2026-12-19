@@ -10,7 +10,7 @@
  * Please follows the comments in rdram_init() to have an overview of the
  * process.
  */
-#include "minidragon.h"
+#include "minirdk.h"
 #include "debug.h"
 #include "entropy.h"
 #include <stdint.h>

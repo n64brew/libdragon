@@ -2,8 +2,8 @@
  * @file wav64_vadpcm_internal.h
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  */
-#ifndef LIBDRAGON_AUDIO_VADPCM_INTERNAL_H
-#define LIBDRAGON_AUDIO_VADPCM_INTERNAL_H
+#ifndef RDK_AUDIO_VADPCM_INTERNAL_H
+#define RDK_AUDIO_VADPCM_INTERNAL_H
 
 #include "../utils.h"
 

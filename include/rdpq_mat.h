@@ -66,8 +66,8 @@
  * carry application-specific data or parameters for custom shaders and
  * rendering techniques.
  */
-#ifndef LIBDRAGON_RDPQ_MAT_H
-#define LIBDRAGON_RDPQ_MAT_H
+#ifndef RDK_RDPQ_MAT_H
+#define RDK_RDPQ_MAT_H
 
 #include <stdint.h>
 #include <stdbool.h>
@@ -99,13 +99,13 @@ bool __rdpq_mat_ext_get_float(rdpq_mat_t *mat, uint32_t ext_key, float *value);
  * @param filename              Path to the material database file
  * @return                      Pointer to the material database
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 rdpq_matdb_t* rdpq_matdb_open(const char *filename);
 
 /** @brief Close a material database
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_matdb_close(rdpq_matdb_t* mdb);
 
 /**
@@ -124,7 +124,7 @@ void rdpq_matdb_close(rdpq_matdb_t* mdb);
  *                          the first material in the database is returned.
  * @return                  Pointer to the material, or NULL if not found
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 rdpq_mat_t* rdpq_matdb_load(rdpq_matdb_t* mdb, const char *mat_name);
 
 /** 
@@ -143,7 +143,7 @@ rdpq_mat_t* rdpq_matdb_load(rdpq_matdb_t* mdb, const char *mat_name);
  * @param size             Size of the buffer
  * @return Loaded material
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 rdpq_mat_t* rdpq_mat_load_buf(void *buf, int size);
 
 /**
@@ -164,7 +164,7 @@ rdpq_mat_t* rdpq_mat_load_buf(void *buf, int size);
  * 
  * @see #rdpq_mat_draw_end
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_mat_draw_begin(rdpq_mat_t *mat);
 
 /**
@@ -176,7 +176,7 @@ void rdpq_mat_draw_begin(rdpq_mat_t *mat);
  * 
  * @param mat               Material to deactivate
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_mat_draw_end(rdpq_mat_t *mat);
 
 /**
@@ -273,7 +273,7 @@ void rdpq_mat_draw_end(rdpq_mat_t *mat);
  * 
  * @param mat        Material to free
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_mat_free(rdpq_mat_t *mat);
 
 
@@ -292,7 +292,7 @@ void rdpq_mat_free(rdpq_mat_t *mat);
  * @param path          Path to the texture database directory,
  *                      including filesystem prefix (eg: "rom:/textures")
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void rdpq_mat_set_texture_path(const char *path);
 
 #ifdef __cplusplus

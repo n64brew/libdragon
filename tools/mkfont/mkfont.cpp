@@ -1,8 +1,8 @@
 /*
-    mkfont: generate Libdragon font files from a TTF or PNG file
+    mkfont: generate RDK font files from a TTF or PNG file
     Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
 
@@ -416,7 +416,7 @@ unicode_block unicode_blocks[] = {
 
 void print_args( char * name )
 {
-    fprintf(stderr, "mkfont -- Convert TTF/OTF/BMFont fonts into the font64 format for libdragon\n\n");
+    fprintf(stderr, "mkfont -- Convert TTF/OTF/BMFont fonts into the font64 format for RDK\n\n");
     fprintf(stderr, "Usage: %s [flags] <input files...>\n", name);
     fprintf(stderr, "\n");
     fprintf(stderr, "Command-line flags:\n");

@@ -17,7 +17,7 @@
 // Toolchains since Sept 2024 build with threads and retargetable locks enabled,
 // both of which are required for libc to be thread safe and thus the kernel
 // to work correctly (otherwise, kernel_init() will assert).
-// We want to be able to build libdragon with old toolchains as well, obviously
+// We want to be able to build RDK with old toolchains as well, obviously
 // for applications not using the kernel. This file wouldn't complete there
 // because on those toolchains, LOCK_T is a typedef to int. So we just disable it.
 #ifdef _RETARGETABLE_LOCKING
@@ -62,7 +62,7 @@ static void __free_libc_mutex(struct __lock* lock) {
 }
 
 ///@cond
-// Not part of libdragon public API, no need to document these
+// Not part of RDK public API, no need to document these
 
 void __retarget_lock_init(_LOCK_T *lock) {
     // Allow to allocate the locks even if the kernel is not initialized.

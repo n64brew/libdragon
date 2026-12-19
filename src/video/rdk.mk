@@ -1,4 +1,4 @@
-LIBDRAGON_OBJS += \
+RDK_OBJS += \
 	$(BUILD_DIR)/video/video.o \
 	$(BUILD_DIR)/video/video_sync.o \
 	$(BUILD_DIR)/video/fmv.o \

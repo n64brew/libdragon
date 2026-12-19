@@ -87,8 +87,8 @@
  * Libraries to handle custom joybus devices can expose functions with similar
  * APIs to handle inserting their own commands into a joybus frame.
  */
-#ifndef LIBDRAGON_JOYFRAME_H
-#define LIBDRAGON_JOYFRAME_H
+#ifndef RDK_JOYFRAME_H
+#define RDK_JOYFRAME_H
 
 #include <stdint.h>
 #include <stddef.h>
@@ -447,4 +447,4 @@ inline bool joyframe_read_N64_ACCESSORY_WRITE(joyframe_t pkt, uint8_t *checksum)
  * \}
  */
 
-#endif // LIBDRAGON_JOYFRAME_H
+#endif // RDK_JOYFRAME_H

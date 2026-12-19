@@ -21,7 +21,7 @@
  *  * Jump to the entrypoint.
  */
 
-#include "minidragon.h"
+#include "minirdk.h"
 #include "loader.h"
 
 // Inform PIF that the boot process is finished. If this is not written,

@@ -13,8 +13,8 @@
  * possible ot reduce ROM size, and use as little as 512 bytes of RAM at runtime.
  * The format is described in symtable.c
  */
-#ifndef LIBDRAGON_SYMTABLE_INTERNAL_H
-#define LIBDRAGON_SYMTABLE_INTERNAL_H
+#ifndef RDK_SYMTABLE_INTERNAL_H
+#define RDK_SYMTABLE_INTERNAL_H
 
 #include <stdint.h>
 #include <stdbool.h>
@@ -107,5 +107,5 @@ char* symt_get_func_name(symtable_header_t *symt, symtable_entry_t *entry, uint3
  */
 char* symt_get_file_name(symtable_header_t *symt, symtable_entry_t *entry, uint32_t addr, char *buf, int size);
 
-#endif // LIBDRAGON_SYMTABLE_INTERNAL_H
+#endif // RDK_SYMTABLE_INTERNAL_H
 

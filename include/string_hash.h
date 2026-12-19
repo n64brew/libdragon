@@ -3,8 +3,8 @@
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @brief Fast string hashing function with compile-time support
  */
-#ifndef LIBDRAGON_STRING_HASH_H
-#define LIBDRAGON_STRING_HASH_H
+#ifndef RDK_STRING_HASH_H
+#define RDK_STRING_HASH_H
 
 #include <stdint.h>
 #include "debug.h"
@@ -53,4 +53,4 @@ inline uint32_t __string_hash_literal(const char *str)
 }
 #endif
 
-#endif // LIBDRAGON_STRING_HASH_H
+#endif // RDK_STRING_HASH_H

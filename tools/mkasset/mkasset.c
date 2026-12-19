@@ -2,7 +2,7 @@
     mkasset: compress/decompress arbitrary asset files
     Written by Giovanni Bajo <giovannibajo@gmail.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
 
@@ -25,9 +25,9 @@ bool flag_verbose = false;
 
 void print_args(char * name)
 {
-    fprintf(stderr, "%s -- Libdragon asset compression tool\n\n", name);
+    fprintf(stderr, "%s -- RDK asset compression tool\n\n", name);
     fprintf(stderr, "This tool can be used to compress/decompress arbitrary asset files in a format\n");
-    fprintf(stderr, "that can be loaded by the libdragon library. To open the compressed\n");
+    fprintf(stderr, "that can be loaded by the RDK library. To open the compressed\n");
     fprintf(stderr, "files, use asset_fopen() or asset_load().\n\n");
     fprintf(stderr, "Usage: %s [flags] <input files...>\n", name);
     fprintf(stderr, "\n");

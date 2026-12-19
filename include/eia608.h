@@ -43,8 +43,8 @@
  * @see EIA-608 specs: https://www.govinfo.gov/content/pkg/CFR-2007-title47-vol1/pdf/CFR-2007-title47-vol1-sec15-119.pdf
  */
 
-#ifndef LIBDRAGON_EIA608_H
-#define LIBDRAGON_EIA608_H
+#ifndef RDK_EIA608_H
+#define RDK_EIA608_H
 
 #include <stdint.h>
 #include <stdbool.h>
@@ -129,14 +129,14 @@ typedef enum {
  * @brief Initialize the eia608 library
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void eia608_init(void);
 
 /**
  * @brief Deinitialize the eia608 library
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void eia608_close(void);
 
 /**
@@ -159,7 +159,7 @@ void eia608_close(void);
  * 
  * @see #eia608_stop
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void eia608_start(void);
 
 /**
@@ -173,7 +173,7 @@ void eia608_start(void);
  * 
  * @see #eia608_start
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void eia608_stop(void);
 
 /**
@@ -195,7 +195,7 @@ void eia608_stop(void);
  * 
  * @return                  True if the data was emitted, false if the buffer is full
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool eia608_write_raw(uint16_t data, bool calc_parity);
 
 /**
@@ -208,7 +208,7 @@ bool eia608_write_raw(uint16_t data, bool calc_parity);
  * 
  * @param ctrl        The control code to write
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void eia608_write_ctrl_raw(eia608_ctrl_t ctrl);
 
 /**
@@ -250,7 +250,7 @@ void eia608_write_ctrl_raw(eia608_ctrl_t ctrl);
  * 
  * @see Wikipedia article on EIA-608: https://en.wikipedia.org/wiki/EIA-608
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void eia608_caption_prepare(eia608_channel_t cc, const char *utf8_str, eia608_captionparms_t *parms);
 
 /**
@@ -263,7 +263,7 @@ void eia608_caption_prepare(eia608_channel_t cc, const char *utf8_str, eia608_ca
  * @param cc                Channel in which the caption was prepared.
  * @param duration_secs     The duration in seconds to display the caption
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void eia608_caption_show(eia608_channel_t cc, float duration_secs);
 
 #ifdef __cplusplus

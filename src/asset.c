@@ -205,7 +205,7 @@ static int asset_read_header(int fd, asset_parsed_header_t *header, int *sz)
     
     if (memcmp(header->base.magic, ASSET_MAGIC, 3) == 0) {
         if (header->base.version != '5') {
-            assertf(0, "unsupported asset version: %c\nMake sure to rebuild libdragon tools and your assets", header->base.version);
+            assertf(0, "unsupported asset version: %c\nMake sure to rebuild RDK tools and your assets", header->base.version);
         }
 
         const uint8_t *ptr = header->base.varints;
@@ -431,7 +431,7 @@ FILE *asset_fdopen(int fd, int *sz)
     int rdhead = read(fd, &header.base, sizeof(asset_header_t));
     if (memcmp(header.base.magic, ASSET_MAGIC, 3) == 0) {
         if (header.base.version != '5') {
-            assertf(0, "unsupported asset version: %c\nMake sure to rebuild libdragon tools and your assets", header.base.version);
+            assertf(0, "unsupported asset version: %c\nMake sure to rebuild RDK tools and your assets", header.base.version);
             return NULL;
         }
 

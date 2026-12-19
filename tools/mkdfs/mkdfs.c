@@ -2,7 +2,7 @@
     mkdfs: create a DFS filesystem
     Written by DragonMinded <dragonminded@dragonminded.com>
 
-    This tool is part of the Libdragon SDK.
+    This tool is part of the Reality Development Kit.
 
     This is free and unencumbered software released into the public domain.
 

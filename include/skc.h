@@ -10,8 +10,8 @@
  * an application or so on.
  */
 
-#ifndef LIBDRAGON_BB_SKC_H
-#define LIBDRAGON_BB_SKC_H
+#ifndef RDK_BB_SKC_H
+#define RDK_BB_SKC_H
 
 #include <stdint.h>
 #include "preview.h"
@@ -31,7 +31,7 @@ typedef struct {
  * @param id        Will be filled with the console unique ID 
  * @return          0 on success, negative on failure
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int skc_get_id(uint32_t *id);
 
 /**
@@ -41,7 +41,7 @@ int skc_get_id(uint32_t *id);
  * @param address   Entrypoint of the application in RDRAM
  * @return          -1 on error, or if the application exits and returns.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int skc_launch(void *address);
 
 /**
@@ -53,14 +53,14 @@ int skc_launch(void *address);
  * @param recrypt_list      TBC
  * @return                  Negative numbers for errors, 0 on success
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int skc_launch_setup(bb_ticket_bundle_t *bundle, void *crls, void *recrypt_list);
 
 /**
  * @brief Exit the application immediately, jumping back to iQue OS.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void skc_exit(void) __attribute__((noreturn));
 
 /**
@@ -71,7 +71,7 @@ void skc_exit(void) __attribute__((noreturn));
  * to keep themselves alive. Otherwise, the secure kernel (via the kernel
  * timer) might reset them.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void skc_keep_alive(void);
 
 #endif

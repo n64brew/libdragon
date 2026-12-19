@@ -3,8 +3,8 @@
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @brief Internal Controller Pak Filesystem Routines
  */
-#ifndef LIBDRAGON_CPAKFS_INTERNAL_H
-#define LIBDRAGON_CPAKFS_INTERNAL_H
+#ifndef RDK_CPAKFS_INTERNAL_H
+#define RDK_CPAKFS_INTERNAL_H
 
 #include "joypad.h"
 #include "joypad_accessory_internal.h"
@@ -82,7 +82,7 @@ typedef union {
         cpakfs_fat_entry_t first_page;  ///< First page where data is stored
         uint8_t status;                 ///< Status flags (bit 1: occupied)
         uint8_t ext_padding_size;       ///< Size of the padding in the last page
-        uint16_t ext_crc16;             ///< CRC16 checksum (libdragon extension)
+        uint16_t ext_crc16;             ///< CRC16 checksum (RDK extension)
         uint8_t ext[4];                 ///< File extension (custom codepage)
         uint8_t filename[16];           ///< Filename (custom codepage)
     };

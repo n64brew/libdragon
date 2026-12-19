@@ -47,8 +47,8 @@
  * the TV refresh rate. For instance, you can call "display_set_fps_limit(45)"
  * and it will work as expected, as smooth as possible.
  */
-#ifndef __LIBDRAGON_DISPLAY_H
-#define __LIBDRAGON_DISPLAY_H
+#ifndef __RDK_DISPLAY_H
+#define __RDK_DISPLAY_H
 
 
 #include <stdbool.h>
@@ -58,7 +58,7 @@
 
 /**
  * @defgroup display Display Subsystem
- * @ingroup libdragon
+ * @ingroup rdk
  * @brief Video interface system for configuring video output modes and displaying rendered
  *        graphics.
  *
@@ -70,7 +70,7 @@
  *   wanting to tinker with low-level video programming such as custom
  *   timings or weird effects, 
  * * display.h: the higher-level display module. This is the basic module
- *   most libdragon applications will use to setup a screen resolution,
+ *   most RDK applications will use to setup a screen resolution,
  *   a framebuffer chain, and draw onto the screen. display.h builds upon
  *   vi.h for low-level access.
  * * graphics.h: this is a simple graphics library that uses CPU to draw on
@@ -134,7 +134,7 @@ typedef struct {
      * For instance, to display the framebuffer as letterboxed 16:9, specify
      * `16.0f / 9.0f` (aka `1.777777777f`) here.
      */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     float aspect_ratio;
     /**
      * @brief Add a margin to the display output to compensate for the TV overscan.
@@ -155,7 +155,7 @@ typedef struct {
      * #VI_CRT_MARGIN (which is 0.05, aka 5%) is the suggested value you can
      * use for this field
      */
-    LIBDRAGON_PREVIEW_SYM
+    RDK_PREVIEW_SYM
     float overscan_margin;
 } resolution_t;
 
@@ -197,7 +197,7 @@ typedef enum
      * @brief Uncorrected gamma.
      * 
      * This is the default settings, and should be used with assets
-     * built by libdragon tools
+     * built by RDK tools
      */
     GAMMA_NONE = 0,
     /** 
@@ -213,7 +213,7 @@ typedef enum
 
 /** @brief Valid display filter options.
  * 
- * Libdragon uses preconfigured options for enabling certain 
+ * RDK uses preconfigured options for enabling certain 
  * combinations of Video Interface filters due to a large number of wrong/invalid configurations 
  * with very strict conditions, and to simplify the options for the user.
  * 
@@ -341,7 +341,7 @@ void display_init( resolution_t res, bitdepth_t bit, uint32_t num_buffers, gamma
  * @param[in] gamma  Requested gamma setting
  * @param[in] filters  Requested display filtering options
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void display_change( resolution_t res, bitdepth_t bit, uint32_t num_buffers, gamma_t gamma, filter_options_t filters );
 
 /**
@@ -404,7 +404,7 @@ void display_show(surface_t* surf);
  *
  * @return The Z-buffer surface
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 surface_t* display_get_zbuf(void);
 
 /**
@@ -438,7 +438,7 @@ uint32_t display_get_num_buffers(void);
  * 
  * @return Refresh rate in Hz (frames per second)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 float display_get_refresh_rate(void);
 
 /**
@@ -462,7 +462,7 @@ float display_get_fps(void);
  * 
  * @return Time elapsed since the last complete frame (in seconds)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 float display_get_delta_time(void);
 
 /**
@@ -477,14 +477,14 @@ float display_get_delta_time(void);
  *
  * @param fps           The maximum number of frames per second to render (fractionals allowed)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void display_set_fps_limit(float fps);
 
 /**
  * @brief Returns a surface that points to the framebuffer currently being shown on screen.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 surface_t display_get_current_framebuffer(void);
 
 /** @cond */

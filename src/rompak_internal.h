@@ -5,8 +5,8 @@
  * @ingroup rompak
  */
 
-#ifndef __LIBDRAGON_ROM_INTERNAL_H
-#define __LIBDRAGON_ROM_INTERNAL_H
+#ifndef __RDK_ROM_INTERNAL_H
+#define __RDK_ROM_INTERNAL_H
 
 #include <stdint.h>
 #include <stddef.h>
@@ -18,14 +18,14 @@
  * @ingroup lowlevel
  * @brief Rompak functions (private API)
  * 
- * Libdragon ROMs created by n64tool allows to have several data files
+ * RDK ROMs created by n64tool allows to have several data files
  * attached to them. We call this super minimal filesystem "rompak".
  * 
  * The rompak can optionally contain a TOC (table of contents) which is
  * a directory that allows to list the files and know their offset. The
- * libdragon build system (n64.mk) creates this by default.
+ * RDK build system (n64.mk) creates this by default.
  * 
- * Rompak is used by libdragon itself to provide a few features. Users
+ * Rompak is used by RDK itself to provide a few features. Users
  * should not typically use rompak directly, but rather use the
  * DragonFS (which is itself a single file in the rompak).
  * 
@@ -87,7 +87,7 @@ typedef void (*rompak_version_callback_t)(void *ctx, char *key, char *value);
  * @brief Parse a version file and call the callback for each key-value pair
  *
  * Rompak can contain version files which are JSON files that contain versions
- * related to libdragon, the toolchain or other dependencies. These files
+ * related to RDK, the toolchain or other dependencies. These files
  * have extension ".version".
  *
  * Version files are in JSON format to facilitate parsing also with PC tools.

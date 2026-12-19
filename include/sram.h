@@ -9,8 +9,8 @@
  *
  */
 
-#ifndef LIBDRAGON_SRAM_H
-#define LIBDRAGON_SRAM_H
+#ifndef RDK_SRAM_H
+#define RDK_SRAM_H
 
 #include <stddef.h>
 #include <stdbool.h>
@@ -29,7 +29,7 @@ extern "C" {
  * This function configures the PI DOM2 registers to enable access to the SRAM
  * in the cartridge. It must be called before any other SRAM functions are used.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void sram_init(void);
 
 /**
@@ -40,7 +40,7 @@ void sram_init(void);
  * 
  * @return Size of available SRAM if is detected, -1 otherwise.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int sram_detect(void);
 
 /**
@@ -56,7 +56,7 @@ int sram_detect(void);
  * @param len Number of bytes to read.
  * @return Number of bytes read, or negative value in case of error.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int sram_read(void* dst, size_t offset, size_t len);
 
 /**
@@ -72,7 +72,7 @@ int sram_read(void* dst, size_t offset, size_t len);
  * @param len Number of bytes to write.
  * @return Number of bytes written, or negative value in case of error.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int sram_write(const void* src, size_t offset, size_t len);
 
 #ifdef __cplusplus

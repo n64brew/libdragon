@@ -5,8 +5,8 @@
  * @ingroup joypad
  */
 
-#ifndef __LIBDRAGON_JOYPAD_H
-#define __LIBDRAGON_JOYPAD_H
+#ifndef __RDK_JOYPAD_H
+#define __RDK_JOYPAD_H
 
 #include <stdbool.h>
 

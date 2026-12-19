@@ -1,6 +1,6 @@
 /* ========================================================================
  *
- * n64.ld -- Libdragon linker script
+ * n64.ld -- RDK linker script
  *
  * Originally based on n64ld.x, developed by Frank Somers <frank@g0dev.com>,
  * with modifications by hcs (halleyscometsoftware@hotmail.com),

@@ -4,8 +4,8 @@
  * @brief Support for ulc-compressed WAV64 files
  */
 
-#ifndef LIBDRAGON_AUDIO_ULC_INTERNAL_H
-#define LIBDRAGON_AUDIO_ULC_INTERNAL_H
+#ifndef RDK_AUDIO_ULC_INTERNAL_H
+#define RDK_AUDIO_ULC_INTERNAL_H
 
 #include <stdint.h>
 #include "wav64.h"

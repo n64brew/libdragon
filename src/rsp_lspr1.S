@@ -34,7 +34,7 @@
     RSPQ_EndOverlayHeader
 
     .align 4
-    .ascii " Dragon RSP BC1Q"
+    .ascii "  RDK RSP BC1Q  "
 
     RSPQ_BeginSavedState
 RDRAM_IN_BASE:    .long 0     # phys addr of payload[] (8-byte aligned)

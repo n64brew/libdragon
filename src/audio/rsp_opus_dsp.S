@@ -17,7 +17,7 @@
     RSPQ_EndOverlayHeader
 
     .align 4
-    .ascii "Dragon RSP OPUS2"
+    .ascii "  RDK RSP OPUS2 "
     .ascii " Coded by Rasky "
 
     .align 4

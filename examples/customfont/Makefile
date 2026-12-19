@@ -8,7 +8,7 @@ SRC = customfont.c
 OBJS = $(SRC:%.c=$(BUILD_DIR)/%.o)
 DEPS = $(SRC:%.c=$(BUILD_DIR)/%.d)
 
-filesystem/libdragon-font.sprite: assets/libdragon-font.png
+filesystem/rdk-font.sprite: assets/rdk-font.png
 	@mkdir -p $(dir $@)
 	@echo "    [SPRITE] $@"
 	$(N64_MKSPRITE) --tiles 16,16 -o $(dir $@) "$<"
@@ -16,7 +16,7 @@ filesystem/libdragon-font.sprite: assets/libdragon-font.png
 customfont.z64: N64_ROM_TITLE = "customfont"
 customfont.z64: $(BUILD_DIR)/customfont.dfs
 
-$(BUILD_DIR)/customfont.dfs: filesystem/libdragon-font.sprite
+$(BUILD_DIR)/customfont.dfs: filesystem/rdk-font.sprite
 $(BUILD_DIR)/customfont.elf: $(OBJS)
 
 clean:

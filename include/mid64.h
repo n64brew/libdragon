@@ -11,8 +11,8 @@
  * Use #mid64player_play / #mid64player_stop for mixer-driven playback, or
  * #mid64player_decode_next to walk the stream offline (tests and tooling).
  */
-#ifndef LIBDRAGON_MID64_H
-#define LIBDRAGON_MID64_H
+#ifndef RDK_MID64_H
+#define RDK_MID64_H
 
 #include <stdbool.h>
 #include <stdint.h>
@@ -35,7 +35,7 @@ typedef struct mid64player_s mid64player_t;
  * @param fn   Filename with filesystem prefix (e.g. `rom:/song.mid64`)
  * @return     Loaded player
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 mid64player_t *mid64player_load(const char *fn);
 
 /**
@@ -47,7 +47,7 @@ mid64player_t *mid64player_load(const char *fn);
  *
  * @param player  Player returned by #mid64player_load
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mid64player_close(mid64player_t *player);
 
 /**
@@ -57,7 +57,7 @@ void mid64player_close(mid64player_t *player);
  * Restores the default tempo. Call #mid64player_stop first if the player
  * is currently playing.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mid64player_rewind(mid64player_t *player);
 
 /**
@@ -70,7 +70,7 @@ void mid64player_rewind(mid64player_t *player);
  * @param player  Loaded player
  * @param target  Synth or other MIDI backend (must outlive playback)
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mid64player_play(mid64player_t *player, midi_target_t *target);
 
 /**
@@ -79,7 +79,7 @@ void mid64player_play(mid64player_t *player, midi_target_t *target);
  *
  * Silences the target. No-op if not playing.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mid64player_stop(mid64player_t *player);
 
 /**
@@ -92,7 +92,7 @@ void mid64player_stop(mid64player_t *player);
  *
  * @return true if an event was decoded (including tempo); false on end of sequence
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 bool mid64player_decode_next(mid64player_t *player, midi_target_t *target);
 
 /**
@@ -101,35 +101,35 @@ bool mid64player_decode_next(mid64player_t *player, midi_target_t *target);
  *
  * Default is false. Loop points inside the file are not supported.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void mid64player_set_loop(mid64player_t *player, bool loop);
 
 /**
  * @brief Pulses (ticks) per quarter note.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 uint16_t mid64player_get_ppqn(mid64player_t *player);
 
 /**
  * @brief Sequence length in ticks.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 uint32_t mid64player_get_duration_ticks(mid64player_t *player);
 
 /**
  * @brief Sequence length in milliseconds (accounting for the tempo map).
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 uint32_t mid64player_get_duration_ms(mid64player_t *player);
 
 /**
  * @brief Current tempo in microseconds per quarter note.
  * @preview
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 uint32_t mid64player_get_tempo(mid64player_t *player);
 
 /**
@@ -138,7 +138,7 @@ uint32_t mid64player_get_tempo(mid64player_t *player);
  *
  * When looping, this is the position in the current iteration.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 uint32_t mid64player_tell_ms(mid64player_t *player);
 
 #ifdef __cplusplus

@@ -3,7 +3,7 @@
  * @author Giovanni Bajo <giovannibajo@gmail.com>
  * @brief Lossy-sprite Level 3: H264I decoder
  *
- * H264I ("H.264 Image") is libdragon's "Lossy-sprite Level 3" container format:
+ * H264I ("H.264 Image") is RDK's "Lossy-sprite Level 3" container format:
  * lossy compression is useful for large images that need higher storage
  * compression at the cost of some quality loss, such as large backgrounds. The
  * quality factor can be tuned at build-time to achieve the desired size/quality
@@ -24,8 +24,8 @@
  * 1-bit alpha channel. The alpha channel is stored lossless alongside the
  * H.264 bitstream, and reconstructed at load-time.
  */
-#ifndef __LIBDRAGON_LSPR3_H
-#define __LIBDRAGON_LSPR3_H
+#ifndef __RDK_LSPR3_H
+#define __RDK_LSPR3_H
 
 #include "preview.h"
 
@@ -44,7 +44,7 @@ extern "C" {
  * Refcounted; calling this increments the refcount and will require the
  * same number of #lspr3_close calls to fully unregister.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void lspr3_init(void);
 
 /**
@@ -55,7 +55,7 @@ void lspr3_init(void);
  * #sprite_load no longer recognizes H264I files and attempts to load them will
  * fail with an assertion.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void lspr3_close(void);
 
 #ifdef __cplusplus

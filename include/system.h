@@ -5,8 +5,8 @@
  * @brief newlib Interface Hooks
  * @ingroup system
  */
-#ifndef __LIBDRAGON_SYSTEM_H
-#define __LIBDRAGON_SYSTEM_H
+#ifndef __RDK_SYSTEM_H
+#define __RDK_SYSTEM_H
 
 /** 
  * @defgroup system newlib Interface Hooks
@@ -14,7 +14,7 @@
  *
  * newlib provides all of the standard C libraries for homebrew development.
  * In addition to standard C libraries, newlib provides some additional bridging
- * functionality to allow POSIX function calls to be tied into libdragon.
+ * functionality to allow POSIX function calls to be tied into RDK.
  * Currently this is used only for filesystems.  The newlib interface hooks here
  * are mostly stubs that allow homebrew applications to compile.
  *
@@ -24,14 +24,14 @@
  * via #get_memory_size(), which is normally either 4 MiB or 8 MiB if the expansion
  * pak is available.
  *
- * libdragon has defined a custom callback structure for filesystems to use.
+ * RDK has defined a custom callback structure for filesystems to use.
  * Providing relevant hooks for calls that your filesystem supports and passing
  * the resulting structure to #attach_filesystem will hook your filesystem into
  * newlib.  Calls to POSIX file operations will be passed on to your filesystem
  * code if the file prefix matches, allowing code to make use of your filesystyem
  * without being rewritten.
  *
- * For example, your filesystem provides libdragon an interface to access a 
+ * For example, your filesystem provides RDK an interface to access a 
  * homebrew SD card interface.  You register a filesystem with "sd:/" as the prefix
  * and then attempt to open "sd://directory/file.txt".  The open callback for your
  * filesystem will be passed the file "/directory/file.txt".  The file handle returned

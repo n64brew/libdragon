@@ -4,7 +4,7 @@
  * @brief Subtitles API via the SUB64 format
  * @ingroup video
  *
- * SUB64 is libdragon-specific format for subtitles, created by the videoconv64
+ * SUB64 is RDK-specific format for subtitles, created by the videoconv64
  * tool when converting video files with embedded subtitles, or standalone
  * subtitle files.
  *
@@ -22,8 +22,8 @@
  *   including foreground and background color and opacity.
  *
  */
-#ifndef LIBDRAGON_SUBTITLES_H
-#define LIBDRAGON_SUBTITLES_H
+#ifndef RDK_SUBTITLES_H
+#define RDK_SUBTITLES_H
 
 #include <stdint.h>
 #include <stdbool.h>
@@ -73,7 +73,7 @@ typedef struct subtitle_cue_s {
  * @brief Load subtitles from a SUB64 file.
  * @preview
  * 
- * SUB64 is libdragon-specific format for subtitles, created by the videoconv64
+ * SUB64 is RDK-specific format for subtitles, created by the videoconv64
  * tool when converting video files with embedded subtitles, or standalone
  * subtitle files.
  *
@@ -81,7 +81,7 @@ typedef struct subtitle_cue_s {
  * @param fn                Filename to load (including filesystem prefix, eg: "rom:/subtitles.sub64")
  * @return                  Handle to the loaded subtitles
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 subtitles_t* subtitles_load(const char *fn);
 
 /**
@@ -92,7 +92,7 @@ subtitles_t* subtitles_load(const char *fn);
  *
  * @param sub                 Handle to the subtitles
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void subtitles_free(subtitles_t *sub);
 
 
@@ -105,7 +105,7 @@ void subtitles_free(subtitles_t *sub);
  *
  * @param sub                 Handle to the subtitles
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void subtitles_next_frame(subtitles_t *sub);
 
 /**
@@ -124,7 +124,7 @@ void subtitles_next_frame(subtitles_t *sub);
  *                            number of cues stored in the array. Otherwise,
  *                            the function will return the number of cues available.
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 int subtitles_get_current_cues(subtitles_t *sub, subtitle_cue_t *cues, int max_cues);
 
 /**
@@ -137,7 +137,7 @@ int subtitles_get_current_cues(subtitles_t *sub, subtitle_cue_t *cues, int max_c
  * @param sub                 Handle to the subtitles
  * @param frame_idx           Frame index to seek to
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void subtitles_seek(subtitles_t *sub, int frame_idx);
 
 
@@ -192,7 +192,7 @@ typedef struct {
  * @param parms              Parameters for the RDPQ renderer (fonts, background color, etc.)
  * @return                   Handle to the created subtitle renderer
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 subrenderer_t* subrenderer_create_rdpq(subrenderer_rdpq_parms_t *parms);
 
 /**
@@ -201,7 +201,7 @@ subrenderer_t* subrenderer_create_rdpq(subrenderer_rdpq_parms_t *parms);
  * 
  * @return subrenderer_t* 
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 subrenderer_t* subrenderer_create_eia608(void);
 
 /**
@@ -217,7 +217,7 @@ subrenderer_t* subrenderer_create_eia608(void);
  * @param width       Frame width
  * @param height      Frame height
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void subrenderer_set_frame_size(subrenderer_t *base, int width, int height);
 
 /**
@@ -228,7 +228,7 @@ void subrenderer_set_frame_size(subrenderer_t *base, int width, int height);
  * @param cues          Array of cues to render
  * @param num_cues      Number of cues in the array
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void subrenderer_render(subrenderer_t *renderer, subtitle_cue_t *cues, int num_cues);
 
 /**
@@ -237,7 +237,7 @@ void subrenderer_render(subrenderer_t *renderer, subtitle_cue_t *cues, int num_c
  * 
  * @param renderer      Subtitle renderer handle
  */
-LIBDRAGON_PREVIEW_API
+RDK_PREVIEW_API
 void subrenderer_free(subrenderer_t *renderer);
 
 /** @} */

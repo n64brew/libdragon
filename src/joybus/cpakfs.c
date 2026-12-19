@@ -219,14 +219,14 @@ static cpakfs_note_t* read_note(cpakfs_t *fs, int note_id)
         __cpakfs_n64_string_sanitize(note->filename, 16);
         __cpakfs_n64_string_sanitize(note->ext, 4);
 
-        // We store a crc16 in the note to mark it as using libdragon extension.
-        // Basically it's a way to record that the file was written by libdragon.
+        // We store a crc16 in the note to mark it as using RDK extension.
+        // Basically it's a way to record that the file was written by RDK.
         // For now, this is useful for one thing: we store the last page's padding size
         // in the note, so that we know the exact size of the file.
         uint16_t crc = be16(note->ext_crc16);
         note->ext_crc16 = 0; // Clear CRC for comparison
         if (crc16(note) != crc) {
-            // CRC is correct, the note is not using libdragon extensions.
+            // CRC is correct, the note is not using RDK extensions.
             // Clear the padding size field as we don't know the exact size
             // so we must assume it is 0.
             note->ext_padding_size = 0;
@@ -358,7 +358,7 @@ static int __cpakfs_read(void *file, uint8_t *ptr, int len)
  * Hardware constraints:
  *  - Bank switching costs one joybus operation, so we want to minimize it, that
  *    is, store a file within the same bank as much as possible.
- *  - Libdragon allows for large consecutive read operations that perform slightly
+ *  - RDK allows for large consecutive read operations that perform slightly
  *    better than single 32-byte ones (fewer context switches), so all things
  *    equal, it is faster for a file to be stored in consecutive pages.
  *  - Besides this, pages can be randomly accessed, so fragmentation is not
@@ -598,7 +598,7 @@ static int calc_size(cpakfs_t *fs, cpakfs_note_t *note)
         cur_page = FAT_NEXT(fs->fat, cur_page);
     }
     // Subtract padding size if any (notice this is always valid,
-    // even without libdragon extensions, as we cleared it in that case).
+    // even without RDK extensions, as we cleared it in that case).
     return size - note->ext_padding_size;
 }
 
