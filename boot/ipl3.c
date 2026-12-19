@@ -79,7 +79,7 @@
 #include "loader.h"
 
 __attribute__((section(".banner"), used))
-const char banner[32] = " RDK IPL3 " " Coded by Rasky ";
+const char banner[32] = "    RDK IPL3    " " Coded by Rasky ";
 
 // These register contains boot flags passed by IPL2. Define them globally
 // during the first stage of IPL3, so that the registers are not reused.
